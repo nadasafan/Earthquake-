@@ -1,109 +1,89 @@
-# SEEPS: Self-Evolving Earthquake Perception System
+# SEEPS — Self-Evolving Earthquake Perception System
 
-**Integrating Reinforcement Learning and Causal Inference for Short-Term Earthquake Early Warning**
+Reproducibility code for the manuscript:
 
-## Overview
+> **SEEPS: a self-evolving earthquake perception system integrating residual dilated temporal convolutional networks, causal reasoning, and reinforcement-based continual learning.**
 
-SEEPS is a unified framework for short-term earthquake prediction that couples three complementary learning paradigms:
+SEEPS is a modular framework for short-term earthquake perception that combines:
 
-1. **Residual Dilated Temporal Convolutional Network (TCN)** with Squeeze-and-Excitation attention for multi-scale waveform encoding
-2. **Structural Causal Module** for counterfactual interpretation of precursor signals
-3. **Reinforcement Learning Agent** (Dueling-DDQN) regularized by Elastic Weight Consolidation (EWC) for continual, deployment-time adaptation
+- a **residual dilated temporal convolutional network (TCN)** with squeeze-and-excitation attention,
+- a **hybrid encoder** fusing learned and statistical waveform features,
+- a **reinforcement-learning alert policy** regularised by **elastic weight consolidation (EWC)** for continual adaptation, and
+- a **structural-causal interpretability** module.
 
-## Architecture
+All experiments run on continuous vertical-component (HHZ) waveform recordings sampled at 100 Hz from the Almaty regional seismic network (2023–2024).
 
-```
-Raw Waveform → Preprocessing → [Transformer Encoder + Statistical Features]
-    → Hybrid Fusion → Residual Dilated TCN → SE Attention
-    → [Optional StationGNN] → Multi-Horizon Heads (2/5/9 min)
-    → Bayesian Decision Layer → Graded Alert
-```
+---
 
-## Key Results
+## Repository contents
 
-| Metric | Value |
-|--------|-------|
-| Cross-Validated ROC-AUC | 0.997 |
-| Held-Out Class-1 F1 | 0.714 |
-| Streaming F1 (~16k windows) | 0.907 |
-| Mean Lead Time | 9.3 minutes |
-| False-Alarm Reduction vs STA/LTA | 50.3% |
+| File | Description |
+|------|-------------|
+| `Earthquake_complete_SEEPS.ipynb` | End-to-end notebook: feature extraction, training, and all reported experiments. |
+| `requirements.txt` | Python dependencies. |
+| `README.md` | This file. |
 
-## Repository Structure
+---
+
+## Data layout
+
+The notebook expects a data folder (set by `DATA_DIR` in the configuration cell) containing:
 
 ```
-├── SEEPS_Complete.ipynb      # Full implementation (all components)
-├── Seeqs Optimized.ipynb     # Experimental development notebook
-├── SEEPS.docx                # Research paper
-├── README.md
-└── .gitignore
+DATA_DIR/
+├── train/                 # Mini-SEED (.mseed) waveform files
+└── train_events.csv       # columns: file, event_index
 ```
 
-## Components Implemented
+- On **Google Colab**, `DATA_DIR` defaults to `"/content/drive/MyDrive/Data"` after mounting Google Drive.
+- **Locally**, it falls back to `./data`, or to the path in the `SEEPS_DATA_DIR` environment variable.
 
-### Model Architecture
-- **WaveformTransformerEncoder** — Self-attention encoder for raw waveform embedding (Section 3.C.1)
-- **StatisticalFeatureExtractor** — RMS, ZCR, Hjorth parameters, spectral features (Section 3.C.2)
-- **HybridFusionEncoder** — Learned fusion of deep + statistical pathways (Section 3.C.3)
-- **ResidualDilatedBlock** — Dilated causal convolutions with residual connections (Section 3.D.1-2)
-- **SqueezeExcitation** — Channel attention with global pooling and bottleneck MLP (Section 3.D.4)
-- **TemporalConvNet** — Three-block TCN with dilations [1, 2, 4] (Section 3.D)
-- **StationGNN** — Graph neural network for inter-station spatial dependencies
-- **MultiHorizonHead** — Three sigmoid heads for 2/5/9-minute prediction horizons (Section 3.F.4)
-- **StructuralCausalModule** — Counterfactual interpretability via do-calculus (Figure 9)
-- **BayesianDecisionLayer** — Temperature-scaled confidence gating (Section 3.E.5)
+The 935 manually verified analysis windows used in the paper are available from the corresponding author on reasonable request, subject to the data-sharing policy of the Institute of Seismology of the Republic of Kazakhstan.
 
-### Reinforcement Learning
-- **DuelingDDQN** — Dueling architecture with value/advantage streams (Section 3.E.3)
-- **EWAlertReward** — Composite reward with lead-time bonus, miss penalty, and false-alarm cost (Section 3.E.2)
-- **EWC** — Elastic Weight Consolidation for continual learning (Section 3.E.4)
-- **PrioritizedReplayBuffer** — Experience replay weighted toward rare high-reward transitions (Section 3.E.6)
+---
 
-### Preprocessing
-- **SeismicPreprocessor** — De-meaning, variance normalization, temporal standardization, Butterworth bandpass (Section 3.A)
-- **EventCueing** — Cascaded STA/LTA + RMS-quantile gating (Section 3.B)
+## How to run
 
-### Evaluation
-- 5-Fold stratified cross-validation with 5-run averaging
-- Ablation study (Table 6)
-- Baseline comparisons: STA/LTA, Logistic Regression, Random Forest (Table 5)
-- Large-scale streaming evaluation (~16,000 windows)
-- Bootstrap 95% confidence intervals
-- Paired permutation test
-- Expected Calibration Error (ECE)
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Open `Earthquake_complete_SEEPS.ipynb` (Jupyter or Google Colab).
+3. Set `DATA_DIR` in the **Configuration** cell to point at your data folder.
+4. Run the cells in order.
 
-## Data
+---
 
-Seismic waveform data from the **Almaty regional seismic network (2023–2024)**, recorded at 100 Hz sampling rate on HHZ channels in Mini-SEED format. The dataset comprises 935 manually verified analysis windows with a ~9:1 class imbalance (no-quake vs. pre-quake).
+## Key experiments and reported results
 
-## Requirements
+The headline numbers in the manuscript are produced by the clearly-labelled cells near the end of the notebook. All are computed under a strict **leakage-free temporal split** (train on the past, test on a disjoint future of 8,640 windows).
 
-```
-torch >= 2.0
-torch-geometric
-obspy
-scikit-learn
-numpy
-pandas
-matplotlib
-seaborn
-scipy
-tqdm
-```
+| Experiment | Reported result |
+|------------|-----------------|
+| **Temporal generalisation** | accuracy **0.954**, pre-quake F1 **0.966**, ROC-AUC **0.967** (confusion matrix 2,668 / 276 / 122 / 5,574) |
+| **Deep-learning backbone comparison** | 1D-CNN F1 0.508 · BiLSTM 0.840 · Transformer 0.819 · SEEPS-TCN 0.808 (identical 15 k subset, same future test set) |
+| **EWC continual learning** | forgetting of the old period: naive **0.190** vs EWC **0.006** F1 → EWC reduces forgetting by **0.185** F1 |
+| **RL alert policy** | operational cost ↓ **20.0%** (1,870 → 1,496); false alarms ↓ **57.5%** (650 → 276) at constant detection (10:1 miss-to-false-alarm cost) |
+| **Structural-causal attribution (v2)** | predictive signal **localised** to the pre-onset interval; strongest segment z = **2.63**, p = **0.035**; top-3 segments carry **66.2%** of causal effect |
 
-## Usage
+> A fixed random seed is set for the reported temporal-generalisation cell. An earlier, unseeded run is retained above it for transparency and is **not** the reported result.
 
-1. Open `SEEPS_Complete.ipynb` in Google Colab
-2. Configure data paths in the configuration cell
-3. Run cells sequentially
+### Generated figures
+Running the experiment cells writes the evaluation figures used in the paper to `DATA_DIR`:
+`fig_roc.png`, `fig_pr.png`, `fig_confusion.png`, `fig_calibration.png`, `fig_rl_policy.png`, `fig_scm_attribution_v2.png`.
+
+---
+
+## Notes on scope
+
+The StationGNN component models multi-station coupling and therefore requires genuinely multi-station data; on the single-station dataset used here it reduces to the identity and is retained as a proposed extension, not an empirically validated result. This is stated explicitly in the manuscript.
+
+---
 
 ## Citation
 
-```
-SEEPS: A Self-Evolving Earthquake Perception System Integrating
-Reinforcement Learning and Causal Inference
-```
+If you use this code, please cite the manuscript (full reference to be added upon publication).
 
 ## License
 
-This project is for academic research purposes.
+Released under the MIT License (see `LICENSE`).

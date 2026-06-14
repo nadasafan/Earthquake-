@@ -1,0 +1,24 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+
+# Machine learning
+torch
+scikit-learn
+imbalanced-learn
+statsmodels
+
+# Seismology / signal processing
+obspy
+librosa
+PyWavelets
+
+# Optional (graph neural network extension — StationGNN)
+torch-geometric
+
+# Utilities
+tqdm
+ipython
