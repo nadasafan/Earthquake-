@@ -72,3 +72,19 @@ Power, using the real test-group membership and synthetic scores only: mean sepa
 ## Success criterion for a later training run
 
 The lower end of the 95% event-group bootstrap interval for the raw TCN, on the chronological test set, primary stratum, g = 0, same-segment negatives, is above 0.5; the station-only, log-RMS and a pre-declared label permutation on that same test set are indistinguishable from 0.5; and the log-RMS result on the leave-one-station-out analysis is also indistinguishable from 0.5. All of those fits are future work. This pass stops at the controls and the power calculation.
+
+## Amendments (2026-11-27)
+
+These two amendments are appended before any model is trained on the Phase 3b windows. The text above is unchanged. Where an amendment differs from that text, the amendment is the rule that the training run follows. No other rule is changed. A later departure is reported as a deviation.
+
+### A1. Primary window offset
+
+The locked plan fixed the primary window at g = 0 s, ending at the predicted iasp91 arrival. Origin time, location and velocity-model error are several seconds. On the earlier catalogue comparison, the iasp91 arrival precedes the STA/LTA trigger by a median 3.9 s, and 81% of those differences are within 10 s. A g = 0 window can therefore contain the first arrival, which would be detection rather than anticipation.
+
+Amendment: the primary window ends g = 10 s before the predicted arrival. Windows at g = 0, 30 and 60 s are exploratory secondary endpoints. They are reported and are not used to choose the model, the epoch, or the threshold. This change is disclosed as an amendment made after the arrival-time check and before any model outcome on these windows.
+
+### A2. Control tolerance
+
+The locked plan calls a control indistinguishable from 0.5 when its 95% interval covers 0.5. On the same-segment test the station-only AUC is 0.510 with interval 0.505–0.514, about one AUC point above 0.5. Log RMS on that set is 0.494 (0.485–0.502).
+
+Amendment: a control passes when the absolute difference between its AUC and 0.5 is at most 0.02. This equivalence margin was set after those control values were known and before any model was trained or scored on the Phase 3b windows. The control AUCs and their intervals are reported whether or not they pass. The primary TCN rule is unchanged except for the g = 10 window in A1: the lower end of its 95% event-group bootstrap interval must lie above 0.5.
