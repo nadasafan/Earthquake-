@@ -39,3 +39,21 @@ All three are locked. The drop rule written before the counts was 30 test groups
 USGS ComCat is not a complete local catalogue. The Anza file contains events from magnitude 1.6. The Chile file returned by the same request has minimum magnitude 3.0 (1,988 events, all at or above 3). The Turkey file has minimum magnitude 1.8 and only six events below 3. The small-event half of the catalogue exclusion therefore barely operates in Chile and Turkey. Those two pair counts are what ComCat supports. They are not a claim that a local M1.6 catalogue would exclude the same pairs. Chile's 299 test groups would remain above 30 under a much heavier exclusion. Station start and end dates already restrict pairs: AZ.SIO5 and AZ.MONP2 start in mid-2023, AZ.LVA2 ends on 2024-10-01, C1.AC02 ends on 2023-08-15, KO.DKL starts on 2023-01-03, and KO.SIRT starts on 2023-06-08.
 
 Counts and station tables: `results/phase3b_region_candidates.csv` and `results/region_catalogues/`. No waveform segment for these stations has been requested.
+
+## Amendment (2026-11-28)
+
+Appended before any waveform segment is requested for Anza, Chile, or Turkey. The text above is unchanged. Where this amendment differs from that text, this amendment is the rule.
+
+(i) Turkey (KO) is declared underpowered. The expected power at a window AUC of 0.55 is 0.45. A null result in Turkey is reported as inconclusive. It is not reported as absence of a signal.
+
+(ii) ComCat is incomplete below magnitude 3 in Chile and in Turkey. That incompleteness weakens the small-event exclusion. It is reported as a limitation.
+
+(iii) The experiments run in this order, and stop at the first limit reached:
+1. Fetch the segments for Chile (C1), Anza (AZ), and Turkey (KO). Write a fetch manifest with the request parameters, the counts, and the checksums. Report how many segments are actually readable in each region before any model is trained.
+2. Within-region training and test, five seeds, in all three regions.
+3. Zero-shot transfer: the frozen Kazakhstan/Kyrgyzstan M1 and M2, scored on each new region, with no fine-tuning.
+4. Leave-one-region-out, with Kazakhstan/Kyrgyzstan included as a fourth region.
+5. A pooled model with region-balanced sampling. This experiment is skipped if it is not finished by Tuesday 1 December 2026, 18:00 (UTC+2).
+The hard stop for all computation is Wednesday 2 December 2026, 12:00 (UTC+2). Anything not finished by the limit that is reached is reported as unfinished.
+
+(iv) After the first waveform is requested, no setting, threshold, window, stratum, or model may change.
