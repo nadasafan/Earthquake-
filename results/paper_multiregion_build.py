@@ -106,8 +106,15 @@ def table_d(transfer, paired):
     rows = []
     for _, r in transfer.iterrows():
         take("multiregion_transfer.csv", f"{r.experiment}.{r.region}.{r.model}.auc", r.auc, f"g={r.g}")
+        # Pooled paired diffs exist only for region=='all'; per-region pooled AUC rows leave deltas blank.
+        if r.experiment == "pooled" and r.region != "all":
+            rows.append({
+                "Experiment": r.experiment, "Region": r.region, "Model": r.model,
+                "AUC": r.auc, "AUC_lo": r["boot_p2.5"], "AUC_hi": r["boot_p97.5"],
+                "Best_control": "", "Delta": np.nan, "Delta_lo": np.nan, "Delta_hi": np.nan, "Min_effect": False,
+            })
+            continue
         best = paired[(paired.experiment == r.experiment) & (paired.model == r.model) & (paired.g == 10) & (paired.best_control == True)]
-        # match region: pooled uses 'all'
         if r.experiment == "pooled":
             best = best[best.region == "all"]
         else:
@@ -128,7 +135,7 @@ def table_d(transfer, paired):
             })
     t = pd.DataFrame(rows)
     t.to_csv(PAPER / "table_D_transfer.csv", index=False)
-    (PAPER / "table_D_transfer.tex").write_text(t.round(4).to_latex(index=False, escape=True), encoding="utf-8")
+    (PAPER / "table_D_transfer.tex").write_text(t.round(4).to_latex(index=False, escape=True, na_rep=""), encoding="utf-8")
     return t
 
 

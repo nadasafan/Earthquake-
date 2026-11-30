@@ -91,7 +91,7 @@ def main():
     frac404_chile = take("multiregion_funnel.csv", "chile.frac404", chile.frac_404)
     frac404_anza = take("multiregion_funnel.csv", "anza.frac404", anza.frac_404)
 
-    # --- Within-region: placebo once per region + positional baselines ---
+    # --- Within-region: placebo once per region + time-of-day / day-of-week controls ---
     plac_parts = []
     for region in ("northern_chile", "anza_california", "turkey"):
         pr = placebo[placebo.region == region].iloc[0]
@@ -103,21 +103,21 @@ def main():
         take("multiregion_controls.csv", f"{region}.placebo.lo", pc["boot_p2.5"])
         take("multiregion_controls.csv", f"{region}.placebo.hi", pc["boot_p97.5"])
         margin_txt = "outside" if not bool(pr.within_margin) else "inside"
-        pos_bits = []
-        for pname in ("hour_of_day", "day_of_week"):
+        tod_bits = []
+        for pname, pretty in (("hour_of_day", "time-of-day"), ("day_of_week", "day-of-week")):
             row = controls[(controls.region == region) & (controls.experiment == "within") &
                            (controls.model == pname) & (controls.g == 10)].iloc[0]
             take("multiregion_controls.csv", f"{region}.{pname}.auc", row.auc, "g=10")
             take("multiregion_controls.csv", f"{region}.{pname}.lo", row["boot_p2.5"])
             take("multiregion_controls.csv", f"{region}.{pname}.hi", row["boot_p97.5"])
             if bool(row.within_margin):
-                pos_bits.append(
-                    f"{pname.replace('_', ' ')} AUC {fmt_ci(row.auc, row['boot_p2.5'], row['boot_p97.5'])} "
+                tod_bits.append(
+                    f"{pretty} AUC {fmt_ci(row.auc, row['boot_p2.5'], row['boot_p97.5'])} "
                     f"(inside the ±{fmt(control_margin, 2)} margin; not informative)"
                 )
             else:
-                pos_bits.append(
-                    f"{pname.replace('_', ' ')} AUC {fmt_ci(row.auc, row['boot_p2.5'], row['boot_p97.5'])} "
+                tod_bits.append(
+                    f"{pretty} AUC {fmt_ci(row.auc, row['boot_p2.5'], row['boot_p97.5'])} "
                     f"(outside the ±{fmt(control_margin, 2)} margin)"
                 )
         amp = take(
@@ -130,8 +130,12 @@ def main():
             f"({margin_txt} the ±{fmt(control_margin, 2)} margin; n={int(pr.n_placebo_pairs)} pairs; "
             f"median lead {fmt(pr.median_lead_min_before_pos, 1)} min before the g = 10 s positive; "
             f"mean log-RMS placebo minus positive {fmt(amp, 3)}). "
-            f"Positional baselines: {'; '.join(pos_bits)}."
+            f"A separation on placebo can arise from station or ambient structure shared within a file; "
+            f"that reading is an untested hypothesis, not evidence of anticipation at g = 10 s. "
+            f"Time-of-day and day-of-week controls: {'; '.join(tod_bits)}."
         )
+    take("section_text", "segment_origin_baselines", "not_run",
+         "minutes from segment start to window end; minutes from window end to origin")
 
     odd = paired[(paired.experiment == "within") & (paired.min_effect == True) & (paired.best_control != True)]
     odd_txt = ""
@@ -169,7 +173,7 @@ def main():
                 f"{label_region(region)} {model} {fmt_ci(r.auc, r['boot_p2.5'], r['boot_p97.5'])} ({verdict})"
             )
 
-    # --- Chile M1 at g=10,30,60 within; zeroshot; loso ---
+    # --- Chile M1 at g=10,30,60 within (single script seed=0); zeroshot; loso ---
     chile_bits = []
     for g in (10, 30, 60):
         gc = gcurve[(gcurve.region == "northern_chile") & (gcurve.experiment == "within") &
@@ -177,24 +181,21 @@ def main():
         take("multiregion_g_curve.csv", f"chile.M1.g{g}", gc.auc)
         take("multiregion_g_curve.csv", f"chile.M1.g{g}.lo", gc["boot_p2.5"])
         take("multiregion_g_curve.csv", f"chile.M1.g{g}.hi", gc["boot_p97.5"])
-        if g == 10:
-            pr = paired[(paired.region == "northern_chile") & (paired.experiment == "within") &
-                        (paired.model == "M1") & (paired.g == 10) & (paired.best_control == True)].iloc[0]
-            src = "multiregion_paired.csv"
-            delta, dlo, dhi = float(pr.delta), float(pr["delta_p2.5"]), float(pr["delta_p97.5"])
-            ctrl, me = pr.control, bool(pr.min_effect)
-        else:
-            pr = chile_extra[(chile_extra.g == g)].iloc[0]
-            src = "multiregion_chile_m1_extra_paired.csv"
-            delta, dlo, dhi = float(pr.delta), float(pr.delta_lo), float(pr.delta_hi)
-            ctrl, me = pr.control, bool(pr.min_effect)
-        take(src, f"chile.M1.g{g}.delta", delta)
-        take(src, f"chile.M1.g{g}.dlo", dlo)
-        take(src, f"chile.M1.g{g}.min_effect", me)
+        src = "multiregion_chile_m1_extra_paired.csv"
+        bits = []
+        for cname in ("log_rms", "station_onehot"):
+            pr = chile_extra[(chile_extra.g == g) & (chile_extra.control == cname)].iloc[0]
+            take(src, f"chile.M1.g{g}.{cname}.delta", float(pr.delta))
+            take(src, f"chile.M1.g{g}.{cname}.dlo", float(pr["delta_p2.5"]))
+            take(src, f"chile.M1.g{g}.{cname}.dhi", float(pr["delta_p97.5"]))
+            take(src, f"chile.M1.g{g}.{cname}.min_effect", bool(pr.min_effect))
+            tag = "best control" if bool(pr.best_control) else "control"
+            bits.append(
+                f"vs {cname} ({tag}) {fmt_ci(pr.delta, pr['delta_p2.5'], pr['delta_p97.5'])}, "
+                f"min_effect={bool(pr.min_effect)}"
+            )
         chile_bits.append(
-            f"g = {g} s AUC {fmt_ci(gc.auc, gc['boot_p2.5'], gc['boot_p97.5'])}, "
-            f"paired difference versus best control ({ctrl}) {fmt_ci(delta, dlo, dhi)}, "
-            f"min_effect={me}"
+            f"g = {g} s AUC {fmt_ci(gc.auc, gc['boot_p2.5'], gc['boot_p97.5'])}; " + "; ".join(bits)
         )
 
     for exp, src_name, frame in (
@@ -227,6 +228,7 @@ def main():
     take("multiregion_kz_refit_m1.json", "m1.hi", kz_m1["boot_p97.5"])
     take("multiregion_kz_refit_m1.json", "m1.reproduces", kz_m1["reproduces_rounded"])
     m2_bits = []
+    max_bound_diff = 0.0
     for x in kz_m2:
         take("multiregion_kz_refit_m2.json", f"{x['model']}.auc", x["auc"])
         take("multiregion_kz_refit_m2.json", f"{x['model']}.lo", x["boot_p2.5"])
@@ -234,12 +236,20 @@ def main():
         take("multiregion_kz_refit_m2.json", f"{x['model']}.archived_auc", x["archived_auc"])
         take("multiregion_kz_refit_m2.json", f"{x['model']}.archived_lo", x["archived_boot_p2.5"])
         take("multiregion_kz_refit_m2.json", f"{x['model']}.archived_hi", x["archived_boot_p97.5"])
-        take("multiregion_kz_refit_m2.json", f"{x['model']}.reproduces", x["reproduces_rounded"])
+        dlo = abs(float(x["boot_p2.5"]) - float(x["archived_boot_p2.5"]))
+        dhi = abs(float(x["boot_p97.5"]) - float(x["archived_boot_p97.5"]))
+        max_bound_diff = max(max_bound_diff, dlo, dhi)
         m2_bits.append(
-            f"{x['model']}: archived {fmt_ci(x['archived_auc'], x['archived_boot_p2.5'], x['archived_boot_p97.5'])}, "
-            f"refit {fmt_ci(x['auc'], x['boot_p2.5'], x['boot_p97.5'])} "
-            f"(rounded reproduce={bool(x['reproduces_rounded'])})"
+            f"{x['model']} point AUC {fmt(x['auc'])} "
+            f"(archived {fmt_ci(x['archived_auc'], x['archived_boot_p2.5'], x['archived_boot_p97.5'])}; "
+            f"refit interval {fmt(x['boot_p2.5'])}–{fmt(x['boot_p97.5'])})"
         )
+    take("multiregion_kz_refit_m2.json", "max_interval_bound_abs_diff", max_bound_diff)
+    m2_sentence = (
+        f"The M2 point AUCs match ({', '.join(fmt(x['auc']) for x in kz_m2)}); "
+        f"interval bounds differ by at most {fmt(max_bound_diff, 3)}. "
+        + "; ".join(m2_bits) + "."
+    )
 
     pooled = transfer[(transfer.experiment == "pooled") & (transfer.region == "all") & (transfer.model == "M1")].iloc[0]
     pooled_auc = take("multiregion_transfer.csv", "pooled.M1.auc", pooled.auc)
@@ -297,7 +307,7 @@ Table A summarises the funnel from catalogue-kept pairs to test groups. Chile: {
 
 ## Within-region results at g = 10 s
 
-Table B reports M1, M2_tcn and M2_gbm with group-bootstrap intervals and the paired difference against the best control. No model in any region met the minimum-effect rule against the best control. {odd_txt}Realized power at AUC 0.55 was {fmt(p_chile, 3)} (Chile), {fmt(p_anza, 3)} (Anza) and {fmt(p_turkey, 3)} (Turkey); the maximum is {fmt(max_power, 3)}. The pre-declared outcome category is therefore mixed or underpowered: the within-region results are inconclusive rather than evidence of absence. Placebo windows are earlier segments of the same downloaded files as the g = 10 s positives. {' '.join(plac_parts)} Chile M1 at other leads and transfer settings: {'; '.join(chile_bits)}.
+Table B reports M1, M2_tcn and M2_gbm with group-bootstrap intervals and the paired difference against the best control. No model in any region met the minimum-effect rule against the best control. {odd_txt}Realized power at AUC 0.55 was {fmt(p_chile, 3)} (Chile), {fmt(p_anza, 3)} (Anza) and {fmt(p_turkey, 3)} (Turkey); the maximum is {fmt(max_power, 3)}. The pre-declared outcome category is therefore mixed or underpowered: the within-region results are inconclusive rather than evidence of absence. Placebo windows are earlier segments of the same downloaded files as the g = 10 s positives. {' '.join(plac_parts)} The exploratory baselines “minutes from segment start to window end” and “minutes from window end to origin” were not run for Chile or Anza. Chile M1 at other leads and transfer settings: {'; '.join(chile_bits)}.
 
 ## Detection at arrival
 
@@ -305,7 +315,7 @@ g = 0 is the detection-at-arrival check. Within-region AUCs at g = 0: {'; '.join
 
 ## Transfer
 
-Zero-shot used a refit of the Kazakhstan/Kyrgyzstan weights because the archived run stored scores only. M1 refit reproduces AUC {fmt_ci(kz_m1['auc'], kz_m1['boot_p2.5'], kz_m1['boot_p97.5'])}. For M2, {'; '.join(m2_bits)}. Leave-one-region-out included Kazakhstan/Kyrgyzstan as a fourth region. Table D and Figure 3 report transfer AUCs and paired differences against the best control. {pooled_sentence}
+Zero-shot used a refit of the Kazakhstan/Kyrgyzstan weights because the archived run stored scores only. M1 refit reproduces AUC {fmt_ci(kz_m1['auc'], kz_m1['boot_p2.5'], kz_m1['boot_p97.5'])}. {m2_sentence} Leave-one-region-out included Kazakhstan/Kyrgyzstan as a fourth region. Table D and Figure 3 report transfer AUCs and paired differences against the best control; per-region pooled AUC rows leave paired differences blank because the paired comparison is defined on the pooled test set (region all). {pooled_sentence}
 
 ## Power and resolution
 
@@ -313,7 +323,7 @@ Zero-shot used a refit of the Kazakhstan/Kyrgyzstan weights because the archived
 
 ## Post hoc analyses
 
-After the primary scores were written, the following items were added on {posthoc_date} without changing settings, thresholds, windows or models: paired differences for zero-shot, leave-one-region-out and pooled transfer; Kazakhstan/Kyrgyzstan M2 refit check against the archived AUC; minimum detectable AUC at power 0.80; placebo diagnostic with lead and amplitude comparison on shared files; reporting of the hour-of-day and day-of-week positional baselines with intervals; funnel-table harmonisation across regions; and correction of the outcome sentence from a two-region “no evidence” reading to the pre-declared category “mixed or underpowered”, because no region met the minimum-effect rule against the best control and every region had realized power at AUC 0.55 of at most {fmt(max_power, 3)}.
+After the primary scores were written, the following items were added on {posthoc_date} without changing settings, thresholds, windows or models: paired differences for zero-shot, leave-one-region-out and pooled transfer; Kazakhstan/Kyrgyzstan M2 refit check against the archived AUC; minimum detectable AUC at power 0.80; placebo diagnostic with lead and amplitude comparison on shared files; reporting of the time-of-day and day-of-week controls with intervals; funnel-table harmonisation across regions; and correction of the outcome sentence from a two-region “no evidence” reading to the pre-declared category “mixed or underpowered”, because no region met the minimum-effect rule against the best control and every region had realized power at AUC 0.55 of at most {fmt(max_power, 3)}.
 
 ## Limitations
 
