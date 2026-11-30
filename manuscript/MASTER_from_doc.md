@@ -1,0 +1,269 @@
+# Station amplitude confounds pre-onset seismic waveform classification: a shortcut audit and a station-matched evaluation in Central Asia
+
+Nov 28, 2026 · @nada safan
+
+## Abstract
+
+Deep-learning models are often reported to recognise seismic waveforms that precede earthquakes, but evaluation designs can let labelling artefacts stand in for precursors. We audited a residual dilated temporal convolutional network (TCN) that reached ROC-AUC 0.967 when classifying 30 s windows that precede STA/LTA onsets in 240 s clips from six stations in Kazakhstan and Kyrgyzstan. The same score was reproduced by a station-identity model that uses no waveform (AUC 0.954) and by window log-RMS alone (0.957): the label separated stations that trigger STA/LTA from stations that do not. On a station-balanced subsample the TCN fell to 0.563, and to 0.502 after per-window amplitude normalisation. We then built a station-matched test from continuous IRIS data: 2,212 windows before 881 EMSC events (M ≥ 3, ≤ 400 km) against 185,516 negatives cut from the same station, hour and trace. With event-disjoint chronological testing (165 groups) and a pre-specified analysis plan, the primary model reached AUC 0.510 (95% CI 0.502–0.519), identical to the station-only control (0.510). Models separated the classes only when the window ended on the predicted P arrival (AUC 0.57–0.62), not when it ended 10 s or more earlier. We find no evidence of a pre-onset waveform signal beyond station and noise level; the earlier performance was a station shortcut, not forecasting. Code and the analysis plans are released.
+
+## Introduction
+
+Four different problems are often grouped under “earthquake prediction”, and each needs different evidence. Earthquake early warning (EEW) issues alerts after rupture has begun, using the first seconds of P-wave data to warn of stronger shaking that has not yet arrived; lead times are seconds to tens of seconds \[1\]. Earthquake detection and phase picking identify events that have already occurred, from classical STA/LTA triggers \[2,3\] to deep networks such as Earthquake Transformer and PhaseNet \[4,5\]. Short-term forecasting estimates elevated probabilities of future events over hours to weeks, mainly from clustering statistics \[6\]. Precursor identification looks for physical signals that precede rupture; despite decades of effort, no short-term precursor has been shown to be reliable \[7\].
+
+Neural-network studies of earthquake prediction often report high scores for separating “pre-event” waveform windows from background windows, and a meta-analysis of that literature points to limited comparison with simple baselines and limited reproducibility \[8,9\]. A high score is not evidence of forecasting, or of a physical precursor, unless three conditions hold. Negative windows must come from the same stations, hours and noise conditions as positive windows. Classes must be defined without a detector that the model could imitate. Test events must be independent of training events. When a label depends on a detector such as STA/LTA, or when the classes come from different stations, a classifier can reach a high score by learning which station or noise level it is looking at. This failure is an instance of shortcut learning \[10\].
+
+We examine this issue on a concrete case. A residual dilated temporal convolutional network (TCN) was trained to classify 30 s windows cut from 240 s clips recorded at six stations in Kazakhstan and Kyrgyzstan. A window was positive if an STA/LTA onset followed within 120 s. The model reached ROC-AUC 0.967 on a later test period. We ask whether that score reflects a pre-onset waveform pattern, and we test three alternative explanations: station identity, amplitude or noise level, and contamination of the window by the arrival itself. We then build a station-matched evaluation from continuous data under a pre-specified analysis plan, and we measure how performance depends on how long before the predicted P arrival the window ends.
+
+This paper makes three contributions.
+
+1.  A shortcut audit of the clip-based protocol. A station-identity model with no waveform input reproduces the TCN’s score on two test sets (17 and 35 independent time clusters, the second including a station absent from training).
+
+2.  A station-matched evaluation from continuous IRIS data. Positives and negatives share station, hour and trace; positives are defined from an independent earthquake catalogue, not from a detector; test events are disjoint from, and later than, training events. The analysis plan was committed before any model was trained on these data, and its two amendments are disclosed.
+
+3.  A characterisation of class separation as a function of the lead time before the predicted P arrival, which distinguishes anticipation of an event from detection of its arrival.
+
+We do not claim earthquake forecasting, early warning, or the identification of a physical precursor.
+
+## Related work
+
+### STA/LTA as an event trigger
+
+STA/LTA compares the mean absolute amplitude in a short window with that in a long window and declares an onset when the ratio exceeds a threshold \[2,3\]. It is an event trigger: it responds after energy has arrived and has no notion of lead time. It is therefore not a forecasting baseline, and we do not compare it with the classifiers on forecasting metrics. We use it in two roles. In the clip-based protocol it is the detector that defines the labels. In the station-matched dataset we measure it as a trigger, through its detection probability on catalogue events and its false-trigger rate.
+
+### Deep learning for detection, picking and early warning
+
+Deep networks now detect events and pick phases at or above the quality of analyst workflows, including convolutional and recurrent detectors \[11,12\], Earthquake Transformer \[4\] and PhaseNet \[5\], with standard benchmarks in SeisBench \[13\]. EEW models such as the transformer earthquake alerting model estimate source parameters from the first seconds after the P arrival \[14\]. In all of these the target is an event that is already under way, and the input contains its arrival.
+
+### Evaluation pitfalls
+
+Shortcut learning describes models that solve a benchmark through features that correlate with the label but are not the intended signal \[10\]. In seismology such features include station identity, instrument gain, background noise level and time of day. Reviews of machine learning in seismology and a meta-analysis of neural-network earthquake-prediction studies stress the need for strong baselines and careful splits \[8,9\]. Splits made at window level are a further risk: overlapping windows from one event end up in both training and test sets. We therefore split by event, compare against baselines that carry only station, amplitude or clock information, and report the number of independent events behind every result.
+
+## Data
+
+### Clip dataset (clip-based protocol)
+
+The clip dataset has 935 clips of 240 s at 100 Hz on the vertical channel (HHZ), recorded at six stations in Kazakhstan and Kyrgyzstan (QZ.TLG, QZ.BTLS, QZ.SHLS, KC.TARG, KR.JNKS, KR.ARLS) on 37 days between 13 January 2023 and 28 February 2024. A second set of 212 clips (2024-03-03 to 2024-12-28) adds the station KR.BAET, which is absent from the first set. Clips whose time spans overlap, allowing a 60 s gap, form one cluster, because they record the same seismic episode at different stations. The 935 clips form 144 clusters, 127 before 15 February 2024 and 17 on or after it; the second set has 35 clusters. We count clusters, not clips or windows, as independent units. A clip is not an earthquake.
+
+We matched clips to the EMSC catalogue (1,845 events down to M 1.6 in the study box) and the USGS catalogue (259 events, none below M 3.9), using station coordinates from IRIS and a 200 s travel-time window. Of the 935 clips, 521 matched a catalogue event, 104 clips with an STA/LTA onset did not, and 310 clips had no onset. 143 of the 144 clusters touch at least one catalogue event, but only 50 touch a single catalogue event; the others touch two to seven. Matched epicentral distances range from 44 to 586 km (median 248 km). The cluster-level event table is Supplementary Table S1.
+
+### Station-matched continuous dataset
+
+We built a second dataset from continuous data to remove the station confound. Candidate pairs were EMSC events with M ≥ 3 within 400 km of a station, from 1 January 2023 to 31 December 2024, at the six stations above and KR.BAET (data from 9 July 2024). For each retained pair we requested one segment from the IRIS dataselect service, from 70 min before to 5 min after the origin time, and we cut every window from that segment with the same code. Table 1 gives the counts.
+
+| Item | Count |
+|----|----|
+| Candidate event–station pairs (M ≥ 3, ≤ 400 km) | 3,746 |
+| Removed: other catalogue arrival within 10 min before the predicted P arrival | 254 |
+| Removed: STA/LTA onset within 10 min before the window end | 824 |
+| Removed: HTTP 404 from dataselect | 338 |
+| Removed: unreadable file or sampling rate not 100 Hz | 81 |
+| Removed: window not contained in the file | 37 |
+| Positive windows | 2,212 (881 events, 753 groups) |
+| Same-segment negative windows | 185,516 |
+| Day-offset negative windows | 7,373 |
+| Downloaded volume | 1.93 GB in 11,727 files |
+
+Table 1. Construction of the station-matched dataset. Pairs can be removed for more than one reason, so the removals are reported per reason.
+
+A positive window is 30 s long and ends g seconds before the predicted first P arrival (iasp91 phases P, p or Pn, from the catalogue origin and depth). Negative windows come from the same segment, between 20 and 70 min before the origin, and are excluded if a catalogue event of any magnitude has a predicted arrival within 10 min before or 5 min after the window, or if STA/LTA triggers within ±5 min. A second negative set, the day-offset set, takes windows from the same station at the same hour of day on days ±1 and ±2, with no catalogue event within ±30 min. Positive and negative windows therefore share station, hour and trace, and the positive label comes from the catalogue, not from a detector. Supplementary Table S2 lists the 881 events with origin time, magnitude, depth, coordinates, station distance and window counts.
+
+Events within 30 min of each other form one group. Groups were split chronologically with a 10 min embargo (which removed nothing): 430 training groups (527 events), 158 validation groups (181 events) and 165 test groups (173 events). KR.BAET has no training positives and 104 test positives. Positives are about 1.1% of test windows, between 1.04% and 1.22% at each station.
+
+## Methods
+
+### Labels in the clip-based protocol
+
+Each clip was cut into 90 sliding windows of 30 s with a 1 s stride, so neighbouring windows overlap by 29 s. A window is positive if the first STA/LTA onset of the clip falls inside the window or within 120 s after its start; otherwise it is negative. STA/LTA used the classic ratio of mean absolute amplitudes over 500 and 10,000 samples, with trigger on at 1.5 and off at 0.5 \[2,3\]. Because the long window is 10,000 samples, no onset can occur before 99.99 s. The training set (clips before 15 February 2024) has 75,510 windows (26,749 negative, 48,761 positive). The later test set (17 clusters) has 8,640 windows (2,944 negative, 5,696 positive, 65.9% positive). All splits in this paper are by cluster, never by window.
+
+### Classifier
+
+The classifier is a residual dilated temporal convolutional network \[18,19\]. It has three residual blocks with 16, 32 and 64 channels, kernel size 7 and dilations 1, 2 and 4, with symmetric (non-causal) padding, followed by pooling and one binary output. Its input is the 30 s window interpolated to 120 samples. In the clip-based protocol it was trained with Adam \[20\] at a learning rate of 1×10⁻³, batch size 64 and 15 epochs, without validation-based epoch selection.
+
+In the station-matched evaluation we trained three model families, each with 5 seeds and each for four values of the lead g (0, 10, 30 and 60 s):
+
+- **M1 (primary):** the same TCN on the same 120-sample input, without per-window normalisation.
+
+- **M2 (richer input):** the TCN family on the 100 Hz waveform band-passed and cut to 3,000 samples, and gradient-boosted trees on handcrafted spectral and amplitude features. These test whether a null result is caused by the 120-sample input discarding spectral content.
+
+- **M3:** the M1 and M2 networks with per-window z-scoring of the input.
+
+Early stopping and all model choices used validation groups only; the test groups were scored once per configuration. \[Confirm from results/phase3b_results.md: handling of the 1.1% class imbalance, epochs, band-pass corners, tree-model settings.\]
+
+### Control models
+
+Controls use no waveform shape. They are logistic regressions on station identity (one-hot), on log-RMS of the window, on hour of day and on day of week, and on the maximum STA/LTA ratio. In the clip-based protocol we added a model that sees only the window’s start offset in the clip, and a diagnostic that knows whether the clip contains an onset, which is unavailable at test time and is reported only to show how the label is built. In the station-matched evaluation we added a placebo (positive times shifted by at least 15 min, away from catalogue events) and a label permutation by group. A model with real signal should beat each control; a control that scores well shows a shortcut.
+
+### Evaluation
+
+The primary metric is ROC-AUC. Intervals are cluster or group bootstraps with 1,000 resamples of whole clusters (clip protocol) or groups (station-matched). The station-balanced subsample draws 200 random sets of k positive and k negative windows from stations that have both classes (k = 32 for the 17 clusters, 39 for the 35 clusters). We also report AUC per station, by magnitude (M \< 4, M ≥ 4) and distance (≤ 200 km, 200–400 km) stratum, and under leave-one-station-out. With 165 test groups, a simulation shows that the design detects an AUC of 0.55 at a power of 0.98, and an AUC of 0.60 or higher at a power of 1.00.
+
+### Pre-specified analysis plan and amendments
+
+The analysis plan for the station-matched evaluation was committed to version control (commit ecdfb4d, 26 November 2026) before any waveform segment was requested. It fixed the event stratum (M ≥ 3, ≤ 400 km), the matching rules, the splits and the primary endpoint. Two amendments were committed (commit e4b5cf5, 27 November 2026) after the dataset was built and before any model was trained on it.
+
+1.  **Primary lead.** The plan used g = 0 s. Errors in origin time, location and velocity model are several seconds (the predicted arrival precedes the STA/LTA trigger by a median of 3.9 s, and 81% of triggers fall within 10 s of it), so a g = 0 window can contain the first arrival. The primary lead became g = 10 s; g = 0, 30 and 60 s are secondary.
+
+2.  **Control margin.** A control passes if its AUC lies within 0.02 of 0.5. The margin was chosen after we saw the control values and before any model outcome. Without it, the station-only control (AUC 0.510, interval 0.505–0.514) would fail by one AUC point.
+
+The plan set no minimum effect size. Our reading of the primary result therefore rests on comparing the model with the station-only control, a choice made after the results were known; we report it as such.
+
+### Implementation
+
+We used Python 3.13, PyTorch 2.11, scikit-learn 1.8 and ObsPy 1.5 \[16\]. Predicted arrivals use the iasp91 model \[15,17\]. Seeds were fixed (0–4) and every number in this paper is written by a script into a results manifest.
+
+## Results
+
+### What the clip-based score measures
+
+On the 17 later clusters the TCN reached ROC-AUC 0.967 (95% cluster-bootstrap interval 0.943–0.988); on the 35 clusters of the second set it reached 0.967 (0.951–0.981). A model that knows only the station name reaches 0.954 and 0.948, and window log-RMS alone reaches 0.957 and 0.959 (Table 2). The score is therefore reproduced without any waveform shape.
+
+| Model | 17 later clusters | 35 clusters (second set) |
+|----|----|----|
+| Station identity (no waveform) | 0.954 (0.925–0.980) | 0.948 (0.930–0.967) |
+| Window log-RMS | 0.957 (0.923–0.985) | 0.959 (0.937–0.979) |
+| TCN, raw input | 0.967 (0.943–0.988) | 0.967 (0.951–0.981) |
+| TCN, per-window z-scored input | 0.839 (0.792–0.885) | 0.826 (0.789–0.865) |
+
+Table 2. ROC-AUC (95% cluster-bootstrap interval) in the clip-based protocol. All models were fitted on the 127 training clusters. The maximum STA/LTA ratio scores 0.521 (0.513–0.530) on the 17 clusters, and a model that sees only the window’s start offset in the clip scores 0.521 (0.505–0.541).
+
+The reason is in how the labels fall across stations (Table 3). Stations with a low background (TLG, TARG) trigger STA/LTA in almost every clip, so almost all their windows are positive. Stations with a high background (JNKS, BTLS) rarely trigger, so almost all their windows are negative. TARG and TLG have no negative windows in the 17 clusters.
+
+| Station | Clips | Positive rate | Median window RMS |
+|---------|-------|---------------|-------------------|
+| TLG     | 16    | 1.000         | 232               |
+| TARG    | 17    | 1.000         | 1,325             |
+| SHLS    | 16    | 0.938         | 661               |
+| ARLS    | 17    | 0.820         | 1,128             |
+| JNKS    | 14    | 0.071         | 35,995            |
+| BTLS    | 16    | 0.022         | 22,603            |
+
+Table 3. Positive-window rate and median window RMS (counts) by station in the 17 later clusters.
+
+Three further checks support this reading. First, the score does not rise as the window nears the onset: the TCN’s AUC is 0.971 for windows ending 0–10 s before the onset and 0.961 for windows ending 60–120 s before it, and 99.8% of the variance of its scores lies between clips. Second, in the four later clips that contain both an early negative and a later positive window (206 and 154 windows), the TCN’s AUC is 0.452 (0.10–0.58). Third, a diagnostic that knows whether a clip contains an onset, which is unavailable at test time, scores 0.970: of the negatives, 94.0% come from clips without an onset at that station, and only 6.0% come from clips with an onset that end more than 120 s before it. Only 3.66% of positives contain the onset in the window (2.26% in the later clusters), and the predicted first arrival precedes the STA/LTA trigger by a median of 3.9 s, so early-arrival contamination does not explain the score.
+
+On subsamples balanced across stations the score collapses (Table 4). With the four stations that have both classes in the 17 clusters (200 draws of 32 positive and 32 negative windows), the station model scores 0.500, the raw TCN 0.563 (0.533–0.590) and the z-scored TCN 0.502 (0.455–0.554). In the second set the raw TCN and log-RMS stay near 0.80 on a balanced subsample, which shows that triggering clips are quieter than non-triggering clips within a station; the z-scored TCN scores 0.538 (0.494–0.578). We read this as a property of the label: STA/LTA triggers more easily on a quiet background. A cluster-level label swap that left 69% of labels unchanged kept a TCN at AUC 0.860, whereas independent random labels per cluster drove a station model to a mean AUC of 0.47.
+
+| Subsample | Station | Log-RMS | TCN raw | TCN z-scored |
+|----|----|----|----|----|
+| 17 clusters, 4 stations, 32 + 32 windows | 0.500 | 0.616 (0.585–0.646) | 0.563 (0.533–0.590) | 0.502 (0.455–0.554) |
+| 35 clusters, 5 stations, 39 + 39 windows | 0.500 | 0.808 (0.786–0.829) | 0.802 (0.779–0.822) | 0.538 (0.494–0.578) |
+
+Table 4. Mean ROC-AUC over 200 balanced draws (2.5–97.5 percentile range).
+
+### Station-matched evaluation
+
+In the station-matched test (165 groups, 173 events, 46,890 windows) the controls sit at chance (Table 5). Station identity scores 0.510 (0.505–0.514), log-RMS 0.492 (0.483–0.500), hour of day 0.504 (0.489–0.520) and day of week 0.497 (0.489–0.506). A placebo with shifted positive times scores 0.514, a group-level label permutation 0.500 (0.487–0.511), and leave-one-station-out log-RMS 0.490 (0.486–0.495). All lie within the 0.02 margin of 0.5. The matching worked: the old shortcut is absent.
+
+The primary model (M1, g = 10 s) reached AUC 0.510 (0.502–0.519), equal to the station-only control. The other models at g = 10, 30 and 60 s lie between 0.480 and 0.511 (Table 5). Seed-to-seed standard deviations of AUC are at most 0.021.
+
+| Model | g = 0 s | g = 10 s (primary) | g = 30 s | g = 60 s |
+|----|----|----|----|----|
+| M1, TCN, 120 samples, raw | 0.516 (0.506–0.527) | 0.510 (0.502–0.519) | 0.510 (0.502–0.518) | 0.511 (0.503–0.520) |
+| M3, TCN, 120 samples, z-scored | 0.593 (0.566–0.619) | 0.500 (0.485–0.515) | 0.505 (0.487–0.523) | 0.502 (0.484–0.522) |
+| M2, TCN, 3,000 samples, raw | 0.570 (0.552–0.590) | 0.499 (0.485–0.514) | 0.503 (0.488–0.518) | 0.500 (0.486–0.515) |
+| M3, TCN, 3,000 samples, z-scored | 0.617 (0.590–0.644) | 0.506 (0.480–0.530) | 0.480 (0.459–0.501) | 0.505 (0.489–0.523) |
+| M2, gradient-boosted trees on features | 0.620 (0.591–0.650) | 0.504 (0.482–0.528) | 0.508 (0.484–0.530) | 0.497 (0.473–0.519) |
+
+Table 5. ROC-AUC of the seed-averaged score on the station-matched test (95% group-bootstrap interval), by lead g between the window end and the predicted first P arrival.
+
+The classes separate only when the window can contain the arrival. At g = 0 s, where the window ends on the predicted arrival, four models score 0.570–0.620; at g = 10 s or more none does. At g = 0 s the z-scored full-rate TCN scores 0.832 within 200 km and 0.551 between 200 and 400 km, and its per-station AUC ranges from 0.511 (SHLS) to 0.695 (TARG, BAET). That pattern, strong for near events, absent once the window ends 10 s earlier, fits detection of the arrival, not anticipation of it.
+
+The primary model’s per-station AUCs at g = 10 s are 0.506–0.555, a little above the pooled value. We report them without interpretation: they have not been tested against within-station controls, and the negatives come from 20–70 min before the origin, so slow noise drift within an hour could contribute. On the day-offset negatives the primary model scores 0.475 (0.465–0.487); that set is not matched on amplitude.
+
+### Where the classes separate relative to the arrival
+
+### STA/LTA as a trigger on the same events
+
+## Discussion
+
+The clip-based score measured which stations trigger STA/LTA, not a pre-onset waveform pattern. Station identity and background level fix the label, a model without waveform input reproduces the TCN’s AUC, per-window normalisation removes most of the TCN’s advantage, and the score does not change with the distance to the onset. Within a station, the triggering clips are the quieter ones, which is what a ratio detector would produce.
+
+Two statements must be kept apart. A *predictive signal associated with pre-onset seismic waveforms* is a statistical claim: a model separates pre-onset windows from matched control windows above chance, on events it has not seen. A *physical earthquake precursor* is a claim about mechanism: a signal tied to a process in the source region, that replicates elsewhere and survives alternative explanations. We found the first claim unsupported in this dataset: the primary model’s AUC of 0.510 equals the station-only control at 0.510. The second claim would need more than the first, namely independent regions, a physical link, and a rejection of other sources of variation such as unlisted small events and noise sources. The earlier high scores support neither.
+
+The g = 0 results act as a positive control. When the window can contain the arrival, four models reach 0.570–0.620, and the separation is strongest for events within 200 km. The same pipeline therefore finds a real signal when one exists, which makes the null at g ≥ 10 s harder to attribute to a broken design. This separation is detection of the arrival, not anticipation of the event, and it belongs to the early-warning regime, not to forecasting.
+
+For future work on pre-event classification we suggest six checks before any claim of forecasting or precursors:
+
+- report station-only and amplitude-only baselines next to the model;
+
+- draw negatives from the same station, hour and trace as the positives;
+
+- define positives from a catalogue and not from a detector, with the window ending before the predicted arrival by more than the arrival-time error;
+
+- split by event and report the number of independent events;
+
+- report performance against lead time, so that detection and anticipation can be told apart;
+
+- commit an analysis plan, with a minimum effect size, before training.
+
+The null result has limits. It applies to small models trained on 527 events, to events of M ≥ 3 within 400 km, to windows of 30 s, to leads up to 60 s, and to one region. The earlier framing used horizons of minutes; we did not test those in the station-matched design. Absence of evidence in these models is not evidence of absence in nature.
+
+## Limitations
+
+- **One region.** All data come from seven stations in Kazakhstan and Kyrgyzstan. We have no independent validation from another region, so the findings say nothing about generalisation beyond this area.
+
+- **Few independent units in the clip protocol.** The test sets have 17 and 35 clusters, not 8,640 or 19,080 windows. A cluster can touch several catalogue events, and catalogue completeness below M 3 is unknown (the USGS catalogue has nothing below M 3.9 in the study box).
+
+- **Labels from a detector.** In the clip protocol the onset is the first STA/LTA trigger, not a catalogue origin, so the label depends on station sensitivity by construction.
+
+- **Limited stratum in the station-matched test.** It covers M ≥ 3 within 400 km, 30 s windows, leads of 0–60 s and small models. Unlisted small events could remain in the negatives despite the STA/LTA screen, and negatives come from 20–70 min before the origin, so slow noise drift is not excluded. Leads of minutes were not tested. Power for single strata (magnitude or distance bins, single stations) is lower than for the pooled test.
+
+- **Analysis plan.** The plan set no minimum effect size and was amended twice before training. Our reading of the primary result against the station-only control was made after the results were known.
+
+- **No full-stream evaluation.** We did not run a gated detection pipeline on days of continuous data, so false alarms per day and end-to-end detection probability are not reported.
+
+- **No multi-station or physical validation.** The classifier uses one station at a time and non-causal convolutions, and no physical mechanism was tested.
+
+## Conclusions
+
+A TCN score of ROC-AUC 0.967 on pre-onset windows was reproduced by station identity alone (0.954), and it fell to 0.502–0.563 on station-balanced subsamples. In a station-matched test built from continuous data, with event-disjoint chronological splits and a pre-specified plan, the primary model scored 0.510 (0.502–0.519), the same as the station-only control, and no model separated the classes when the window ended 10 s or more before the predicted P arrival. We therefore find no evidence of a pre-onset waveform signal beyond station and noise level in this region and magnitude range, and we do not claim earthquake forecasting or a physical precursor. Models separated the classes only when the window contained the arrival, which is detection. Credible tests of pre-event classification need station-matched negatives, catalogue-defined labels, event-level splits, lead-time analysis and an analysis plan committed in advance; we release code and plans so that others can run them on other regions.
+
+## Code and data availability
+
+**Code availability.** The code, the analysis plans (commits ecdfb4d and e4b5cf5), the results manifest and the notebook that regenerates every table are deposited at Zenodo: \[DOI to be inserted after the release\]. The archive contains a fetch script and a manifest of request parameters and checksums for the IRIS segments; the raw waveforms are not redistributed.
+
+**Data availability.** Waveforms are public from the IRIS Data Management Center (networks KC, KR and QZ) through the dataselect service. Event catalogues are public from the EMSC and the USGS. The derived window tables, the cluster table (Supplementary Table S1) and the event table (Supplementary Table S2) are in the Zenodo archive.
+
+**Author contributions, competing interests, funding.** \[Authors to reuse the original statements and update them if the author list changes; declare any AI-assisted writing or coding according to the journal policy.\]
+
+## References
+
+1.  Allen, R. M. & Melgar, D. Earthquake early warning: advances, scientific challenges, and societal needs. Annu. Rev. Earth Planet. Sci. 47, 361–388 (2019).
+
+2.  Allen, R. V. Automatic earthquake recognition and timing from single traces. Bull. Seismol. Soc. Am. 68, 1521–1532 (1978).
+
+3.  Trnkoczy, A. Understanding and parameter setting of STA/LTA trigger algorithm. In New Manual of Seismological Observatory Practice 2 (NMSOP-2) (GFZ German Research Centre for Geosciences, 2012).
+
+4.  Mousavi, S. M., Ellsworth, W. L., Zhu, W., Chuang, L. Y. & Beroza, G. C. Earthquake Transformer: an attentive deep-learning model for simultaneous earthquake detection and phase picking. Nat. Commun. 11, 3952 (2020).
+
+5.  Zhu, W. & Beroza, G. C. PhaseNet: a deep-neural-network-based seismic arrival-time picking method. Geophys. J. Int. 216, 261–273 (2019).
+
+6.  Jordan, T. H. et al. Operational earthquake forecasting: state of knowledge and guidelines for utilization. Ann. Geophys. 54, 315–391 (2011).
+
+7.  Geller, R. J. Earthquake prediction: a critical review. Geophys. J. Int. 131, 425–450 (1997).
+
+8.  Mignan, A. & Broccardo, M. Neural network applications in earthquake prediction (1994–2019): meta-analytic and statistical insights on their limitations. Seismol. Res. Lett. 91, 2330–2342 (2020).
+
+9.  Mousavi, S. M. & Beroza, G. C. Deep-learning seismology. Science 377, eabm4470 (2022).
+
+10. Geirhos, R. et al. Shortcut learning in deep neural networks. Nat. Mach. Intell. 2, 665–673 (2020).
+
+11. Mousavi, S. M., Zhu, W., Sheng, Y. & Beroza, G. C. CRED: a deep residual network of convolutional and recurrent units for earthquake signal detection. Sci. Rep. 9, 10267 (2019).
+
+12. Perol, T., Gharbi, M. & Denolle, M. Convolutional neural network for earthquake detection and location. Sci. Adv. 4, e1700578 (2018).
+
+13. Woollam, J. et al. SeisBench: a toolbox for machine learning in seismology. Seismol. Res. Lett. 93, 1695–1709 (2022).
+
+14. Münchmeyer, J., Bindi, D., Leser, U. & Tilmann, F. The transformer earthquake alerting model: a new versatile approach to earthquake early warning. Geophys. J. Int. 225, 646–656 (2021).
+
+15. Kennett, B. L. N. & Engdahl, E. R. Traveltimes for global earthquake location and phase identification. Geophys. J. Int. 105, 429–465 (1991).
+
+16. Beyreuther, M. et al. ObsPy: a Python toolbox for seismology. Seismol. Res. Lett. 81, 530–533 (2010).
+
+17. Crotwell, H. P., Owens, T. J. & Ritsema, J. The TauP Toolkit: flexible seismic travel-time and ray-path utilities. Seismol. Res. Lett. 70, 154–160 (1999).
+
+18. Bai, S., Kolter, J. Z. & Koltun, V. An empirical evaluation of generic convolutional and recurrent networks for sequence modeling. Preprint at https://arxiv.org/abs/1803.01271 (2018).
+
+19. He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. Proc. CVPR 770–778 (2016).
+
+20. Kingma, D. P. & Ba, J. Adam: a method for stochastic optimization. Proc. ICLR (2015).
