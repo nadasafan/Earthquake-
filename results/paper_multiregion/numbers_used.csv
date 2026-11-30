@@ -1,131 +1,4 @@
 number,source_file,row,key
-3401,multiregion_funnel.csv,region=northern_chile,northern_chile.kept_pairs
-3401,multiregion_funnel.csv,region=northern_chile,northern_chile.requested
-1304,multiregion_funnel.csv,region=northern_chile,northern_chile.http_404
-2094,multiregion_funnel.csv,region=northern_chile,northern_chile.readable
-1500,multiregion_funnel.csv,region=northern_chile,northern_chile.stalta_drop
-590,multiregion_funnel.csv,region=northern_chile,northern_chile.windows
-96,multiregion_funnel.csv,region=northern_chile,northern_chile.test_groups
-0.3834166421640694,multiregion_funnel.csv,region=northern_chile,northern_chile.frac_404
-0.7163323782234957,multiregion_funnel.csv,region=northern_chile,northern_chile.frac_stalta_of_readable
-1542,multiregion_funnel.csv,region=anza_california,anza_california.kept_pairs
-1542,multiregion_funnel.csv,region=anza_california,anza_california.requested
-653,multiregion_funnel.csv,region=anza_california,anza_california.http_404
-887,multiregion_funnel.csv,region=anza_california,anza_california.readable
-367,multiregion_funnel.csv,region=anza_california,anza_california.stalta_drop
-517,multiregion_funnel.csv,region=anza_california,anza_california.windows
-44,multiregion_funnel.csv,region=anza_california,anza_california.test_groups
-0.4234760051880674,multiregion_funnel.csv,region=anza_california,anza_california.frac_404
-0.4137542277339346,multiregion_funnel.csv,region=anza_california,anza_california.frac_stalta_of_readable
-920,multiregion_funnel.csv,region=turkey,turkey.kept_pairs
-920,multiregion_funnel.csv,region=turkey,turkey.requested
-113,multiregion_funnel.csv,region=turkey,turkey.http_404
-650,multiregion_funnel.csv,region=turkey,turkey.readable
-28,multiregion_funnel.csv,region=turkey,turkey.stalta_drop
-622,multiregion_funnel.csv,region=turkey,turkey.windows
-82,multiregion_funnel.csv,region=turkey,turkey.test_groups
-0.1228260869565217,multiregion_funnel.csv,region=turkey,turkey.frac_404
-0.043076923076923,multiregion_funnel.csv,region=turkey,turkey.frac_stalta_of_readable
-0.5310545962410986,multiregion_primary_table.csv,g=10 within,northern_chile.M1.auc
-0.0144807829299615,multiregion_paired.csv,control=log_rms,northern_chile.M1.delta_best
-0.5182998133570957,multiregion_primary_table.csv,g=10 within,northern_chile.M2_tcn.auc
-0.0017260000459586,multiregion_paired.csv,control=log_rms,northern_chile.M2_tcn.delta_best
-0.5424478561598541,multiregion_primary_table.csv,g=10 within,northern_chile.M2_gbm.auc
-0.025874042848717,multiregion_paired.csv,control=log_rms,northern_chile.M2_gbm.delta_best
-0.5035494862925294,multiregion_primary_table.csv,g=10 within,anza_california.M1.auc
--0.0236073106510402,multiregion_paired.csv,control=station_onehot,anza_california.M1.delta_best
-0.5071936255528593,multiregion_primary_table.csv,g=10 within,anza_california.M2_tcn.auc
--0.0199631713907103,multiregion_paired.csv,control=station_onehot,anza_california.M2_tcn.delta_best
-0.4812802244135818,multiregion_primary_table.csv,g=10 within,anza_california.M2_gbm.auc
--0.0458765725299877,multiregion_paired.csv,control=station_onehot,anza_california.M2_gbm.delta_best
-0.5015383146351095,multiregion_primary_table.csv,g=10 within,turkey.M1.auc
--0.0061577092140272,multiregion_paired.csv,control=log_rms,turkey.M1.delta_best
-0.5076308821720582,multiregion_primary_table.csv,g=10 within,turkey.M2_tcn.auc
--6.514167707849516e-05,multiregion_paired.csv,control=log_rms,turkey.M2_tcn.delta_best
-0.4852229544704184,multiregion_primary_table.csv,g=10 within,turkey.M2_gbm.auc
--0.0224730693787182,multiregion_paired.csv,control=log_rms,turkey.M2_gbm.delta_best
-0.5764086082571808,multiregion_g_curve.csv,within,anza_california.M1.g0
-0.5035494862925294,multiregion_g_curve.csv,within,anza_california.M1.g10
-0.4904755451150464,multiregion_g_curve.csv,within,anza_california.M1.g30
-0.4885211764503416,multiregion_g_curve.csv,within,anza_california.M1.g60
-0.8241638270776326,multiregion_g_curve.csv,within,anza_california.M2_gbm.g0
-0.4812802244135818,multiregion_g_curve.csv,within,anza_california.M2_gbm.g10
-0.4748825442717744,multiregion_g_curve.csv,within,anza_california.M2_gbm.g30
-0.511245417935877,multiregion_g_curve.csv,within,anza_california.M2_gbm.g60
-0.7605419742888121,multiregion_g_curve.csv,within,anza_california.M2_tcn.g0
-0.5071936255528593,multiregion_g_curve.csv,within,anza_california.M2_tcn.g10
-0.5276902954893559,multiregion_g_curve.csv,within,anza_california.M2_tcn.g30
-0.4945628323609892,multiregion_g_curve.csv,within,anza_california.M2_tcn.g60
-0.5162303520858619,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M1.g0
-0.5102068054927562,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M1.g10
-0.5096046140289643,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M1.g30
-0.5113441338523226,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M1.g60
-0.6201735235226302,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_gbm.g0
-0.504488517150155,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_gbm.g10
-0.5076729368450695,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_gbm.g30
-0.4969148588807689,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_gbm.g60
-0.5703897803082585,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_tcn.g0
-0.4992793368527377,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_tcn.g10
-0.5031461410498455,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_tcn.g30
-0.5002791446281704,multiregion_g_curve.csv,within,kazakhstan_kyrgyzstan.M2_tcn.g60
-0.663709572406468,multiregion_g_curve.csv,within,northern_chile.M1.g0
-0.5310545962410986,multiregion_g_curve.csv,within,northern_chile.M1.g10
-0.5394133131796444,multiregion_g_curve.csv,within,northern_chile.M1.g30
-0.5425576461036059,multiregion_g_curve.csv,within,northern_chile.M1.g60
-0.7403684856902852,multiregion_g_curve.csv,within,northern_chile.M2_gbm.g0
-0.5424478561598541,multiregion_g_curve.csv,within,northern_chile.M2_gbm.g10
-0.5154899567734013,multiregion_g_curve.csv,within,northern_chile.M2_gbm.g30
-0.5445000344689358,multiregion_g_curve.csv,within,northern_chile.M2_gbm.g60
-0.6158258374036466,multiregion_g_curve.csv,within,northern_chile.M2_tcn.g0
-0.5182998133570957,multiregion_g_curve.csv,within,northern_chile.M2_tcn.g10
-0.5138820447483385,multiregion_g_curve.csv,within,northern_chile.M2_tcn.g30
-0.4982216582366714,multiregion_g_curve.csv,within,northern_chile.M2_tcn.g60
-0.5148154831651248,multiregion_g_curve.csv,within,turkey.M1.g0
-0.5015383146351095,multiregion_g_curve.csv,within,turkey.M1.g10
-0.5070094062963275,multiregion_g_curve.csv,within,turkey.M1.g30
-0.5083919473558144,multiregion_g_curve.csv,within,turkey.M1.g60
-0.6165692104019524,multiregion_g_curve.csv,within,turkey.M2_gbm.g0
-0.4852229544704184,multiregion_g_curve.csv,within,turkey.M2_gbm.g10
-0.4789956529057234,multiregion_g_curve.csv,within,turkey.M2_gbm.g30
-0.4959972260165338,multiregion_g_curve.csv,within,turkey.M2_gbm.g60
-0.5769541693910184,multiregion_g_curve.csv,within,turkey.M2_tcn.g0
-0.5076308821720582,multiregion_g_curve.csv,within,turkey.M2_tcn.g10
-0.5092169403965793,multiregion_g_curve.csv,within,turkey.M2_tcn.g30
-0.5107888373869529,multiregion_g_curve.csv,within,turkey.M2_tcn.g60
-0.5315375315544653,multiregion_transfer.csv,g=10,loso.northern_chile.M1.auc
-0.5175216503575902,multiregion_transfer.csv,g=10,loso.northern_chile.M2_tcn.auc
-0.520819653269672,multiregion_transfer.csv,g=10,loso.northern_chile.M2_gbm.auc
-0.4773756667252798,multiregion_transfer.csv,g=10,loso.anza_california.M1.auc
-0.532577981737798,multiregion_transfer.csv,g=10,loso.anza_california.M2_tcn.auc
-0.5158834214624834,multiregion_transfer.csv,g=10,loso.anza_california.M2_gbm.auc
-0.5042016068835066,multiregion_transfer.csv,g=10,loso.turkey.M1.auc
-0.525480770198068,multiregion_transfer.csv,g=10,loso.turkey.M2_tcn.auc
-0.5189549364975481,multiregion_transfer.csv,g=10,loso.turkey.M2_gbm.auc
-0.4997538157780691,multiregion_transfer.csv,g=10,loso.kazakhstan_kyrgyzstan.M1.auc
-0.5104571862354926,multiregion_transfer.csv,g=10,loso.kazakhstan_kyrgyzstan.M2_tcn.auc
-0.4995948814794936,multiregion_transfer.csv,g=10,loso.kazakhstan_kyrgyzstan.M2_gbm.auc
-0.5020278385939305,multiregion_transfer.csv,g=10,pooled.kazakhstan_kyrgyzstan.M1.auc
-0.4887356794337902,multiregion_transfer.csv,g=10,pooled.northern_chile.M1.auc
-0.5198427039771456,multiregion_transfer.csv,g=10,pooled.anza_california.M1.auc
-0.5108823015323264,multiregion_transfer.csv,g=10,pooled.turkey.M1.auc
-0.5128231252672095,multiregion_transfer.csv,g=10,pooled.all.M1.auc
-0.499670923466838,multiregion_transfer.csv,g=10,pooled.kazakhstan_kyrgyzstan.M2_tcn.auc
-0.5181989598041143,multiregion_transfer.csv,g=10,pooled.northern_chile.M2_tcn.auc
-0.5107678506892457,multiregion_transfer.csv,g=10,pooled.anza_california.M2_tcn.auc
-0.5022520408361439,multiregion_transfer.csv,g=10,pooled.turkey.M2_tcn.auc
-0.5053267965379762,multiregion_transfer.csv,g=10,pooled.all.M2_tcn.auc
-0.5105106796800013,multiregion_transfer.csv,g=10,pooled.kazakhstan_kyrgyzstan.M2_gbm.auc
-0.5149320706638717,multiregion_transfer.csv,g=10,pooled.northern_chile.M2_gbm.auc
-0.4725183712805686,multiregion_transfer.csv,g=10,pooled.anza_california.M2_gbm.auc
-0.5060577713616148,multiregion_transfer.csv,g=10,pooled.turkey.M2_gbm.auc
-0.5053475330551748,multiregion_transfer.csv,g=10,pooled.all.M2_gbm.auc
-0.42,multiregion_power.csv,AUC 0.55,northern_chile.power
-0.579,multiregion_min_detectable_auc.csv,power>=0.80,northern_chile.mda
-0.37,multiregion_power.csv,AUC 0.55,anza_california.power
-0.585,multiregion_min_detectable_auc.csv,power>=0.80,anza_california.mda
-0.425,multiregion_power.csv,AUC 0.55,turkey.power
-0.569,multiregion_min_detectable_auc.csv,power>=0.80,turkey.mda
-plotted,phase3b_arrival_curve.csv,all rows,figure1
 17d405271e1bf9a1fe4671894e983e19965f9522,multiregion_provenance.md,,plan_commit
 76685bb506bd6dda55b0332c38c897022d48fc58,multiregion_provenance.md,,amendment_commit
 2026-11-28T21:04:22+02:00,multiregion_provenance.md,,first_waveform_request
@@ -139,28 +12,150 @@ plotted,phase3b_arrival_curve.csv,all rows,figure1
 0.4137542277339346,multiregion_funnel.csv,,anza.stalta_frac
 0.3834166421640694,multiregion_funnel.csv,,chile.frac404
 0.4234760051880674,multiregion_funnel.csv,,anza.frac404
+0.5496237779485622,multiregion_placebo_diagnostic.csv,g=10,northern_chile.placebo_auc
+590,multiregion_placebo_diagnostic.csv,,northern_chile.n_placebo
+44.5,multiregion_placebo_diagnostic.csv,,northern_chile.median_lead
+0.5231400485242464,multiregion_controls.csv,,northern_chile.placebo.lo
+0.5799794225630243,multiregion_controls.csv,,northern_chile.placebo.hi
+0.5104970675872,multiregion_controls.csv,g=10,northern_chile.hour_of_day.auc
+0.4867184660109543,multiregion_controls.csv,,northern_chile.hour_of_day.lo
+0.5368344669976477,multiregion_controls.csv,,northern_chile.hour_of_day.hi
+0.500328731517629,multiregion_controls.csv,g=10,northern_chile.day_of_week.auc
+0.4800257939841288,multiregion_controls.csv,,northern_chile.day_of_week.lo
+0.519419561948056,multiregion_controls.csv,,northern_chile.day_of_week.hi
+-0.0418231479192183,multiregion_placebo_diagnostic.csv,,northern_chile.mean_log_rms_diff
+0.5356828940734494,multiregion_placebo_diagnostic.csv,g=10,anza_california.placebo_auc
+512,multiregion_placebo_diagnostic.csv,,anza_california.n_placebo
+44.0,multiregion_placebo_diagnostic.csv,,anza_california.median_lead
+0.5005548016783381,multiregion_controls.csv,,anza_california.placebo.lo
+0.5655396303227201,multiregion_controls.csv,,anza_california.placebo.hi
+0.5011465916326776,multiregion_controls.csv,g=10,anza_california.hour_of_day.auc
+0.446633946194317,multiregion_controls.csv,,anza_california.hour_of_day.lo
+0.551201442369246,multiregion_controls.csv,,anza_california.hour_of_day.hi
+0.4664734885642005,multiregion_controls.csv,g=10,anza_california.day_of_week.auc
+0.4135078239071024,multiregion_controls.csv,,anza_california.day_of_week.lo
+0.5182528331058047,multiregion_controls.csv,,anza_california.day_of_week.hi
+-0.0365957180038094,multiregion_placebo_diagnostic.csv,,anza_california.mean_log_rms_diff
+0.5060585805749946,multiregion_placebo_diagnostic.csv,g=10,turkey.placebo_auc
+616,multiregion_placebo_diagnostic.csv,,turkey.n_placebo
+45.0,multiregion_placebo_diagnostic.csv,,turkey.median_lead
+0.4926925856278032,multiregion_controls.csv,,turkey.placebo.lo
+0.5220486538351562,multiregion_controls.csv,,turkey.placebo.hi
+0.4766966776935476,multiregion_controls.csv,g=10,turkey.hour_of_day.auc
+0.4499705946313006,multiregion_controls.csv,,turkey.hour_of_day.lo
+0.500648233541949,multiregion_controls.csv,,turkey.hour_of_day.hi
+0.483661172647293,multiregion_controls.csv,g=10,turkey.day_of_week.auc
+0.4683855567975367,multiregion_controls.csv,,turkey.day_of_week.lo
+0.4948086689853448,multiregion_controls.csv,,turkey.day_of_week.hi
+0.0043015480041504,multiregion_placebo_diagnostic.csv,,turkey.mean_log_rms_diff
+0.0357576910408853,multiregion_paired.csv,northern_chile M2_tcn vs permutation,odd.min_effect
+0.001448134993861,multiregion_paired.csv,,odd.dlo
+0.0697805763603729,multiregion_paired.csv,,odd.dhi
+0.42,multiregion_power.csv,,chile.power
+0.37,multiregion_power.csv,,anza.power
+0.425,multiregion_power.csv,,turkey.power
+0.663709572406468,multiregion_g_curve.csv,,northern_chile.M1.g0
+0.6048574796818511,multiregion_g_curve.csv,,northern_chile.M1.g0.lo
+0.7213166702506574,multiregion_g_curve.csv,,northern_chile.M1.g0.hi
+0.6158258374036466,multiregion_g_curve.csv,,northern_chile.M2_tcn.g0
+0.5726100232630292,multiregion_g_curve.csv,,northern_chile.M2_tcn.g0.lo
+0.6610664147063232,multiregion_g_curve.csv,,northern_chile.M2_tcn.g0.hi
+0.7403684856902852,multiregion_g_curve.csv,,northern_chile.M2_gbm.g0
+0.6708186583155474,multiregion_g_curve.csv,,northern_chile.M2_gbm.g0.lo
+0.8067867970137597,multiregion_g_curve.csv,,northern_chile.M2_gbm.g0.hi
+0.5764086082571808,multiregion_g_curve.csv,,anza_california.M1.g0
+0.5153864801705601,multiregion_g_curve.csv,,anza_california.M1.g0.lo
+0.6441965152247886,multiregion_g_curve.csv,,anza_california.M1.g0.hi
+0.7605419742888121,multiregion_g_curve.csv,,anza_california.M2_tcn.g0
+0.687995711473722,multiregion_g_curve.csv,,anza_california.M2_tcn.g0.lo
+0.8333951610109159,multiregion_g_curve.csv,,anza_california.M2_tcn.g0.hi
+0.8241638270776326,multiregion_g_curve.csv,,anza_california.M2_gbm.g0
+0.7543008980670662,multiregion_g_curve.csv,,anza_california.M2_gbm.g0.lo
+0.8893149500308105,multiregion_g_curve.csv,,anza_california.M2_gbm.g0.hi
+0.5148154831651248,multiregion_g_curve.csv,,turkey.M1.g0
+0.4814741976197149,multiregion_g_curve.csv,,turkey.M1.g0.lo
+0.5516832007886879,multiregion_g_curve.csv,,turkey.M1.g0.hi
+0.5769541693910184,multiregion_g_curve.csv,,turkey.M2_tcn.g0
+0.5396955694917965,multiregion_g_curve.csv,,turkey.M2_tcn.g0.lo
+0.6198219095998955,multiregion_g_curve.csv,,turkey.M2_tcn.g0.hi
+0.6165692104019524,multiregion_g_curve.csv,,turkey.M2_gbm.g0
+0.5662311433346594,multiregion_g_curve.csv,,turkey.M2_gbm.g0.lo
+0.6685851691478878,multiregion_g_curve.csv,,turkey.M2_gbm.g0.hi
+0.5162303520858619,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M1.g0
+0.5060321991005561,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M1.g0.lo
+0.5272105747969913,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M1.g0.hi
+0.5703897803082585,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_tcn.g0
+0.5517163256732374,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_tcn.g0.lo
+0.5898881081675019,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_tcn.g0.hi
+0.6201735235226302,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_gbm.g0
+0.591319741407201,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_gbm.g0.lo
+0.6501302719081123,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_gbm.g0.hi
+0.5310545962410986,multiregion_g_curve.csv,,chile.M1.g10
+0.4934953009124459,multiregion_g_curve.csv,,chile.M1.g10.lo
+0.5703441987528493,multiregion_g_curve.csv,,chile.M1.g10.hi
+0.0144807829299615,multiregion_paired.csv,,chile.M1.g10.delta
+-0.0103124404570778,multiregion_paired.csv,,chile.M1.g10.dlo
+False,multiregion_paired.csv,,chile.M1.g10.min_effect
+0.5394133131796444,multiregion_g_curve.csv,,chile.M1.g30
+0.5072539444994334,multiregion_g_curve.csv,,chile.M1.g30.lo
+0.5752147576380472,multiregion_g_curve.csv,,chile.M1.g30.hi
+0.0231529118591011,multiregion_chile_m1_extra_paired.csv,,chile.M1.g30.delta
+0.002031549332338,multiregion_chile_m1_extra_paired.csv,,chile.M1.g30.dlo
+False,multiregion_chile_m1_extra_paired.csv,,chile.M1.g30.min_effect
+0.5425576461036059,multiregion_g_curve.csv,,chile.M1.g60
+0.5101005546914106,multiregion_g_curve.csv,,chile.M1.g60.lo
+0.5771091298641752,multiregion_g_curve.csv,,chile.M1.g60.hi
+0.0167736054762202,multiregion_chile_m1_extra_paired.csv,,chile.M1.g60.delta
+-0.0008898856536752,multiregion_chile_m1_extra_paired.csv,,chile.M1.g60.dlo
+False,multiregion_chile_m1_extra_paired.csv,,chile.M1.g60.min_effect
+0.5421727429868481,multiregion_model_summary.csv,,chile.M1.zeroshot.auc
+0.5127640846690262,multiregion_model_summary.csv,,chile.M1.zeroshot.lo
+0.5739999624383251,multiregion_model_summary.csv,,chile.M1.zeroshot.hi
+0.025598929675711,multiregion_paired.csv,,chile.M1.zeroshot.delta
+-0.0042474727212602,multiregion_paired.csv,,chile.M1.zeroshot.dlo
+False,multiregion_paired.csv,,chile.M1.zeroshot.min_effect
+0.5315375315544653,multiregion_transfer.csv,,chile.M1.loso.auc
+0.5224453337084223,multiregion_transfer.csv,,chile.M1.loso.lo
+0.5406674466647805,multiregion_transfer.csv,,chile.M1.loso.hi
+0.0070412398240343,multiregion_paired.csv,,chile.M1.loso.delta
+-0.0030972384007895,multiregion_paired.csv,,chile.M1.loso.dlo
+False,multiregion_paired.csv,,chile.M1.loso.min_effect
+0.510206764177435,multiregion_kz_refit_m1.json,,m1.auc
+0.5020375125473278,multiregion_kz_refit_m1.json,,m1.lo
+0.519160674452111,multiregion_kz_refit_m1.json,,m1.hi
+True,multiregion_kz_refit_m1.json,,m1.reproduces
+0.4992790476454894,multiregion_kz_refit_m2.json,,M2_tcn.auc
+0.48323955953088943,multiregion_kz_refit_m2.json,,M2_tcn.lo
+0.5115260992533237,multiregion_kz_refit_m2.json,,M2_tcn.hi
+0.4992793368527377,multiregion_kz_refit_m2.json,,M2_tcn.archived_auc
+0.4845781027462271,multiregion_kz_refit_m2.json,,M2_tcn.archived_lo
+0.513944952918793,multiregion_kz_refit_m2.json,,M2_tcn.archived_hi
+False,multiregion_kz_refit_m2.json,,M2_tcn.reproduces
+0.5044884964924945,multiregion_kz_refit_m2.json,,M2_gbm.auc
+0.48468563514709373,multiregion_kz_refit_m2.json,,M2_gbm.lo
+0.5256822744056713,multiregion_kz_refit_m2.json,,M2_gbm.hi
+0.504488517150155,multiregion_kz_refit_m2.json,,M2_gbm.archived_auc
+0.4824024424594937,multiregion_kz_refit_m2.json,,M2_gbm.archived_lo
+0.5277274850019038,multiregion_kz_refit_m2.json,,M2_gbm.archived_hi
+False,multiregion_kz_refit_m2.json,,M2_gbm.reproduces
 0.5128231252672095,multiregion_transfer.csv,,pooled.M1.auc
 0.5052009238975798,multiregion_transfer.csv,,pooled.M1.lo
 0.5201350417027917,multiregion_transfer.csv,,pooled.M1.hi
 0.0014604988269439,multiregion_paired.csv,,pooled.M1.delta
 -0.0056439063018688,multiregion_paired.csv,,pooled.M1.dlo
 0.0101956918121564,multiregion_paired.csv,,pooled.M1.dhi
-0.0357576910408853,multiregion_paired.csv,northern_chile M2_tcn vs permutation,odd.min_effect
-0.5496237779485622,multiregion_placebo_diagnostic.csv,,northern_chile.placebo_auc
-0.5356828940734494,multiregion_placebo_diagnostic.csv,,anza_california.placebo_auc
-0.5060585805749946,multiregion_placebo_diagnostic.csv,,turkey.placebo_auc
-0.5764086082571808,multiregion_g_curve.csv,,anza_california.M1.g0
-0.8241638270776326,multiregion_g_curve.csv,,anza_california.M2_gbm.g0
-0.7605419742888121,multiregion_g_curve.csv,,anza_california.M2_tcn.g0
-0.5162303520858619,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M1.g0
-0.6201735235226302,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_gbm.g0
-0.5703897803082585,multiregion_g_curve.csv,,kazakhstan_kyrgyzstan.M2_tcn.g0
-0.663709572406468,multiregion_g_curve.csv,,northern_chile.M1.g0
-0.7403684856902852,multiregion_g_curve.csv,,northern_chile.M2_gbm.g0
-0.6158258374036466,multiregion_g_curve.csv,,northern_chile.M2_tcn.g0
-0.5148154831651248,multiregion_g_curve.csv,,turkey.M1.g0
-0.6165692104019524,multiregion_g_curve.csv,,turkey.M2_gbm.g0
-0.5769541693910184,multiregion_g_curve.csv,,turkey.M2_tcn.g0
+0.42,multiregion_power.csv,,northern_chile.power
+0.579,multiregion_min_detectable_auc.csv,,northern_chile.mda
+0.37,multiregion_power.csv,,anza_california.power
+0.585,multiregion_min_detectable_auc.csv,,anza_california.mda
+0.425,multiregion_power.csv,,turkey.power
+0.569,multiregion_min_detectable_auc.csv,,turkey.mda
+0.5496237779485622,multiregion_margin_check.csv,g=10 above 0.52,outside.northern_chile.placebo
+0.5271567969435696,multiregion_margin_check.csv,g=10 above 0.52,outside.anza_california.station_onehot
+0.4664734885642005,multiregion_margin_check.csv,g=10 below 0.48,outside.anza_california.day_of_week
+0.5356828940734494,multiregion_margin_check.csv,g=10 above 0.52,outside.anza_california.placebo
+0.471066308706352,multiregion_margin_check.csv,g=10 below 0.48,outside.anza_california.permutation
+0.4766966776935476,multiregion_margin_check.csv,g=10 below 0.48,outside.turkey.hour_of_day
 36,multiregion_strata.csv,n_pos<20,n_thin_cells
 6,multiregion_strata.csv,g=10,thin.northern_chile.M1.3<=M<4
 6,multiregion_strata.csv,g=0,thin.northern_chile.M1.3<=M<4
@@ -198,12 +193,6 @@ plotted,phase3b_arrival_curve.csv,all rows,figure1
 8,multiregion_strata.csv,g=0,thin.turkey.M2_tcn.3<=M<4
 8,multiregion_strata.csv,g=10,thin.turkey.M2_gbm.3<=M<4
 8,multiregion_strata.csv,g=0,thin.turkey.M2_gbm.3<=M<4
-0.5496237779485622,multiregion_margin_check.csv,g=10 above 0.52,outside.northern_chile.placebo
-0.5271567969435696,multiregion_margin_check.csv,g=10 above 0.52,outside.anza_california.station_onehot
-0.4664734885642005,multiregion_margin_check.csv,g=10 below 0.48,outside.anza_california.day_of_week
-0.5356828940734494,multiregion_margin_check.csv,g=10 above 0.52,outside.anza_california.placebo
-0.471066308706352,multiregion_margin_check.csv,g=10 below 0.48,outside.anza_california.permutation
-0.4766966776935476,multiregion_margin_check.csv,g=10 below 0.48,outside.turkey.hour_of_day
-True,multiregion_kz_refit_m1.json,,m1.reproduces
-False,multiregion_kz_refit_m2.json,,M2_tcn.reproduces
-False,multiregion_kz_refit_m2.json,,M2_gbm.reproduces
+2026-11-30,multiregion_outcomes.txt,finish script completion date,posthoc_finish_date
+0.4814741976197149,multiregion_g_curve.csv,,turkey.M1.g0.lo_note
+0.5060321991005561,multiregion_g_curve.csv,,kz.M1.g0.lo_note
