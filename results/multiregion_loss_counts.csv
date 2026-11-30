@@ -1,0 +1,12 @@
+region,reason,n
+anza_california,download_http_404,653
+anza_california,positive_window_not_in_file,3
+anza_california,stalta_in_10min_before_window_end,367
+anza_california,unreadable_or_bad_rate,2
+northern_chile,download_http_404,1304
+northern_chile,positive_window_not_in_file,4
+northern_chile,stalta_in_10min_before_window_end,1500
+northern_chile,unreadable_or_bad_rate,3
+turkey,download_http_404,113
+turkey,stalta_in_10min_before_window_end,28
+turkey,unreadable_or_bad_rate,157

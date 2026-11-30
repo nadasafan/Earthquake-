@@ -1,0 +1,7 @@
+northern_chile: no model exceeded the best control by the minimum-effect rule (realized power at AUC 0.55 is 0.42).
+anza_california: no model exceeded the best control by the minimum-effect rule (realized power at AUC 0.55 is 0.37).
+Turkey: inconclusive. The pre-declared power at AUC 0.55 is 0.45, and the realized power is 0.42. A null here is not reported as absence of a signal.
+Note: northern_chile M2_tcn vs permutation has min_effect=True (delta 0.036, 0.001 to 0.070), but that control is not the best control, so the claim rule is not met.
+Placebo northern_chile: AUC 0.550 is outside the +/-0.02 margin. Placebo AUC exceeds the +/-0.02 margin. Placebo windows are earlier segments of the same downloaded files as the g=10 positives. A separation there can arise from station or ambient structure that is shared within a file and is not evidence of anticipation at g = 10 s.
+Placebo anza_california: AUC 0.536 is outside the +/-0.02 margin. Placebo AUC exceeds the +/-0.02 margin. Placebo windows are earlier segments of the same downloaded files as the g=10 positives. A separation there can arise from station or ambient structure that is shared within a file and is not evidence of anticipation at g = 10 s.
+Outcome: mixed or underpowered. No model exceeded the best control by the minimum effect in any region; every region had power <= 0.42 at AUC 0.55, so the within-region results are inconclusive rather than evidence of absence.

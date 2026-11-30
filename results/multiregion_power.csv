@@ -1,0 +1,4 @@
+region,target_auc,power,min_detectable_auc_power_0.80,n_test_groups,n_test_windows,n_test_pos
+northern_chile,0.55,0.42,0.579,96,8091,98
+anza_california,0.55,0.37,0.585,44,5618,84
+turkey,0.55,0.425,0.569,82,11049,113

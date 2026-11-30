@@ -1,0 +1,4 @@
+region,region_label,kept_pairs,requested,http_404,readable,stalta_drop,window_outside_file,windows,test_groups,frac_404,frac_stalta_of_readable
+northern_chile,Northern Chile (C1),3401,3401,1304,2094,1500,4,590,96,0.3834166421640694,0.7163323782234957
+anza_california,Anza (AZ),1542,1542,653,887,367,3,517,44,0.42347600518806744,0.4137542277339346
+turkey,Turkey (KO),920,920,113,650,28,0,622,82,0.12282608695652174,0.043076923076923075

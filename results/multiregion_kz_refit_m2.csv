@@ -1,0 +1,3 @@
+model,g,auc,boot_p2.5,boot_p97.5,archived_auc,archived_boot_p2.5,archived_boot_p97.5,reproduces_rounded,label
+M2_tcn,10,0.4992790476454894,0.48323955953088943,0.5115260992533237,0.4992793368527377,0.4845781027462271,0.513944952918793,False,Zero-shot uses a refit of Kazakhstan/Kyrgyzstan M2_tcn at g = 10 s. The refit does not reproduce the archived figure; refit AUC is 0.499 (0.483-0.512).
+M2_gbm,10,0.5044884964924945,0.48468563514709373,0.5256822744056713,0.504488517150155,0.4824024424594937,0.5277274850019038,False,Zero-shot uses a refit of Kazakhstan/Kyrgyzstan M2_gbm at g = 10 s. The refit does not reproduce the archived figure; refit AUC is 0.504 (0.485-0.526).
