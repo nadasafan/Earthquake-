@@ -644,3 +644,30 @@ Main text as defined for the 4,500-word check (Introduction + Related work + Res
 
 Scientific Reports expectation noted: roughly 4,500 words for the main text excluding abstract, Methods, references and legends.
 
+## After section 6 (2026-12-01)
+
+Word counts from `pandoc -t plain` on `manuscript/manuscript.md`:
+
+| Section | Words |
+| --- | ---: |
+| Abstract | 180 |
+| Introduction | 546 |
+| Related work | 304 |
+| Data | 693 |
+| Methods | 1,728 |
+| Results | 2,145 |
+| Discussion, including Future work | 689 |
+| Limitations | 512 |
+| Conclusions | 201 |
+| References | 444 |
+
+Main text (Introduction + Related work + Results + Discussion + Future work + Limitations + Conclusions): **4,397**. Under 4,500. The cutting rule was not applied.
+
+## PDF inspection
+
+`SEEPS_revised_v3.pdf` has 25 pages (pdftoppm -r 80 wrote `manuscript/pdf_pages/page-01.png` through `page-25.png`). LibreOffice is not installed; the PDF was written by Microsoft Word from the docx. Pages 1–25 were rasterized. Pages 1, 5, 8, 12, 16, 18, 22, 23, 24 and 25 were read in full: line numbers and a page number are present, tables stay inside the text block, Figures 1–3 are complete, and the only `⟦` markers are the author-confirmation and catalogue markers listed in OPEN_ITEMS.md. No `??` citations. Table 7 wraps long intervals inside the cells.
+
+## First 40 lines of the converted master
+
+The converted master still opens with the Central Asia title and `Nov 28, 2026 · @nada safan`. That heading is the old title and was not a stop. The new title is in `manuscript/manuscript.md`.
+
