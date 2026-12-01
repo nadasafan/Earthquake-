@@ -34,7 +34,7 @@ Table 6 adds those columns and each row adds up. No unexplained residual.
 
 `results/multiregion_primary_table.csv` has Chile M1 at g = 10 s as 0.531055 (0.493495–0.570344). Rounded to four decimals that is 0.4935–0.5703; rounded to three decimals it is 0.493–0.570. The same endpoints are in `results/multiregion_g_curve.csv`. The manuscript uses three decimals.
 
-The paired-difference interval in `results/paper_multiregion/table_B_within_primary.csv` (−0.010–0.046) is not the interval in `results/multiregion_paired.csv` (−0.0118–0.0402). The manuscript and Table 7 use `multiregion_paired.csv`, which rounds to 0.014 (−0.012 to 0.040). This is not a change to the AUC 0.531.
+The paired-difference interval in `results/paper_multiregion/table_B_within_primary.csv` (−0.010–0.046) is not the interval in `results/multiregion_paired.csv` (−0.0118–0.0402). Rechecked on 1 December 2026: `multiregion_paired.csv` (M1 vs log_rms) gives −0.011785 to 0.040230, while `table_B_within_primary.csv` gives −0.010312 to 0.045563; the M2 rows agree between the files. For the submission version the prose and Table 7 both use `table_B_within_primary.csv`, 0.014 (−0.010 to 0.046), so the text and the table agree. Both intervals include zero. This is not a change to the AUC 0.531. Listed in OPEN_ITEMS item 8.
 
 ## 7. Band-pass
 

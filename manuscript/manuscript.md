@@ -206,21 +206,21 @@ Table 5 and Figure 1 report ROC-AUC against the lead before the predicted arriva
 
 Table 6. Multi-region data funnel at g = 10 s. Each pair is counted once. Readable means one unmasked trace at 100 Hz. Intervals are not applicable; counts are pairs or, in the last two columns, kept windows and test groups. Data: `results/paper_multiregion/table_A_funnel.csv` and `results/multiregion_loss_counts.csv`.
 
-**Within-region results at g = 10 s.** No model in any region met the minimum-effect rule against its best control (Table 7). In Chile, M1 scored AUC 0.531 (95% CI 0.493–0.570); its difference from the best control, log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: text says −0.012 to 0.040; table_B_within_primary.csv and multiregion_paired.csv round to −0.010 to 0.046; multiregion_chile_m1_extra_paired.csv seed 0 with 200 draws rounds to −0.012 to 0.040⟧. At g = 30 s the difference from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 (−0.001 to 0.043): at g = 30 s the lower bound was above zero, but the difference was below the 0.03 minimum effect. Two comparisons exceeded the numerical minimum-effect thresholds against a control that was not the best control, namely Chile M2 (TCN) against the label permutation at g = 10 s (0.036; 0.001–0.070) and Chile M1 against the station one-hot control at g = 60 s (0.036; 0.000–0.074); because the claim rule requires the best control, neither meets the pre-declared claim. Realised power at AUC 0.55 was 0.420 in Chile, 0.370 in Anza and 0.425 in Turkey, and the minimum AUC detectable with power 0.80 was 0.579, 0.585 and 0.569. The pre-declared outcome category is therefore "mixed or underpowered": the within-region results are inconclusive and are not evidence of absence.
+**Within-region results at g = 10 s.** No model in any region met the minimum-effect rule against its best control (Table 7). In Chile, M1 scored AUC 0.531 (95% CI 0.493–0.570); its difference from the best control, log-RMS, was 0.014 (−0.010 to 0.046). At g = 30 s the difference from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 (−0.001 to 0.043): at g = 30 s the lower bound was above zero, but the difference was below the 0.03 minimum effect. Two comparisons exceeded the numerical minimum-effect thresholds against a control that was not the best control, namely Chile M2 (TCN) against the label permutation at g = 10 s (0.036; 0.001–0.070) and Chile M1 against the station one-hot control at g = 60 s (0.036; 0.000–0.074); because the claim rule requires the best control, neither meets the pre-declared claim. Realised power at AUC 0.55 was 0.420 in Chile, 0.370 in Anza and 0.425 in Turkey, and the minimum AUC detectable with power 0.80 was 0.579, 0.585 and 0.569. The pre-declared outcome category is therefore "mixed or underpowered": the within-region results are inconclusive and are not evidence of absence.
 
 | Region | Model | ROC-AUC (95% CI) | Best control | Paired difference (95% CI) | Minimum effect met | Test groups |
 |---|---|---|---|---|---|---|
-| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (−0.010–0.046) | no | 96 |
-| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.039–0.050) | no | 96 |
-| Chile | M2 gradient boosting | 0.542 (0.486–0.601) | log_rms | 0.026 (-0.038–0.092) | no | 96 |
-| Anza | M1 | 0.504 (0.451–0.557) | station_onehot | -0.024 (-0.081–0.035) | no | 44 |
-| Anza | M2 TCN | 0.507 (0.444–0.569) | station_onehot | -0.020 (-0.082–0.041) | no | 44 |
-| Anza | M2 gradient boosting | 0.481 (0.420–0.546) | station_onehot | -0.046 (-0.107–0.020) | no | 44 |
-| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.006 (-0.049–0.038) | no | 82 |
-| Turkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.000 (-0.036–0.037) | no | 82 |
-| Turkey | M2 gradient boosting | 0.485 (0.437–0.532) | log_rms | -0.022 (-0.073–0.027) | no | 82 |
+| Chile | M1 | 0.531 (0.493–0.570) | log-RMS | 0.014 (−0.010 to 0.046) | no | 96 |
+| Chile | M2 TCN | 0.518 (0.496–0.545) | log-RMS | 0.002 (−0.039 to 0.050) | no | 96 |
+| Chile | M2 gradient boosting | 0.542 (0.486–0.601) | log-RMS | 0.026 (−0.038 to 0.092) | no | 96 |
+| Anza | M1 | 0.504 (0.451–0.557) | station one-hot | −0.024 (−0.081 to 0.035) | no | 44 |
+| Anza | M2 TCN | 0.507 (0.444–0.569) | station one-hot | −0.020 (−0.082 to 0.041) | no | 44 |
+| Anza | M2 gradient boosting | 0.481 (0.420–0.546) | station one-hot | −0.046 (−0.107 to 0.020) | no | 44 |
+| Turkey | M1 | 0.502 (0.473–0.533) | log-RMS | −0.006 (−0.049 to 0.038) | no | 82 |
+| Turkey | M2 TCN | 0.508 (0.482–0.538) | log-RMS | 0.000 (−0.036 to 0.037) | no | 82 |
+| Turkey | M2 gradient boosting | 0.485 (0.437–0.532) | log-RMS | −0.022 (−0.073 to 0.027) | no | 82 |
 
-Table 7. Within-region ROC-AUC at g = 10 s for the score averaged over five seeds, with the 95% group-bootstrap interval, and the paired difference from the best control. The minimum-effect rule requires a difference of at least 0.03 whose interval lies above zero. Data: `results/paper_multiregion/table_B_within_primary.csv`. The Chile M1 interval in the prose is marked because a 200-draw file gives a different interval.
+Table 7. Within-region ROC-AUC at g = 10 s for the score averaged over five seeds, with the 95% group-bootstrap interval, and the paired difference from the best control. The minimum-effect rule requires a difference of at least 0.03 whose interval lies above zero. Data: `results/paper_multiregion/table_B_within_primary.csv`.
 
 **Placebo and calendar controls.** Placebo windows taken earlier in the same downloaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.501–0.566) in Anza, both outside the ±0.02 margin, and 0.506 (0.493–0.522) in Turkey, inside it. The median distance of the placebo before the g = 10 s positive was 44.5 min (Chile) and 44.0 min (Anza). A placebo that separates the classes shows that a model can use structure that is shared within a file and unrelated to the earthquake; we did not test the cause directly. Six controls were outside the ±0.02 margin at g = 10 s: Chile placebo (0.550), Anza station one-hot (0.527), Anza day of week (0.466), Anza placebo (0.536), Anza label permutation (0.471) and Turkey hour of day (0.477). A label permutation that scores 0.471 in Anza shows that, with 44 test groups, sampling noise of this size occurs by construction. The exploratory baselines "minutes from segment start to window end" and "minutes from window end to origin" were not run for Chile or Anza.
 
@@ -230,7 +230,7 @@ Table 7. Within-region ROC-AUC at g = 10 s for the score averaged over five seed
 
 ### STA/LTA as a trigger on the same events
 
-On the 3,071 readable station-matched segments, an STA/LTA hit inside the window from 10 s before to 60 s after the predicted arrival has a median delay of 4.4 s after that arrival, and 83% of those hits fall after the predicted arrival (results/phase3b_stalta_summary.json). That population is not the clip-protocol set named above.
+On the 3,071 readable station-matched segments, an STA/LTA hit inside the window from 10 s before to 60 s after the predicted arrival has a median delay of 4.4 s after that arrival, and 83% of those hits fall after the predicted arrival. Of the 3,071 segments, 1,024 (33.3%) had such a hit. In the stretch from 70 to 20 min before the origin, the same detector fires 15,683 times in 2,559 hours, or 6.13 triggers per hour; hit rates by magnitude and distance are in Supplementary Table S3. This population differs from the 521 catalogue-matched clips of the clip protocol.
 
 ## Discussion
 
@@ -258,7 +258,7 @@ For future work on pre-event classification we suggest six checks before any cla
 
 - commit an analysis plan, with a minimum effect size, before training.
 
-Third, whether the null result holds in other regions, at longer leads and with other sensor types, with test sets large enough for the effect size of interest: in the three regions studied here, the minimum detectable AUC at 80% power was 0.569–0.585.
+A further open question is whether the null result holds in other regions, at longer leads and with other sensor types, with test sets large enough for the effect size of interest: in the three regions studied here, the minimum detectable AUC at 80% power was 0.569–0.585.
 
 The null result has limits. It applies to small models trained on 527 events, to events of M ≥ 3 within 400 km, to windows of 30 s, to leads up to 60 s, and to four regions, one of them conclusive. The earlier framing used horizons of minutes; we did not test those in the station-matched design. Absence of evidence in these models is not evidence of absence in nature.
 
@@ -294,9 +294,9 @@ A TCN score of ROC-AUC 0.967 on pre-onset windows was reproduced by station iden
 
 ## Data and code availability
 
-**Data availability.** Waveforms are public from the IRIS Data Management Center (networks KC, KR and QZ, and C1, AZ and KO) through the data-selection service. Event catalogues are public from EMSC and USGS ComCat ⟦CHECK: provenance.md does not name a national catalogue beyond this⟧. Derived window tables, the cluster table (Supplementary Table S1) and the event table (Supplementary Table S2) are in the Zenodo archive. Raw waveforms are not redistributed; the archive contains a fetch script and a manifest of request parameters and checksums.
+**Data availability.** Waveforms are public from the IRIS Data Management Center (networks KC, KR and QZ, and C1, AZ and KO) through the data-selection service. Event catalogues are public from EMSC (Kazakhstan and Kyrgyzstan) and USGS ComCat (Chile, Anza and Turkey). Derived window tables, the cluster table (Supplementary Table S1) and the event table (Supplementary Table S2) are in the Zenodo archive. Raw waveforms are not redistributed; the archive contains a fetch script and a manifest of request parameters and checksums.
 
-**Code availability.** The code, the analysis plans (commits ecdfb4d, e4b5cf5, 17d4052 and 76685bb), the results manifest and the notebook that regenerates every table and figure are deposited at Zenodo: ⟦DOI to be inserted after the release; leave this marker until I give you the DOI⟧. Source repository: ⟦URL: git remote -v returned no remote⟧. Release tag: manuscript-v3-supervisor.
+**Code availability.** The code, the analysis plans (commits ecdfb4d, e4b5cf5, 17d4052 and 76685bb), the results manifest and the notebook that regenerates every table and figure are deposited at Zenodo: ⟦DOI⟧. Source repository: ⟦URL⟧.
 
 ## Acknowledgements
 
@@ -308,7 +308,7 @@ This research received no external funding.
 
 ## Author contributions
 
-⟦AUTHORS TO CONFIRM roles⟧ Draft from the original manuscript, with placeholders replaced by names and with "supplied the seismic dataset" removed: Nada Safan conceived the research idea, designed the study, developed and implemented the proposed framework, conducted all numerical experiments, analyzed the results, and prepared the original manuscript draft. Gamal F. El-Hady contributed to the research methodology, provided technical guidance, and reviewed the experimental analysis. Hamdy M. Mousa provided domain expertise in seismology and contributed to the interpretation of the results. All authors reviewed, revised, and approved the final version of the manuscript.
+⟦AUTHORS TO CONFIRM roles⟧ Nada Safan conceived the research idea, designed the study, developed and implemented the proposed framework, conducted all numerical experiments, analyzed the results, and prepared the original manuscript draft. Gamal F. El-Hady contributed to the research methodology, provided technical guidance, and reviewed the experimental analysis. Hamdy M. Mousa provided domain expertise in seismology and contributed to the interpretation of the results. All authors reviewed, revised, and approved the final version of the manuscript.
 
 ## Competing interests
 

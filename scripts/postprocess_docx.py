@@ -7,7 +7,7 @@ from docx import Document
 from docx.enum.text import WD_LINE_SPACING
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Mm, Pt, Twips
+from docx.shared import Mm, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -58,11 +58,49 @@ def format_doc(path: Path) -> None:
     normal.font.size = Pt(12)
     pf = normal.paragraph_format
     pf.line_spacing_rule = WD_LINE_SPACING.ONE_POINT_FIVE
+    heading_sizes = {"Title": 16, "Heading 1": 16, "Heading 2": 14, "Heading 3": 12}
+    for name, size in heading_sizes.items():
+        if name in [s.name for s in doc.styles]:
+            st = doc.styles[name]
+            st.font.name = "Times New Roman"
+            st.font.size = Pt(size)
+            st.font.bold = True
+            st.font.italic = name == "Heading 3"
+            st.font.color.rgb = RGBColor(0, 0, 0)
+            rpr = st.element.get_or_add_rPr()
+            fonts = rpr.find(qn("w:rFonts"))
+            if fonts is None:
+                fonts = OxmlElement("w:rFonts")
+                rpr.append(fonts)
+            for attr in ("w:ascii", "w:hAnsi", "w:cs", "w:eastAsia"):
+                fonts.set(qn(attr), "Times New Roman")
+            for attr in ("w:asciiTheme", "w:hAnsiTheme", "w:cstheme", "w:eastAsiaTheme"):
+                if fonts.get(qn(attr)) is not None:
+                    del fonts.attrib[qn(attr)]
     for p in doc.paragraphs:
         for run in p.runs:
             run.font.name = "Times New Roman"
-            if run.font.size is None:
+            if run.font.size is None and not p.style.name.startswith("Heading"):
                 run.font.size = Pt(12)
+    for table in doc.tables:
+        for row in table.rows:
+            for cell in row.cells:
+                for p in cell.paragraphs:
+                    p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+                    for run in p.runs:
+                        run.font.name = "Times New Roman"
+                        run.font.size = Pt(10)
+        borders = OxmlElement("w:tblBorders")
+        for edge in ("top", "bottom", "insideH"):
+            el = OxmlElement(f"w:{edge}")
+            el.set(qn("w:val"), "single")
+            el.set(qn("w:sz"), "4")
+            el.set(qn("w:color"), "000000")
+            borders.append(el)
+        tbl_pr = table._tbl.tblPr
+        for old in tbl_pr.findall(qn("w:tblBorders")):
+            tbl_pr.remove(old)
+        tbl_pr.append(borders)
     doc.save(str(path))
 
 

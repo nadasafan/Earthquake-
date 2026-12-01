@@ -597,18 +597,10 @@ line,token,context,matched_file,matched_row,status
 209,95,"n Chile, M1 scored AUC 0.531 (95% CI 0.493–0.570); its differe",results/paper_number_manifest.csv,1573,MATCH
 209,0.493,", M1 scored AUC 0.531 (95% CI 0.493–0.570); its difference from t",results/paper_number_manifest.csv,1360,MATCH
 209,0.570,cored AUC 0.531 (95% CI 0.493–0.570); its difference from the bes,results/paper_number_manifest.csv,957,MATCH
-209,0.014,"he best control, log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: tex",results/paper_number_manifest.csv,1181,MATCH
-209,0.012,"control, log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: text says −",results/paper_number_manifest.csv,745,MATCH
-209,0.040,"log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: text says −0.012 to ",results/paper_number_manifest.csv,2550,MATCH
-209,0.012, to 0.040) ⟦CHECK: text says −0.012 to 0.040; table_B_within_prim,results/paper_number_manifest.csv,745,MATCH
-209,0.040,) ⟦CHECK: text says −0.012 to 0.040; table_B_within_primary.csv a,results/paper_number_manifest.csv,2550,MATCH
-209,0.010,tiregion_paired.csv round to −0.010 to 0.046; multiregion_chile_m,results/paper_number_manifest.csv,1212,MATCH
-209,0.046,paired.csv round to −0.010 to 0.046; multiregion_chile_m1_extra_p,results/paper_number_manifest.csv,4363,MATCH
-209,0,hile_m1_extra_paired.csv seed 0 with 200 draws rounds to −0.0,results/paper_number_manifest.csv,24,MATCH
-209,200,_extra_paired.csv seed 0 with 200 draws rounds to −0.012 to 0.0,results/paper_number_manifest.csv,149,MATCH
-209,0.012,d 0 with 200 draws rounds to −0.012 to 0.040⟧. At g = 30 s the di,results/paper_number_manifest.csv,745,MATCH
-209,0.040,200 draws rounds to −0.012 to 0.040⟧. At g = 30 s the difference ,results/paper_number_manifest.csv,2550,MATCH
-209,30,s to −0.012 to 0.040⟧. At g = 30 s the difference from log-RMS,results/paper_number_manifest.csv,1004,MATCH
+209,0.014,"he best control, log-RMS, was 0.014 (−0.010 to 0.046). At g = 30 ",results/paper_number_manifest.csv,1181,MATCH
+209,0.010,"control, log-RMS, was 0.014 (−0.010 to 0.046). At g = 30 s the di",results/paper_number_manifest.csv,1212,MATCH
+209,0.046,"log-RMS, was 0.014 (−0.010 to 0.046). At g = 30 s the difference ",results/paper_number_manifest.csv,4363,MATCH
+209,30,014 (−0.010 to 0.046). At g = 30 s the difference from log-RMS,results/paper_number_manifest.csv,1004,MATCH
 209,0.023,e difference from log-RMS was 0.023 (0.002–0.047) and at g = 60 s,results/paper_number_manifest.csv,2548,MATCH
 209,0.002,rence from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 ,results/paper_number_manifest.csv,558,MATCH
 209,0.047,from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 (−0.00,results/paper_multiregion/numbers_used.csv,110,MATCH
@@ -636,73 +628,72 @@ line,token,context,matched_file,matched_row,status
 209,0.569,"wer 0.80 was 0.579, 0.585 and 0.569. The pre-declared outcome cat",results/paper_number_manifest.csv,955,MATCH
 211,95,| Region | Model | ROC-AUC (95% CI) | Best control | Paired ,results/paper_number_manifest.csv,1573,MATCH
 211,95, control | Paired difference (95% CI) | Minimum effect met | T,results/paper_number_manifest.csv,1573,MATCH
-213,0.531,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.0,results/paper_number_manifest.csv,2027,MATCH
-213,0.493,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (−0.,results/paper_number_manifest.csv,1360,MATCH
-213,0.570,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (−0.010–0.,results/paper_number_manifest.csv,957,MATCH
-213,0.014,531 (0.493–0.570) | log_rms | 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,1181,MATCH
-213,0.010,93–0.570) | log_rms | 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,1212,MATCH
-213,0.046,70) | log_rms | 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,4363,MATCH
-213,96,| 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
-214,0.518,| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.0,results/paper_number_manifest.csv,261,MATCH
-214,0.496,| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.,results/paper_number_manifest.csv,1344,MATCH
-214,0.545,Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.039–0.,results/paper_number_manifest.csv,639,MATCH
-214,0.002,518 (0.496–0.545) | log_rms | 0.002 (-0.039–0.050) | no | 96 |,results/paper_number_manifest.csv,558,MATCH
-214,0.039,96–0.545) | log_rms | 0.002 (-0.039–0.050) | no | 96 |,results/multiregion_paired.csv,81,MATCH
-214,0.050,45) | log_rms | 0.002 (-0.039–0.050) | no | 96 |,results/paper_number_manifest.csv,4398,MATCH
-214,96,| 0.002 (-0.039–0.050) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
-215,0.542,hile | M2 gradient boosting | 0.542 (0.486–0.601) | log_rms | 0.0,results/paper_number_manifest.csv,3000,MATCH
-215,0.486,M2 gradient boosting | 0.542 (0.486–0.601) | log_rms | 0.026 (-0.,results/paper_number_manifest.csv,1030,MATCH
-215,0.601,dient boosting | 0.542 (0.486–0.601) | log_rms | 0.026 (-0.038–0.,results/paper_number_manifest.csv,1767,MATCH
-215,0.026,542 (0.486–0.601) | log_rms | 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,4431,MATCH
-215,0.038,86–0.601) | log_rms | 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,2971,MATCH
-215,0.092,01) | log_rms | 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,4433,MATCH
-215,96,| 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
-216,0.504,| Anza | M1 | 0.504 (0.451–0.557) | station_oneho,results/paper_number_manifest.csv,906,MATCH
-216,0.451,| Anza | M1 | 0.504 (0.451–0.557) | station_onehot | -0.,results/paper_number_manifest.csv,3155,MATCH
-216,0.557,| Anza | M1 | 0.504 (0.451–0.557) | station_onehot | -0.024 (-,results/paper_number_manifest.csv,861,MATCH
-216,0.024,51–0.557) | station_onehot | -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,3290,MATCH
-216,0.081,) | station_onehot | -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,2571,MATCH
-216,0.035,ation_onehot | -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,4461,MATCH
-216,44, -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
-217,0.507,| Anza | M2 TCN | 0.507 (0.444–0.569) | station_oneho,results/paper_number_manifest.csv,1006,MATCH
-217,0.444,| Anza | M2 TCN | 0.507 (0.444–0.569) | station_onehot | -0.,results/paper_number_manifest.csv,3221,MATCH
-217,0.569, Anza | M2 TCN | 0.507 (0.444–0.569) | station_onehot | -0.020 (-,results/paper_number_manifest.csv,955,MATCH
-217,0.020,44–0.569) | station_onehot | -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,2834,MATCH
-217,0.082,) | station_onehot | -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,642,MATCH
-217,0.041,ation_onehot | -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,4496,MATCH
-217,44, -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
-218,0.481,Anza | M2 gradient boosting | 0.481 (0.420–0.546) | station_oneho,results/paper_number_manifest.csv,877,MATCH
-218,0.420,M2 gradient boosting | 0.481 (0.420–0.546) | station_onehot | -0.,results/paper_number_manifest.csv,3265,MATCH
-218,0.546,dient boosting | 0.481 (0.420–0.546) | station_onehot | -0.046 (-,results/paper_number_manifest.csv,1979,MATCH
-218,0.046,20–0.546) | station_onehot | -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,4363,MATCH
-218,0.107,) | station_onehot | -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,4384,MATCH
-218,0.020,ation_onehot | -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,2834,MATCH
-218,44, -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
-219,0.502,| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.,results/paper_number_manifest.csv,165,MATCH
-219,0.473,| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.006 (-0,results/paper_number_manifest.csv,1162,MATCH
-219,0.533,| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.006 (-0.049–0,results/paper_number_manifest.csv,161,MATCH
-219,0.006,02 (0.473–0.533) | log_rms | -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,888,MATCH
-219,0.049,3–0.533) | log_rms | -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,4382,MATCH
-219,0.038,3) | log_rms | -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,2971,MATCH
-219,82, -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
-220,0.508,| Turkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.,results/paper_number_manifest.csv,836,MATCH
-220,0.482,| Turkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.000 (-0,results/paper_number_manifest.csv,907,MATCH
-220,0.538,urkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.000 (-0.036–0,results/paper_number_manifest.csv,831,MATCH
-220,0.000,08 (0.482–0.538) | log_rms | -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,115,MATCH
-220,0.036,2–0.538) | log_rms | -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,2536,MATCH
-220,0.037,8) | log_rms | -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,3565,MATCH
-220,82, -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
-221,0.485,rkey | M2 gradient boosting | 0.485 (0.437–0.532) | log_rms | -0.,results/paper_number_manifest.csv,856,MATCH
-221,0.437,M2 gradient boosting | 0.485 (0.437–0.532) | log_rms | -0.022 (-0,results/paper_number_manifest.csv,996,MATCH
-221,0.532,dient boosting | 0.485 (0.437–0.532) | log_rms | -0.022 (-0.073–0,results/paper_number_manifest.csv,1541,MATCH
-221,0.022,85 (0.437–0.532) | log_rms | -0.022 (-0.073–0.027) | no | 82 |,results/paper_number_manifest.csv,68,MATCH
-221,0.073,7–0.532) | log_rms | -0.022 (-0.073–0.027) | no | 82 |,results/multiregion_results.md,94,MATCH
-221,0.027,2) | log_rms | -0.022 (-0.073–0.027) | no | 82 |,results/paper_number_manifest.csv,4643,MATCH
-221,82, -0.022 (-0.073–0.027) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
+213,0.531,| Chile | M1 | 0.531 (0.493–0.570) | log-RMS | 0.0,results/paper_number_manifest.csv,2027,MATCH
+213,0.493,| Chile | M1 | 0.531 (0.493–0.570) | log-RMS | 0.014 (−0.,results/paper_number_manifest.csv,1360,MATCH
+213,0.570,| Chile | M1 | 0.531 (0.493–0.570) | log-RMS | 0.014 (−0.010 to,results/paper_number_manifest.csv,957,MATCH
+213,0.014,531 (0.493–0.570) | log-RMS | 0.014 (−0.010 to 0.046) | no | 96 |,results/paper_number_manifest.csv,1181,MATCH
+213,0.010,93–0.570) | log-RMS | 0.014 (−0.010 to 0.046) | no | 96 |,results/paper_number_manifest.csv,1212,MATCH
+213,0.046, | log-RMS | 0.014 (−0.010 to 0.046) | no | 96 |,results/paper_number_manifest.csv,4363,MATCH
+213,96,.014 (−0.010 to 0.046) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+214,0.518,| Chile | M2 TCN | 0.518 (0.496–0.545) | log-RMS | 0.0,results/paper_number_manifest.csv,261,MATCH
+214,0.496,| Chile | M2 TCN | 0.518 (0.496–0.545) | log-RMS | 0.002 (−0.,results/paper_number_manifest.csv,1344,MATCH
+214,0.545,Chile | M2 TCN | 0.518 (0.496–0.545) | log-RMS | 0.002 (−0.039 to,results/paper_number_manifest.csv,639,MATCH
+214,0.002,518 (0.496–0.545) | log-RMS | 0.002 (−0.039 to 0.050) | no | 96 |,results/paper_number_manifest.csv,558,MATCH
+214,0.039,96–0.545) | log-RMS | 0.002 (−0.039 to 0.050) | no | 96 |,results/multiregion_paired.csv,81,MATCH
+214,0.050, | log-RMS | 0.002 (−0.039 to 0.050) | no | 96 |,results/paper_number_manifest.csv,4398,MATCH
+214,96,.002 (−0.039 to 0.050) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+215,0.542,hile | M2 gradient boosting | 0.542 (0.486–0.601) | log-RMS | 0.0,results/paper_number_manifest.csv,3000,MATCH
+215,0.486,M2 gradient boosting | 0.542 (0.486–0.601) | log-RMS | 0.026 (−0.,results/paper_number_manifest.csv,1030,MATCH
+215,0.601,dient boosting | 0.542 (0.486–0.601) | log-RMS | 0.026 (−0.038 to,results/paper_number_manifest.csv,1767,MATCH
+215,0.026,542 (0.486–0.601) | log-RMS | 0.026 (−0.038 to 0.092) | no | 96 |,results/paper_number_manifest.csv,4431,MATCH
+215,0.038,86–0.601) | log-RMS | 0.026 (−0.038 to 0.092) | no | 96 |,results/paper_number_manifest.csv,2971,MATCH
+215,0.092, | log-RMS | 0.026 (−0.038 to 0.092) | no | 96 |,results/paper_number_manifest.csv,4433,MATCH
+215,96,.026 (−0.038 to 0.092) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+216,0.504,| Anza | M1 | 0.504 (0.451–0.557) | station one-h,results/paper_number_manifest.csv,906,MATCH
+216,0.451,| Anza | M1 | 0.504 (0.451–0.557) | station one-hot | −0,results/paper_number_manifest.csv,3155,MATCH
+216,0.557,| Anza | M1 | 0.504 (0.451–0.557) | station one-hot | −0.024 (,results/paper_number_manifest.csv,861,MATCH
+216,0.024,1–0.557) | station one-hot | −0.024 (−0.081 to 0.035) | no | 44 |,results/paper_number_manifest.csv,3290,MATCH
+216,0.081, | station one-hot | −0.024 (−0.081 to 0.035) | no | 44 |,results/paper_number_manifest.csv,2571,MATCH
+216,0.035,n one-hot | −0.024 (−0.081 to 0.035) | no | 44 |,results/paper_number_manifest.csv,4461,MATCH
+216,44,.024 (−0.081 to 0.035) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
+217,0.507,| Anza | M2 TCN | 0.507 (0.444–0.569) | station one-h,results/paper_number_manifest.csv,1006,MATCH
+217,0.444,| Anza | M2 TCN | 0.507 (0.444–0.569) | station one-hot | −0,results/paper_number_manifest.csv,3221,MATCH
+217,0.569, Anza | M2 TCN | 0.507 (0.444–0.569) | station one-hot | −0.020 (,results/paper_number_manifest.csv,955,MATCH
+217,0.020,4–0.569) | station one-hot | −0.020 (−0.082 to 0.041) | no | 44 |,results/paper_number_manifest.csv,2834,MATCH
+217,0.082, | station one-hot | −0.020 (−0.082 to 0.041) | no | 44 |,results/paper_number_manifest.csv,642,MATCH
+217,0.041,n one-hot | −0.020 (−0.082 to 0.041) | no | 44 |,results/paper_number_manifest.csv,4496,MATCH
+217,44,.020 (−0.082 to 0.041) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
+218,0.481,Anza | M2 gradient boosting | 0.481 (0.420–0.546) | station one-h,results/paper_number_manifest.csv,877,MATCH
+218,0.420,M2 gradient boosting | 0.481 (0.420–0.546) | station one-hot | −0,results/paper_number_manifest.csv,3265,MATCH
+218,0.546,dient boosting | 0.481 (0.420–0.546) | station one-hot | −0.046 (,results/paper_number_manifest.csv,1979,MATCH
+218,0.046,0–0.546) | station one-hot | −0.046 (−0.107 to 0.020) | no | 44 |,results/paper_number_manifest.csv,4363,MATCH
+218,0.107, | station one-hot | −0.046 (−0.107 to 0.020) | no | 44 |,results/paper_number_manifest.csv,4384,MATCH
+218,0.020,n one-hot | −0.046 (−0.107 to 0.020) | no | 44 |,results/paper_number_manifest.csv,2834,MATCH
+218,44,.046 (−0.107 to 0.020) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
+219,0.502,| Turkey | M1 | 0.502 (0.473–0.533) | log-RMS | −0.,results/paper_number_manifest.csv,165,MATCH
+219,0.473,| Turkey | M1 | 0.502 (0.473–0.533) | log-RMS | −0.006 (−0,results/paper_number_manifest.csv,1162,MATCH
+219,0.533,| Turkey | M1 | 0.502 (0.473–0.533) | log-RMS | −0.006 (−0.049 t,results/paper_number_manifest.csv,161,MATCH
+219,0.006,02 (0.473–0.533) | log-RMS | −0.006 (−0.049 to 0.038) | no | 82 |,results/paper_number_manifest.csv,888,MATCH
+219,0.049,3–0.533) | log-RMS | −0.006 (−0.049 to 0.038) | no | 82 |,results/paper_number_manifest.csv,4382,MATCH
+219,0.038,| log-RMS | −0.006 (−0.049 to 0.038) | no | 82 |,results/paper_number_manifest.csv,2971,MATCH
+219,82,.006 (−0.049 to 0.038) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
+220,0.508,| Turkey | M2 TCN | 0.508 (0.482–0.538) | log-RMS | 0.0,results/paper_number_manifest.csv,836,MATCH
+220,0.482,| Turkey | M2 TCN | 0.508 (0.482–0.538) | log-RMS | 0.000 (−0.,results/paper_number_manifest.csv,907,MATCH
+220,0.538,urkey | M2 TCN | 0.508 (0.482–0.538) | log-RMS | 0.000 (−0.036 to,results/paper_number_manifest.csv,831,MATCH
+220,0.000,508 (0.482–0.538) | log-RMS | 0.000 (−0.036 to 0.037) | no | 82 |,results/paper_number_manifest.csv,115,MATCH
+220,0.036,82–0.538) | log-RMS | 0.000 (−0.036 to 0.037) | no | 82 |,results/paper_number_manifest.csv,2536,MATCH
+220,0.037, | log-RMS | 0.000 (−0.036 to 0.037) | no | 82 |,results/paper_number_manifest.csv,3565,MATCH
+220,82,.000 (−0.036 to 0.037) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
+221,0.485,rkey | M2 gradient boosting | 0.485 (0.437–0.532) | log-RMS | −0.,results/paper_number_manifest.csv,856,MATCH
+221,0.437,M2 gradient boosting | 0.485 (0.437–0.532) | log-RMS | −0.022 (−0,results/paper_number_manifest.csv,996,MATCH
+221,0.532,dient boosting | 0.485 (0.437–0.532) | log-RMS | −0.022 (−0.073 t,results/paper_number_manifest.csv,1541,MATCH
+221,0.022,85 (0.437–0.532) | log-RMS | −0.022 (−0.073 to 0.027) | no | 82 |,results/paper_number_manifest.csv,68,MATCH
+221,0.073,7–0.532) | log-RMS | −0.022 (−0.073 to 0.027) | no | 82 |,results/multiregion_results.md,94,MATCH
+221,0.027,| log-RMS | −0.022 (−0.073 to 0.027) | no | 82 |,results/paper_number_manifest.csv,4643,MATCH
+221,82,.022 (−0.073 to 0.027) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
 223,10, Within-region ROC-AUC at g = 10 s for the score averaged over,results/paper_number_manifest.csv,330,MATCH
 223,95,"ged over five seeds, with the 95% group-bootstrap interval, an",results/paper_number_manifest.csv,1573,MATCH
 223,0.03,ires a difference of at least 0.03 whose interval lies above zer,results/paper_number_manifest.csv,1548,MATCH
-223,200,the prose is marked because a 200-draw file gives a different i,results/paper_number_manifest.csv,149,MATCH
 225,0.550,e downloaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.,results/paper_number_manifest.csv,1727,MATCH
 225,0.523,oaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.,results/paper_number_manifest.csv,1027,MATCH
 225,0.580,files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.501–0.,results/paper_number_manifest.csv,3898,MATCH
@@ -772,6 +763,15 @@ line,token,context,matched_file,matched_row,status
 233,60,he window from 10 s before to 60 s after the predicted arrival,results/paper_number_manifest.csv,1089,MATCH
 233,4.4,"arrival has a median delay of 4.4 s after that arrival, and 83%",results/paper_number_manifest.csv,846,MATCH
 233,83,"4.4 s after that arrival, and 83% of those hits fall after the",results/paper_number_manifest.csv,5364,MATCH
+233,"3,071","the predicted arrival. Of the 3,071 segments, 1,024 (33.3%) had s",results/paper_number_manifest.csv,5822,MATCH
+233,"1,024","rival. Of the 3,071 segments, 1,024 (33.3%) had such a hit. In th",results/paper_number_manifest.csv,5823,MATCH
+233,33.3,"Of the 3,071 segments, 1,024 (33.3%) had such a hit. In the stre",results/multiregion_pairs_anza_california.csv,481,MATCH
+233,70,"ch a hit. In the stretch from 70 to 20 min before the origin, ",results/paper_number_manifest.csv,1503,MATCH
+233,20,"it. In the stretch from 70 to 20 min before the origin, the sa",results/paper_number_manifest.csv,2640,MATCH
+233,"15,683","igin, the same detector fires 15,683 times in 2,559 hours, or 6.13",results/paper_number_manifest.csv,5825,MATCH
+233,"2,559","etector fires 15,683 times in 2,559 hours, or 6.13 triggers per h",results/paper_number_manifest.csv,5826,MATCH
+233,6.13,",683 times in 2,559 hours, or 6.13 triggers per hour; hit rates ",results/paper_number_manifest.csv,5827,MATCH
+233,521,s population differs from the 521 catalogue-matched clips of th,results/paper_number_manifest.csv,672,MATCH
 239,0.510,t: the primary model’s AUC of 0.510 equals the station-only contr,results/paper_number_manifest.csv,838,MATCH
 239,0.510,s the station-only control at 0.510. The second claim would need ,results/paper_number_manifest.csv,838,MATCH
 241,0,The g = 0 results act as a positive con,results/paper_number_manifest.csv,24,MATCH
