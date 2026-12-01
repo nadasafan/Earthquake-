@@ -1,0 +1,4 @@
+split,n_pos_g10,n_neg_segment,window_prevalence,n_events_with_positive,n_groups_with_positive
+train,1155,91785,0.012427372498386055,527,430
+validation,535,47363,0.011169568666750177,181,158
+test,522,46368,0.011132437619961612,173,165

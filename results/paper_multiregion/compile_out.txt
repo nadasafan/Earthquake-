@@ -1,0 +1,570 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(section_multiregion.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekey
+s.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.st
+y
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty)
+)) (C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitles
+tring.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty)))
+ (C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.st
+y))) (C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilech
+eck.sty
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecoun
+ter.sty)))
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex
+.def)
+No file section_multiregion.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+[1{C:/Users/CM/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2] [3]
+(section_multiregion.aux)Trying to make PK font ectt1095 at 600 DPI...
+The METAFONT mode is: ljfour
+Creating ectt1095.pk...
+Running miktex-mf.exe...
+This is METAFONT, Version 2.71828182 (MiKTeX 25.12)
+
+
+
+
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ectt1095.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbase.mf)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ectt.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exroman.mf
+
+ Ok
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccess.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expseudo.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exruwest.mf
+
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203]
+
+[204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215]
+
+[216] [217] [218] [219] [220] [221] [222] [223])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlwest.mf
+
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235]
+
+[236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247]
+
+[248] [249] [250] [251] [252] [253] [254] [255])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrueast.mf
+
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139]
+
+[140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151]
+
+[152] [153] [154] [155] [156] [157])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrleast.mf
+
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170]
+
+[171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182]
+
+[183] [184] [185] [186] [187] [188])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbraces.mf
+
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125]
+
+[95] [127] [32])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expunct.mf
+
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58]
+
+[59] [61] [96] [189] [17] [45] [16] [21] [22])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccent.mf
+
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exsign.mf
+
+ Ok [24] [34] [35] [36] [37] [64] [191] [159])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlig.mf
+
+ Ok [25] [26] [28] [27] [29] [30] [31])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exromp.mf
+
+ Ok [38] [63] [190])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrulett.mf
+
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78]
+
+[79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrllett.mf
+
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108]
+
+[109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120]
+
+[121] [122])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrdigit.mf
+
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exmligtb.mf
+
+ Ok) ) ) )
+
+Font metrics written on ectt1095.tfm.
+
+Output written on ectt1095.600gf (256 characters, 47796 bytes).
+
+Transcript written on ectt1095.log.
+
+Running miktex-gftopk.exe...
+This is GFtoPK, Version 2.4 (MiKTeX 25.12)
+
+'METAFONT output 2026.11.30:1241'
+
+47796 bytes packed to 21972 bytes.
+
+Installing C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk...
+miktex-makepk: major issue: So far, you have not checked for MiKTeX updates.
+
+
+Package rerunfilecheck Warning: File `section_multiregion.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ ) <C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt109
+This is METAFONT, Version 2.71828182 (MiKTeX 25.12)
+
+5.pk>Trying to make PK font ecrm1095 at 600 DPI...
+The METAFONT mode is: ljfour
+Creating ecrm1095.pk...
+Running miktex-mf.exe...
+
+
+
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ecrm1095.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbase.mf)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ecrm.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exroman.mf
+
+ Ok
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccess.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expseudo.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exruwest.mf
+
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203]
+
+[204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215]
+
+[216] [217] [218] [219] [220] [221] [222] [223])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlwest.mf
+
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235]
+
+[236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247]
+
+[248] [249] [250] [251] [252] [253] [254] [255])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrueast.mf
+
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139]
+
+[140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151]
+
+[152] [153] [154] [155] [156] [157])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrleast.mf
+
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170]
+
+[171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182]
+
+[183] [184] [185] [186] [187] [188])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbraces.mf
+
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125]
+
+[95] [127] [32])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expunct.mf
+
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58]
+
+[59] [61] [96] [189] [17] [45] [16] [21] [22])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccent.mf
+
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exsign.mf
+
+ Ok [24] [34] [35] [36] [37] [64] [191] [159])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlig.mf
+
+ Ok [25] [26] [28] [27] [29] [30] [31])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exromp.mf
+
+ Ok [38] [63] [190])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrulett.mf
+
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78]
+
+[79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrllett.mf
+
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108]
+
+[109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120]
+
+[121] [122])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrdigit.mf
+
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrligtb.mf
+
+ Ok) ) ) )
+
+(some charht values had to be adjusted by as much as 0.07599pt)
+
+Font metrics written on ecrm1095.tfm.
+
+Output written on ecrm1095.600gf (256 characters, 55424 bytes).
+
+Transcript written on ecrm1095.log.
+
+This is GFtoPK, Version 2.4 (MiKTeX 25.12)
+Running miktex-gftopk.exe...
+
+'METAFONT output 2026.11.30:1241'
+
+55424 bytes packed to 26228 bytes.
+
+Installing C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk...
+miktex-makepk: major issue: So far, you have not checked for MiKTeX updates.
+ <C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm
+1095.pk>Trying to make PK font ecbx1200 at 600 DPI...
+This is METAFONT, Version 2.71828182 (MiKTeX 25.12)
+The METAFONT mode is: ljfour
+Creating ecbx1200.pk...
+Running miktex-mf.exe...
+
+
+
+
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ecbx1200.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbase.mf)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ecbx.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exroman.mf
+
+ Ok
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccess.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expseudo.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exruwest.mf
+
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203]
+
+[204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215]
+
+[216] [217] [218] [219] [220] [221] [222] [223])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlwest.mf
+
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235]
+
+[236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247]
+
+[248] [249] [250] [251] [252] [253] [254] [255])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrueast.mf
+
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139]
+
+[140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151]
+
+[152] [153] [154] [155] [156] [157])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrleast.mf
+
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170]
+
+[171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182]
+
+[183] [184] [185] [186] [187] [188])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbraces.mf
+
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125]
+
+[95] [127] [32])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expunct.mf
+
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58]
+
+[59] [61] [96] [189] [17] [45] [16] [21] [22])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccent.mf
+
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exsign.mf
+
+ Ok [24] [34] [35] [36] [37] [64] [191] [159])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlig.mf
+
+ Ok [25] [26] [28] [27] [29] [30] [31])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exromp.mf
+
+ Ok [38] [63] [190])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrulett.mf
+
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78]
+
+[79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrllett.mf
+
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108]
+
+[109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120]
+
+[121] [122])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrdigit.mf
+
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrligtb.mf
+
+ Ok) ) ) )
+
+Font metrics written on ecbx1200.tfm.
+
+Output written on ecbx1200.600gf (256 characters, 59220 bytes).
+
+Transcript written on ecbx1200.log.
+
+Running miktex-gftopk.exe...
+This is GFtoPK, Version 2.4 (MiKTeX 25.12)
+
+'METAFONT output 2026.11.30:1241'
+
+59220 bytes packed to 31952 bytes.
+
+Installing C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk...
+miktex-makepk: major issue: So far, you have not checked for MiKTeX updates.
+ <C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\e
+This is METAFONT, Version 2.71828182 (MiKTeX 25.12)
+
+
+
+
+
+cbx1200.pk>Trying to make PK font ecbx1440 at 600 DPI...
+The METAFONT mode is: ljfour
+Creating ecbx1440.pk...
+Running miktex-mf.exe...
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ecbx1440.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbase.mf)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\ecbx.mf
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exroman.mf
+
+ Ok
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccess.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expseudo.mf
+
+ Ok)
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exruwest.mf
+
+ Ok [192] [193] [194] [195] [196] [197] [198] [199] [200] [201] [202] [203]
+
+[204] [205] [206] [207] [208] [209] [210] [211] [212] [213] [214] [215]
+
+[216] [217] [218] [219] [220] [221] [222] [223])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlwest.mf
+
+ Ok [224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235]
+
+[236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246] [247]
+
+[248] [249] [250] [251] [252] [253] [254] [255])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrueast.mf
+
+ Ok [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138] [139]
+
+[140] [141] [142] [143] [144] [145] [146] [147] [148] [149] [150] [151]
+
+[152] [153] [154] [155] [156] [157])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrleast.mf
+
+ Ok [158] [160] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170]
+
+[171] [172] [173] [174] [175] [176] [177] [178] [179] [180] [181] [182]
+
+[183] [184] [185] [186] [187] [188])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exbraces.mf
+
+ Ok [94] [126] [23] [40] [41] [60] [124] [62] [91] [93] [92] [123] [125]
+
+[95] [127] [32])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\expunct.mf
+
+ Ok [14] [15] [19] [20] [13] [18] [33] [39] [42] [43] [44] [46] [47] [58]
+
+[59] [61] [96] [189] [17] [45] [16] [21] [22])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exaccent.mf
+
+ Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exsign.mf
+
+ Ok [24] [34] [35] [36] [37] [64] [191] [159])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrlig.mf
+
+ Ok [25] [26] [28] [27] [29] [30] [31])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exromp.mf
+
+ Ok [38] [63] [190])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrulett.mf
+
+ Ok [65] [66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78]
+
+[79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrllett.mf
+
+ Ok [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108]
+
+[109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119] [120]
+
+[121] [122])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrdigit.mf
+
+ Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57])
+
+(C:\Users\CM\AppData\Local\Programs\MiKTeX\fonts/source/jknappen/ec\exrligtb.mf
+
+ Ok) ) ) )
+
+(some charht values had to be adjusted by as much as 0.10997pt)
+
+Font metrics written on ecbx1440.tfm.
+
+Output written on ecbx1440.600gf (256 characters, 70764 bytes).
+
+Transcript written on ecbx1440.log.
+
+This is GFtoPK, Version 2.4 (MiKTeX 25.12)
+Running miktex-gftopk.exe...
+
+'METAFONT output 2026.11.30:1241'
+
+70764 bytes packed to 40136 bytes.
+
+Installing C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk...
+miktex-makepk: major issue: So far, you have not checked for MiKTeX updates.
+ <C:\Users\CM\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
+0\ecbx1440.pk><C:/Users/CM/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmsy10.pfb>
+Output written on section_multiregion.pdf (3 pages, 64070 bytes).
+Transcript written on section_multiregion.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

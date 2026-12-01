@@ -1,0 +1,15 @@
+network,station,host,http_status,extent_text
+QZ,TLG,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+QZ,TLG,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+QZ,BTLS,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+QZ,BTLS,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+QZ,SHLS,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+QZ,SHLS,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KC,TARG,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KC,TARG,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KR,JNKS,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KR,JNKS,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KR,ARLS,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KR,ARLS,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KR,BAET,https://service.iris.edu/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found
+KR,BAET,https://service.earthscope.org/fdsnws/availability/1/extent,,HTTPError: HTTP Error 404: Not found

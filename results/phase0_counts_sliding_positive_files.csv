@@ -1,0 +1,9 @@
+period,split_date,file_sliding_positive,n_clips,n_events
+2023_H1,train_before_2024-02-15,False,18,10
+2023_H1,train_before_2024-02-15,True,31,10
+2023_H2,train_before_2024-02-15,False,16,7
+2023_H2,train_before_2024-02-15,True,29,7
+2024_Feb15_onward,test_on_or_after_2024-02-15,False,31,17
+2024_Feb15_onward,test_on_or_after_2024-02-15,True,65,17
+2024_to_Feb14,train_before_2024-02-15,False,247,105
+2024_to_Feb14,train_before_2024-02-15,True,498,110

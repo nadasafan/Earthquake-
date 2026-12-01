@@ -1,0 +1,47 @@
+{
+  "n_readable_pairs": 3071,
+  "n_detected": 1024,
+  "fraction_detected": 0.33344187561055033,
+  "false_triggers": 15683,
+  "negative_hours": 2559.166666666667,
+  "false_triggers_per_hour": 6.128166720937805,
+  "lag_median_s": 4.4460195,
+  "lag_p25_s": 1.13188475,
+  "lag_p75_s": 16.559286,
+  "fraction_of_hits_after_arrival": 0.830078125,
+  "note": "STA/LTA trigger inside [predicted P - 10 s, predicted P + 60 s] is detection after the arrival window, not forecasting.",
+  "bins": [
+    {
+      "mag_bin": "3<=M<4",
+      "dist_bin": "0-200 km",
+      "n": 489,
+      "fraction_detected": 0.3394683026584867,
+      "false_triggers_per_hour": 3.573006134969325,
+      "lag_median_s": 2.8144004999999996
+    },
+    {
+      "mag_bin": "3<=M<4",
+      "dist_bin": "200-400 km",
+      "n": 1156,
+      "fraction_detected": 0.17474048442906576,
+      "false_triggers_per_hour": 5.093771626297578,
+      "lag_median_s": 24.838029499999998
+    },
+    {
+      "mag_bin": "M>=4",
+      "dist_bin": "0-200 km",
+      "n": 334,
+      "fraction_detected": 0.5179640718562875,
+      "false_triggers_per_hour": 5.256287425149701,
+      "lag_median_s": -0.272899
+    },
+    {
+      "mag_bin": "M>=4",
+      "dist_bin": "200-400 km",
+      "n": 1092,
+      "fraction_detected": 0.4423076923076923,
+      "false_triggers_per_hour": 8.634065934065934,
+      "lag_median_s": 4.898069
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+station,n_clips,n_events,n_rms90,n_files_with_sliding_pos,sum_pos_windows,sum_neg_windows,sum_pre_interval_s
+ARLS,139,119,3,129,10905,1605,14646.0
+BTLS,163,143,9,14,934,13736,1340.0
+JNKS,154,134,60,34,2736,11124,3722.0
+SHLS,162,143,2,129,11383,3197,15124.0
+TARG,154,140,15,154,13860,0,18326.0
+TLG,163,143,5,163,14639,31,19366.0

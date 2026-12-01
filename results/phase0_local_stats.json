@@ -1,0 +1,518 @@
+{
+  "published": {
+    "all_windows": 84150,
+    "all_neg_pos": [
+      29693,
+      54457
+    ],
+    "published_cell57_pos_neg": [
+      54457,
+      29693
+    ],
+    "matches_cell57": true,
+    "early_files": 839,
+    "late_files": 96,
+    "early_neg_pos": [
+      26749,
+      48761
+    ],
+    "late_neg_pos": [
+      2944,
+      5696
+    ],
+    "published_cell91_train_neg_pos": [
+      26749,
+      48761
+    ],
+    "published_cell91_test_neg_pos": [
+      2944,
+      5696
+    ],
+    "matches_cell91_train": true,
+    "matches_cell91_test": true,
+    "test_positive_fraction": 0.6592592592592592,
+    "train_positive_fraction": 0.6457555290689975,
+    "all_positive_fraction": 0.6471420083184789,
+    "order_trials": {
+      "time_sorted": {
+        "n_files": 839,
+        "n_windows": 75510,
+        "train_neg_pos": [
+          26749,
+          48761
+        ],
+        "taskA_neg_pos": [
+          13481,
+          24274
+        ],
+        "taskB_neg_pos": [
+          13268,
+          24487
+        ],
+        "boundary_same_file": true,
+        "boundary_file": "QZ.TLG.00.HHZ_2024-01-23T14_07_31.793_2024-01-23T14_11_31.793.mseed",
+        "matches_published_train_26749_48761": true,
+        "matches_published_tasks": false
+      },
+      "filename_sorted": {
+        "n_files": 839,
+        "n_windows": 75510,
+        "train_neg_pos": [
+          26749,
+          48761
+        ],
+        "taskA_neg_pos": [
+          12874,
+          24881
+        ],
+        "taskB_neg_pos": [
+          13875,
+          23880
+        ],
+        "boundary_same_file": true,
+        "boundary_file": "QZ.BTLS.00.HHZ_2024-01-22T18_16_23.110_2024-01-22T18_20_23.110.mseed",
+        "matches_published_train_26749_48761": true,
+        "matches_published_tasks": false
+      },
+      "labeled_features_csv_order": {
+        "n_files": 839,
+        "n_windows": 75510,
+        "train_neg_pos": [
+          26749,
+          48761
+        ],
+        "taskA_neg_pos": [
+          2213,
+          35542
+        ],
+        "taskB_neg_pos": [
+          24536,
+          13219
+        ],
+        "boundary_same_file": true,
+        "boundary_file": "KR.JNKS.00.HHZ_2024-01-24T21_48_48.518_2024-01-24T21_52_48.518.mseed",
+        "matches_published_train_26749_48761": true,
+        "matches_published_tasks": true
+      },
+      "stalta_csv_order": {
+        "n_files": 839,
+        "n_windows": 75510,
+        "train_neg_pos": [
+          26749,
+          48761
+        ],
+        "taskA_neg_pos": [
+          12874,
+          24881
+        ],
+        "taskB_neg_pos": [
+          13875,
+          23880
+        ],
+        "boundary_same_file": true,
+        "boundary_file": "QZ.BTLS.00.HHZ_2024-01-22T18_16_23.110_2024-01-22T18_20_23.110.mseed",
+        "matches_published_train_26749_48761": true,
+        "matches_published_tasks": false
+      }
+    },
+    "windows_per_file_value_counts": {
+      "90": 935
+    },
+    "npts_value_counts": {
+      "24000": 1147
+    },
+    "sr_value_counts": {
+      "100.0": 1147
+    },
+    "name_dur_s_value_counts": {
+      "240.0": 1147
+    }
+  },
+  "gaps": {
+    "gap0": {
+      "train_clips_events": 151,
+      "train_clips_events_ge2_stations": 151,
+      "train_clips_events_eq1_station": 0,
+      "rms90_events": 67,
+      "rms90_events_ge2_stations": 9,
+      "rms90_events_eq1_station": 58,
+      "events_in_both_date_splits": 0,
+      "events_in_train_and_test_folders": 0
+    },
+    "gap30": {
+      "train_clips_events": 146,
+      "train_clips_events_ge2_stations": 146,
+      "train_clips_events_eq1_station": 0,
+      "rms90_events": 64,
+      "rms90_events_ge2_stations": 8,
+      "rms90_events_eq1_station": 56,
+      "events_in_both_date_splits": 0,
+      "events_in_train_and_test_folders": 0
+    },
+    "gap60": {
+      "train_clips_events": 144,
+      "train_clips_events_ge2_stations": 144,
+      "train_clips_events_eq1_station": 0,
+      "rms90_events": 63,
+      "rms90_events_ge2_stations": 8,
+      "rms90_events_eq1_station": 55,
+      "events_in_both_date_splits": 0,
+      "events_in_train_and_test_folders": 0
+    },
+    "gap90": {
+      "train_clips_events": 143,
+      "train_clips_events_ge2_stations": 143,
+      "train_clips_events_eq1_station": 0,
+      "rms90_events": 63,
+      "rms90_events_ge2_stations": 8,
+      "rms90_events_eq1_station": 55,
+      "events_in_both_date_splits": 0,
+      "events_in_train_and_test_folders": 0
+    },
+    "gap180": {
+      "train_clips_events": 139,
+      "train_clips_events_ge2_stations": 139,
+      "train_clips_events_eq1_station": 0,
+      "rms90_events": 60,
+      "rms90_events_ge2_stations": 8,
+      "rms90_events_eq1_station": 52,
+      "events_in_both_date_splits": 0,
+      "events_in_train_and_test_folders": 0
+    }
+  },
+  "event_level": {
+    "n_train_clips": 935,
+    "n_events_gap60": 144,
+    "by_period_gap60": {
+      "2024_to_Feb14": 110,
+      "2024_Feb15_onward": 17,
+      "2023_H1": 10,
+      "2023_H2": 7
+    },
+    "by_date_split_gap60": {
+      "before_2024-02-15": 127,
+      "on_or_after_2024-02-15": 17
+    },
+    "rms90_positive_clips": 94,
+    "rms90_positive_fraction_of_clips": 0.10053475935828877,
+    "rms90_events_gap60": 63,
+    "rms90_events_by_period": {
+      "2024_to_Feb14": 48,
+      "2024_Feb15_onward": 7,
+      "2023_H1": 5,
+      "2023_H2": 3
+    },
+    "rms90_events_by_split": {
+      "before_2024-02-15": 56,
+      "on_or_after_2024-02-15": 7
+    },
+    "sliding_positive_files": 623,
+    "sliding_positive_events_gap60": 144,
+    "files_with_no_cell55_trigger": 310,
+    "rms90_by_station": {
+      "JNKS": 60,
+      "TARG": 15,
+      "BTLS": 9,
+      "TLG": 5,
+      "ARLS": 3,
+      "SHLS": 2
+    },
+    "clips_by_station": {
+      "BTLS": 163,
+      "TLG": 163,
+      "SHLS": 162,
+      "TARG": 154,
+      "JNKS": 154,
+      "ARLS": 139
+    },
+    "rms90_station_share": {
+      "JNKS": 0.6382978723404256,
+      "TARG": 0.1595744680851064,
+      "BTLS": 0.09574468085106383,
+      "TLG": 0.05319148936170213,
+      "ARLS": 0.031914893617021274,
+      "SHLS": 0.02127659574468085
+    },
+    "all_clips_station_share": {
+      "BTLS": 0.17433155080213902,
+      "TLG": 0.17433155080213902,
+      "SHLS": 0.17326203208556148,
+      "TARG": 0.16470588235294117,
+      "JNKS": 0.16470588235294117,
+      "ARLS": 0.14866310160427806
+    },
+    "rms90_by_month": {
+      "2023-01": 2,
+      "2023-02": 2,
+      "2023-03": 1,
+      "2023-05": 2,
+      "2023-07": 1,
+      "2023-11": 2,
+      "2024-01": 71,
+      "2024-02": 13
+    },
+    "all_clips_by_month": {
+      "2023-01": 9,
+      "2023-02": 15,
+      "2023-03": 5,
+      "2023-04": 5,
+      "2023-05": 10,
+      "2023-06": 5,
+      "2023-07": 4,
+      "2023-09": 5,
+      "2023-11": 36,
+      "2024-01": 685,
+      "2024-02": 156
+    },
+    "labeled_features_label_value_counts": {
+      "1": 740,
+      "0": 195
+    },
+    "balanced_label_value_counts": {
+      "0": 841,
+      "1": 94
+    },
+    "rms_1000_vs_station": {
+      "0": {
+        "ARLS": 60,
+        "BTLS": 5,
+        "JNKS": 0,
+        "SHLS": 31,
+        "TARG": 0,
+        "TLG": 99
+      },
+      "1": {
+        "ARLS": 79,
+        "BTLS": 158,
+        "JNKS": 154,
+        "SHLS": 131,
+        "TARG": 154,
+        "TLG": 64
+      }
+    },
+    "features_labeled_933": {
+      "1": 933,
+      "0": 2
+    },
+    "with_labels_14": {
+      "0": 921,
+      "1": 14
+    },
+    "rms_percentile_90": 44392.19200000002,
+    "n_days_labeled_features": 37,
+    "day_min": "2023-01-13 12:28:54.480000+00:00",
+    "day_max": "2024-02-28 01:17:05.400000+00:00",
+    "channels": {
+      "HHZ": 935
+    },
+    "networks": {
+      "QZ": 488,
+      "KR": 293,
+      "KC": 154
+    },
+    "test_folder_clips": 212,
+    "test_folder_stations": {
+      "TARG": 35,
+      "BTLS": 35,
+      "SHLS": 35,
+      "TLG": 34,
+      "ARLS": 32,
+      "JNKS": 29,
+      "BAET": 12
+    },
+    "test_folder_tmin": "2024-03-03 09:22:45.201000",
+    "test_folder_tmax": "2024-12-28 22:27:18.970000",
+    "train_folder_tmin": "2023-01-13 12:28:54.472000",
+    "train_folder_tmax": "2024-02-28 01:21:05.398000"
+  },
+  "hours": {
+    "train": {
+      "n_clips": 935,
+      "sum_clip_hours": 62.333333333333336,
+      "per_station_union_hours": 61.80602166666667,
+      "any_station_calendar_hours": 13.350765833333325,
+      "median_clip_s": 240.0,
+      "max_clip_s": 240.0
+    },
+    "test": {
+      "n_clips": 212,
+      "sum_clip_hours": 14.133333333333333,
+      "per_station_union_hours": 14.133333333333333,
+      "any_station_calendar_hours": 2.9039727777777773,
+      "median_clip_s": 240.0,
+      "max_clip_s": 240.0
+    },
+    "all": {
+      "n_clips": 1147,
+      "sum_clip_hours": 76.46666666666667,
+      "per_station_union_hours": 75.939355,
+      "any_station_calendar_hours": 16.254738611111097,
+      "median_clip_s": 240.0,
+      "max_clip_s": 240.0
+    },
+    "rms90_sum_clip_hours": 6.266666666666667,
+    "sliding_pre_interval_sum_hours_doublecounts_stations": 20.145555555555557,
+    "sliding_pre_interval_over_sum_clip_hours": 0.32319073083778965,
+    "mean_trigger_time_s_when_present": 125.5244,
+    "median_trigger_time_s_when_present": 123.35,
+    "max_mseed_duration_s": 240.0,
+    "continuous_day_files_present": false
+  },
+  "merge": {
+    "merged_shape": [
+      3740,
+      152
+    ],
+    "cleaned_shape": [
+      3740,
+      1
+    ],
+    "merged_nunique_filename": 935,
+    "rows_per_filename_counts": {
+      "4": 935
+    },
+    "family_flag_counts_time_mfccFull_mfcc_wav": {
+      "(1, 0, 0, 0)": 935,
+      "(0, 1, 0, 0)": 935,
+      "(0, 0, 1, 0)": 935,
+      "(0, 0, 0, 1)": 935
+    },
+    "cleaned_columns_n": 1,
+    "cleaned_columns": [
+      "filename"
+    ],
+    "cleaned_nunique_filename": 935,
+    "test_folder_names_inside_merged": 0,
+    "source_earthquake_features_full_csv_exists": false,
+    "hash_earthquake_features_full_exists": true
+  },
+  "trigger_cmp": {
+    "n": 935,
+    "n_equal": 0,
+    "median_abs_diff": 5915.0,
+    "train_labels_all_ones": 935,
+    "train_labels_rows": 935
+  },
+  "mseed_label_stats": {
+    "rows": 1431,
+    "files": 526,
+    "label_values": {
+      "event": 1431
+    },
+    "dur_s_median": 5.76,
+    "dur_s_mean": 7.452180293501048,
+    "dur_s_min": 0.03,
+    "dur_s_max": 92.41
+  },
+  "multi_station_gap60": {
+    "n_events": 144,
+    "hist_n_stations": {
+      "3": 1,
+      "4": 2,
+      "5": 35,
+      "6": 106
+    },
+    "clips_in_events_with_ge2": 935,
+    "events_ge2": 144,
+    "events_all6": 106
+  },
+  "catalogue_summary": {
+    "usgs_n": 259,
+    "usgs_mag_min": 3.9,
+    "usgs_mag_max": 7.0,
+    "usgs_time_min": "2023-01-03 01:20:21.480000+00:00",
+    "usgs_time_max": "2025-01-10 17:48:49.160000+00:00",
+    "emsc_box_m2_n": 952,
+    "emsc_box_m2_mag_min": 2.0,
+    "emsc_wide_fetch_ok": true,
+    "emsc_wide_bytes": 210217,
+    "emsc_wide_error": null,
+    "emsc_wide_n": 1845,
+    "emsc_wide_mag_min": 1.6,
+    "catalogue_rows_used_for_matching": 2104,
+    "kndc": "Homepage HTML retrieved (8674 bytes). No machine-readable bulletin or FDSN event service was found.",
+    "isc": "Request failed: SSL certificate verification error. Not used."
+  },
+  "catalogue_match": {
+    "train_clips": 935,
+    "clips_matched": 521,
+    "clips_unmatched": 104,
+    "clips_no_trigger": 310,
+    "events_gap60": 144,
+    "events_matched": 143,
+    "events_unmatched": 1,
+    "events_no_trigger": 0,
+    "unique_catalogue_ids": 259,
+    "catalogue_ids_with_ge2_stations": 171,
+    "catalogue_ids_crossing_date_split": [],
+    "n_catalogue_ids_crossing_date_split": 0,
+    "rms94_clips_matched": 33,
+    "rms94_clips_unmatched": 2,
+    "rms94_events_matched": 63,
+    "rms94_events_total": 63,
+    "matched_distance_km_median": 247.6435169714383,
+    "matched_distance_km_min": 44.05941569713829,
+    "matched_distance_km_max": 585.6415504660571,
+    "matched_mag_min": 1.6,
+    "matched_mag_max": 7.0,
+    "matched_by_station": {
+      "TARG": 140,
+      "TLG": 136,
+      "SHLS": 120,
+      "ARLS": 88,
+      "JNKS": 23,
+      "BTLS": 14
+    },
+    "multistation_catalogue_events": 171,
+    "max_stations_one_catalogue_event": 6
+  },
+  "empty_inputs": {
+    "train_events.csv_bytes": 1,
+    "labeled_test_features.csv_bytes": 1,
+    "Comments_Nature.docx_present": false
+  },
+  "docx": {
+    "Dueling": 7,
+    "DDQN": 5,
+    "reinforcement": 32,
+    "8,640": 12,
+    "8640": 0,
+    "75,510": 0,
+    "94 ": 3,
+    "12,000": 1,
+    "12000": 0,
+    "StationGNN": 13,
+    "forecast": 9,
+    "STA/LTA": 23,
+    "Almaty": 7,
+    "Table 8": 3,
+    "57.5": 5,
+    "1,496": 4,
+    "1496": 0,
+    "snippets": {
+      "Dueling": [
+        "d and handcrafted features through a hybrid encoder. The system models inter-station dependencies via an optional graph neural network and adapts its alert policy online through a Dueling Double Deep Q-Network (Dueling DDQN) agent regularized by elastic weight consolidation (EWC)8. SEEPS evolves its internal representations and decision boundaries as new data arrive, unlike static models, thereby ",
+        "ugh a hybrid encoder. The system models inter-station dependencies via an optional graph neural network and adapts its alert policy online through a Dueling Double Deep Q-Network (Dueling DDQN) agent regularized by elastic weight consolidation (EWC)8. SEEPS evolves its internal representations and decision boundaries as new data arrive, unlike static models, thereby maintaining robustness under no"
+      ],
+      "DDQN": [
+        "brid encoder. The system models inter-station dependencies via an optional graph neural network and adapts its alert policy online through a Dueling Double Deep Q-Network (Dueling DDQN) agent regularized by elastic weight consolidation (EWC)8. SEEPS evolves its internal representations and decision boundaries as new data arrive, unlike static models, thereby maintaining robustness under non-statio",
+        " cost penalizing false alarm, missed events, and lead-time shortfall. The latent state is obtained from the trained encoder as Figure 8 shows the latent state entering the Dueling DDQN, which estimates action values through separate state-value and advantage streams; the reward encodes false-alarm, miss, and idle trade-offs, and the policy is updated online while elastic weight consolidation prote"
+      ],
+      "12,000": [
+        "ne minute, for reference. The onset is marked at the verified catalogue time t\u2091 in the prediction traces, and the model consumes the immediately preceding window (the final 120 s, 12,000 samples) of each record; longer-horizon context is drawn from the continuous raw Mini-SEED stream rather than only the clipped segment shown in a single plot. Architectural design rationale Each component of the t"
+      ],
+      "8,640": [
+        "ains accuracy 0.954, macro-averaged F1 0.948, and ROC-AUC 0.967 under a strict leakage-free temporal-generalization protocol (training on the past, testing on a disjoint future of 8,640 windows). Each mechanism is validated empirically: EWC reduces catastrophic forgetting of an earlier period by 0.185 F1 versus naive adaptation; the RL policy cuts operational cost by 20.0% and false alarms by 57.5",
+        "random seeds across all libraries ensures deterministic execution. Table 1 compares four architectures evaluated on an identical temporal split (a 15,000-window past subset and an 8,640-window future test set) under a reduced-epoch rapid protocol, with training time measured on CPU. Table 1. Deep-learning backbone comparison. Model Precision Recall F1 ROC-AUC Train (s) 1D-CNN 0.942 0.348 0.508 0.9"
+      ],
+      "94 pre": [
+        "continuous waveform streams from the Almaty regional network (2023\u20132024), SEEPS produces graded 2-, 5-, and 9-minute alerts. The system attains accuracy 0.954, macro-averaged F1 0.948, and ROC-AUC 0.967 under a strict leakage-free temporal-generalization protocol (training on the past, testing on a disjoint future of 8,640 windows). Each mechanism is validated empirically: EWC reduces catastrophic",
+        "est set) under a reduced-epoch rapid protocol, with training time measured on CPU. Table 1. Deep-learning backbone comparison. Model Precision Recall F1 ROC-AUC Train (s) 1D-CNN 0.942 0.348 0.508 0.901 28 BiLSTM 0.743 0.965 0.840 0.871 131 Transformer 0.939 0.725 0.819 0.948 399 SEEPS-TCN (ours) 0.936 0.711 0.808 0.913 202 The temporal encoder is a residual dilated TCN with three sequential blocks"
+      ],
+      "57.5": [
+        "lidated empirically: EWC reduces catastrophic forgetting of an earlier period by 0.185 F1 versus naive adaptation; the RL policy cuts operational cost by 20.0% and false alarms by 57.5% at constant detection; and counterfactual attribution localizes the predictive signal to the pre-onset interval (z = 2.63, p = 0.035). SEEPS thus establishes a reproducible, evidenced step toward deployable early w",
+        "1 and reduces the total operational cost from 1,870 to 1,496, a 20.0% reduction (Table 8, Fig. 17). The improvement comes from a large reduction in false alarms\u2014from 650 to 276, a 57.5% decrease\u2014while holding the number of missed events constant at 122. The cost curve (Fig. 17) shows a broad low-cost basin between thresholds of roughly 0.5 and 0.74, beyond which cost rises sharply as misses begin "
+      ]
+    }
+  }
+}

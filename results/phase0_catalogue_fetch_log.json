@@ -1,0 +1,34 @@
+{
+  "usgs": {
+    "ok": true,
+    "bytes": 47815,
+    "error": null,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2025-01-15&minlatitude=40.0&maxlatitude=46.5&minlongitude=72.0&maxlongitude=82.0&minmagnitude=2.0&orderby=time-asc"
+  },
+  "emsc": {
+    "ok": true,
+    "bytes": 109866,
+    "error": null,
+    "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=text&starttime=2023-01-01&endtime=2025-01-15&minlatitude=40.0&maxlatitude=46.5&minlongitude=72.0&maxlongitude=82.0&minmagnitude=2.0&limit=20000"
+  },
+  "isc": {
+    "ok": false,
+    "bytes": 0,
+    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)>"
+  },
+  "kndc": [
+    {
+      "url": "http://www.kndc.kz/index.php?option=com_content&view=article&id=2&Itemid=3",
+      "ok": true,
+      "bytes": 8674,
+      "error": null
+    }
+  ],
+  "station_hits": 8,
+  "station_unique": 8,
+  "station_error_types": {
+    "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n": 139,
+    "client init FDSNNoServiceException: No FDSN services could be discovered at 'https://geofon.gfz.de'. This could be due to a temporary service outage or an invalid FDSN service address.": 1,
+    "FDSNNoServiceException: The current client does not have a station service.": 49
+  }
+}

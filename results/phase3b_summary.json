@@ -1,0 +1,50 @@
+{
+  "plan_commit": "ecdfb4dada70c13589967a1196cebcf39ad806b0",
+  "n_pairs_downloaded_attempted": 3492,
+  "n_groups": 854,
+  "windows_by_kind": {
+    "neg_segment": 185516,
+    "pos_g0": 2212,
+    "pos_g10": 2212,
+    "pos_g30": 2212,
+    "pos_g60": 2211,
+    "neg_day_m1": 1861,
+    "neg_day_m2": 1844,
+    "neg_day_p2": 1841,
+    "neg_day_p1": 1827
+  },
+  "groups_by_split": {
+    "test": 172,
+    "train": 512,
+    "validation": 170
+  },
+  "pairs_by_station": {
+    "ARLS": 824,
+    "BAET": 169,
+    "BTLS": 75,
+    "JNKS": 819,
+    "SHLS": 491,
+    "TARG": 605,
+    "TLG": 509
+  },
+  "primary_windows_by_split": {
+    "test": 46890,
+    "train": 92940,
+    "validation": 47898
+  },
+  "primary_pos_by_split": {
+    "test": 522,
+    "train": 1155,
+    "validation": 535
+  },
+  "test_groups_with_windows": 165,
+  "m4_pairs": 1567,
+  "rms_matched": {
+    "auc_reweighted": 0.49895551623651213,
+    "boot_p2.5": 0.48565676663033686,
+    "boot_p97.5": 0.5119788651781597,
+    "ci_covers_0.5": true,
+    "frac_pos_covered": 0.9904214559386973,
+    "n_test": 46890
+  }
+}

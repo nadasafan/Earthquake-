@@ -1,0 +1,30 @@
+{
+  "cap_seconds_per_station": 60,
+  "cap_note": "Feasibility pass. No multi-hour or full-day waveform was requested.",
+  "probe_dir": "D:\\SEEPS\\continuous\\feasibility_probe",
+  "future_cluster_days": [
+    "2024-02-15",
+    "2024-02-18",
+    "2024-02-21",
+    "2024-02-23",
+    "2024-02-25",
+    "2024-02-26",
+    "2024-02-27",
+    "2024-02-28"
+  ],
+  "n_future_clips": 96,
+  "n_future_clusters": 17,
+  "future_t0_min": "2024-02-15 03:39:51.038000+00:00",
+  "future_t0_max": "2024-02-28 01:17:05.398000+00:00",
+  "iris_client": "skipped; direct dataselect URL after Client('IRIS') discovery failure",
+  "dataselect_hosts": [
+    "https://service.iris.edu/fdsnws/dataselect/1/query",
+    "https://service.earthscope.org/fdsnws/dataselect/1/query"
+  ],
+  "emsc_file": "results/phase0_emsc_m15_wide.txt",
+  "emsc_rows": 1845,
+  "emsc_mag_min": 1.6,
+  "emsc_mag_max": 7.0,
+  "probe_ok": 7,
+  "probe_n": 7
+}

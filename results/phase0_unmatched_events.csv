@@ -1,0 +1,2 @@
+event_id,n_clips,n_stations,stations,t0,n_rms90,status,n_catalogue_ids,catalogue_ids,mag_min,mag_max,distance_km_min,distance_km_max
+E0036,6,6,"ARLS,BTLS,JNKS,SHLS,TARG,TLG",2024-01-22 23:42:43.648000,0,unmatched,0,,,,,

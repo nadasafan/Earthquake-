@@ -1,0 +1,1 @@
+{"n_clips":212,"n_clusters":35,"n_windows":19080,"n_pos":12266,"t0_min":"2024-03-03 09:22:45.201000+00:00","t0_max":"2024-12-28 22:23:18.970000+00:00","stations_unseen_in_training":["BAET"],"train_stations":["ARLS","BTLS","JNKS","SHLS","TARG","TLG"],"balanced_stations":["ARLS","BAET","BTLS","JNKS","SHLS"],"cluster_overlap_with_train":0}

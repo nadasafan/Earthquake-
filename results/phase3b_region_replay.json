@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "primary_pairs": 3746,
+    "positives": 2212,
+    "events": 881,
+    "groups": 753
+  },
+  "expected": {
+    "primary_pairs": 3746,
+    "positives": 2212,
+    "events": 881,
+    "groups": 753
+  },
+  "match": true,
+  "same_kept_pairs": true,
+  "same_group_partition": true,
+  "n_kept_pairs": 3492,
+  "n_kept_events": 1007,
+  "n_groups_after_catalogue_exclusion": 854,
+  "n_test_groups_after_catalogue_exclusion": 172,
+  "n_catalogue_excluded": 254,
+  "parameters": {
+    "catalogue": "EMSC results/phase0_emsc_m15_wide.txt via phase3b_travel_cache.csv",
+    "stations": "QZ.TLG QZ.BTLS QZ.SHLS KC.TARG KR.JNKS KR.ARLS KR.BAET",
+    "period": "[2023-01-01, 2025-01-01)",
+    "mag_floor": 3.0,
+    "distance_cap_km": 400.0,
+    "lead_s": 0.0,
+    "group_gap_min": 30.0
+  }
+}
