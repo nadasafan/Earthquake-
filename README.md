@@ -1,4 +1,4 @@
-# SEEPS — 
+# SEEPS 
 
 Reproducibility code for the manuscript:
 
