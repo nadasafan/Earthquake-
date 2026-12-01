@@ -103,6 +103,8 @@ line,token,context,matched_file,matched_row,status
 76,2,"e hour of day on days ±1 and ±2, with no catalogue event with",results/paper_number_manifest.csv,475,MATCH
 76,30,th no catalogue event within ±30 min. Positive and negative wi,results/paper_number_manifest.csv,1004,MATCH
 76,881,"plementary Table S2 lists the 881 events with origin time, magn",results/analysis_plan_multiregion.md,5,MATCH
+76,20,"s, the strata with fewer than 20 positives, the detection scor",results/paper_number_manifest.csv,2640,MATCH
+76,0,", the detection scores at g = 0, and the arrival-lead curve.",results/paper_number_manifest.csv,24,MATCH
 78,30,Events within 30 min of each other form one gr,results/paper_number_manifest.csv,1004,MATCH
 78,10, split chronologically with a 10 min embargo (which removed no,results/paper_number_manifest.csv,330,MATCH
 78,430,"argo (which removed nothing): 430 training groups (527 events),",results/paper_number_manifest.csv,2900,MATCH
@@ -354,7 +356,8 @@ line,token,context,matched_file,matched_row,status
 162,6.0,"set at that station, and only 6.0% come from clips with an onse",results/paper_number_manifest.csv,739,MATCH
 162,120,h an onset that end more than 120 s before it. Only 3.66% of po,results/paper_number_manifest.csv,81,MATCH
 162,3.66,re than 120 s before it. Only 3.66% of positives contain the ons,results/phase0_usgs_comcat.csv,199,MATCH
-162,2.26,"tain the onset in the window (2.26% in the later clusters), and ",results/phase1e_predicted_p.csv,251,MATCH
+162,2.26,"tain the onset in the window (2.26% in the later clusters), and,",results/phase1e_predicted_p.csv,251,MATCH
+162,521," later clusters), and, on the 521 catalogue-matched clips, the ",results/paper_number_manifest.csv,672,MATCH
 162,3.9,"TA/LTA trigger by a median of 3.9 s, so early-arrival contamina",results/paper_number_manifest.csv,674,MATCH
 164,17,that have both classes in the 17 clusters (200 draws of 32 pos,results/paper_number_manifest.csv,47,MATCH
 164,200,h classes in the 17 clusters (200 draws of 32 positive and 32 n,results/paper_number_manifest.csv,149,MATCH
@@ -594,10 +597,18 @@ line,token,context,matched_file,matched_row,status
 209,95,"n Chile, M1 scored AUC 0.531 (95% CI 0.493–0.570); its differe",results/paper_number_manifest.csv,1573,MATCH
 209,0.493,", M1 scored AUC 0.531 (95% CI 0.493–0.570); its difference from t",results/paper_number_manifest.csv,1360,MATCH
 209,0.570,cored AUC 0.531 (95% CI 0.493–0.570); its difference from the bes,results/paper_number_manifest.csv,957,MATCH
-209,0.014,"he best control, log-RMS, was 0.014 (−0.012 to 0.040). At g = 30 ",results/paper_number_manifest.csv,1181,MATCH
-209,0.012,"control, log-RMS, was 0.014 (−0.012 to 0.040). At g = 30 s the di",results/paper_number_manifest.csv,745,MATCH
-209,0.040,"log-RMS, was 0.014 (−0.012 to 0.040). At g = 30 s the difference ",results/paper_number_manifest.csv,2550,MATCH
-209,30,014 (−0.012 to 0.040). At g = 30 s the difference from log-RMS,results/paper_number_manifest.csv,1004,MATCH
+209,0.014,"he best control, log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: tex",results/paper_number_manifest.csv,1181,MATCH
+209,0.012,"control, log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: text says −",results/paper_number_manifest.csv,745,MATCH
+209,0.040,"log-RMS, was 0.014 (−0.012 to 0.040) ⟦CHECK: text says −0.012 to ",results/paper_number_manifest.csv,2550,MATCH
+209,0.012, to 0.040) ⟦CHECK: text says −0.012 to 0.040; table_B_within_prim,results/paper_number_manifest.csv,745,MATCH
+209,0.040,) ⟦CHECK: text says −0.012 to 0.040; table_B_within_primary.csv a,results/paper_number_manifest.csv,2550,MATCH
+209,0.010,tiregion_paired.csv round to −0.010 to 0.046; multiregion_chile_m,results/paper_number_manifest.csv,1212,MATCH
+209,0.046,paired.csv round to −0.010 to 0.046; multiregion_chile_m1_extra_p,results/paper_number_manifest.csv,4363,MATCH
+209,0,hile_m1_extra_paired.csv seed 0 with 200 draws rounds to −0.0,results/paper_number_manifest.csv,24,MATCH
+209,200,_extra_paired.csv seed 0 with 200 draws rounds to −0.012 to 0.0,results/paper_number_manifest.csv,149,MATCH
+209,0.012,d 0 with 200 draws rounds to −0.012 to 0.040⟧. At g = 30 s the di,results/paper_number_manifest.csv,745,MATCH
+209,0.040,200 draws rounds to −0.012 to 0.040⟧. At g = 30 s the difference ,results/paper_number_manifest.csv,2550,MATCH
+209,30,s to −0.012 to 0.040⟧. At g = 30 s the difference from log-RMS,results/paper_number_manifest.csv,1004,MATCH
 209,0.023,e difference from log-RMS was 0.023 (0.002–0.047) and at g = 60 s,results/paper_number_manifest.csv,2548,MATCH
 209,0.002,rence from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 ,results/paper_number_manifest.csv,558,MATCH
 209,0.047,from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 (−0.00,results/paper_multiregion/numbers_used.csv,110,MATCH
@@ -626,12 +637,12 @@ line,token,context,matched_file,matched_row,status
 211,95,| Region | Model | ROC-AUC (95% CI) | Best control | Paired ,results/paper_number_manifest.csv,1573,MATCH
 211,95, control | Paired difference (95% CI) | Minimum effect met | T,results/paper_number_manifest.csv,1573,MATCH
 213,0.531,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.0,results/paper_number_manifest.csv,2027,MATCH
-213,0.493,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (-0.,results/paper_number_manifest.csv,1360,MATCH
-213,0.570,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (-0.012–0.,results/paper_number_manifest.csv,957,MATCH
-213,0.014,531 (0.493–0.570) | log_rms | 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,1181,MATCH
-213,0.012,93–0.570) | log_rms | 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,745,MATCH
-213,0.040,70) | log_rms | 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,2550,MATCH
-213,96,| 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+213,0.493,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (−0.,results/paper_number_manifest.csv,1360,MATCH
+213,0.570,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (−0.010–0.,results/paper_number_manifest.csv,957,MATCH
+213,0.014,531 (0.493–0.570) | log_rms | 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,1181,MATCH
+213,0.010,93–0.570) | log_rms | 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,1212,MATCH
+213,0.046,70) | log_rms | 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,4363,MATCH
+213,96,| 0.014 (−0.010–0.046) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
 214,0.518,| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.0,results/paper_number_manifest.csv,261,MATCH
 214,0.496,| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.,results/paper_number_manifest.csv,1344,MATCH
 214,0.545,Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.039–0.,results/paper_number_manifest.csv,639,MATCH
@@ -691,6 +702,7 @@ line,token,context,matched_file,matched_row,status
 223,10, Within-region ROC-AUC at g = 10 s for the score averaged over,results/paper_number_manifest.csv,330,MATCH
 223,95,"ged over five seeds, with the 95% group-bootstrap interval, an",results/paper_number_manifest.csv,1573,MATCH
 223,0.03,ires a difference of at least 0.03 whose interval lies above zer,results/paper_number_manifest.csv,1548,MATCH
+223,200,the prose is marked because a 200-draw file gives a different i,results/paper_number_manifest.csv,149,MATCH
 225,0.550,e downloaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.,results/paper_number_manifest.csv,1727,MATCH
 225,0.523,oaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.,results/paper_number_manifest.csv,1027,MATCH
 225,0.580,files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.501–0.,results/paper_number_manifest.csv,3898,MATCH
