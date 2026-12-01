@@ -1,4 +1,4 @@
-"""Figure 3: paired AUC difference from the best control."""
+"""Figure 6: paired AUC difference from the best control."""
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -51,8 +51,8 @@ def main() -> None:
     ax.set_xlabel("Paired difference in ROC-AUC from the best control")
     ax.set_ylim(-0.6, len(rows) - 0.4)
     fig.tight_layout()
-    fig.savefig(OUT / "figure3_transfer.pdf")
-    fig.savefig(OUT / "figure3_transfer.png", dpi=300)
+    fig.savefig(OUT / "figure6_transfer.pdf")
+    fig.savefig(OUT / "figure6_transfer.png", dpi=300)
     plt.close(fig)
 
 

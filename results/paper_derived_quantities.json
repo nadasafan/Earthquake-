@@ -1,0 +1,21 @@
+{
+  "tcn_trainable_parameters": 62866,
+  "tcn_kernel": 7,
+  "tcn_dilations": [
+    1,
+    2,
+    4
+  ],
+  "tcn_receptive_field_samples": 85,
+  "input120_sample_spacing_s": 0.25210084033613445,
+  "input120_receptive_field_s": 21.176470588235293,
+  "input3000_receptive_field_s": 0.84,
+  "window_s": 30.0,
+  "stalta_short_s": 5.0,
+  "stalta_long_s": 100.0,
+  "clip_label_interval_after_start_s": 150,
+  "power_binormal_shift_auc055": 0.17771198098851557,
+  "power_binormal_auc_check": 0.55,
+  "spectral_band_bins_1_20hz": 571,
+  "spectral_resolution_hz": 0.03333333333333333
+}

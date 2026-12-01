@@ -1,4 +1,4 @@
-"""Figure 2: ROC-AUC against lead in four regions."""
+"""Figure 5: ROC-AUC against lead in four regions."""
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -41,8 +41,8 @@ def main() -> None:
     axes[0].set_ylim(0.35, 0.95)
     axes[-1].legend(frameon=False, fontsize=8, loc="upper right")
     fig.tight_layout()
-    fig.savefig(OUT / "figure2_auc_lead.pdf")
-    fig.savefig(OUT / "figure2_auc_lead.png", dpi=300)
+    fig.savefig(OUT / "figure5_auc_lead.pdf")
+    fig.savefig(OUT / "figure5_auc_lead.png", dpi=300)
     plt.close(fig)
 
 

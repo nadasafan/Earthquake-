@@ -8,11 +8,12 @@ We thank the reviewer for a careful and constructive report. The comments on win
 
 ## Summary of the main changes
 
-1. **Re-examination of the original score.** In the original evaluation, station identity alone, with no waveform input, reached ROC-AUC 0.954, and window log-RMS alone reached 0.957. The temporal convolutional network (TCN) reached 0.967. After per-window amplitude normalisation, the TCN fell to 0.502–0.563 on station-balanced subsamples (Results, "What the clip-based score measures"; Tables 2–4). The high score therefore reflects station amplitude and the STA/LTA labelling rule, not a pre-earthquake signal.
-2. **A new, station-matched evaluation.** We built a dataset from continuous IRIS data. It contains 2,212 positive windows before 881 EMSC events (M ≥ 3, ≤ 400 km) and 185,516 negative windows from the same station segments. Splits are event-disjoint and chronological, and the analysis plan was pre-specified (Data, Table 1; Methods). The primary model reached AUC 0.510 (95% CI 0.502–0.519), equal to the station-only control (0.510) (Table 5).
-3. **Pre-specified replication in three further regions** (Chile, Anza and Turkey; Tables 6 and 7; Figure 3). The outcome is the pre-declared category "mixed or underpowered".
+1. **Re-examination of the original score.** In the original evaluation, station identity alone, with no waveform input, reached ROC-AUC 0.954, and window log-RMS alone reached 0.957. The temporal convolutional network (TCN) reached 0.967. After per-window amplitude normalisation, the TCN fell to 0.502–0.563 on station-balanced subsamples (Results, "What the clip-based score measures"; Tables 3–5; Figure 3). The high score therefore reflects station amplitude and the STA/LTA labelling rule, not a pre-earthquake signal.
+2. **A new, station-matched evaluation.** We built a dataset from continuous IRIS data. It contains 2,212 positive windows before 881 EMSC events (M ≥ 3, ≤ 400 km) and 185,516 negative windows from the same station segments. Splits are event-disjoint and chronological, and the analysis plan was pre-specified (Data, Table 1; Methods). The primary model reached AUC 0.510 (95% CI 0.502–0.519), equal to the station-only control (0.510) (Table 6; Figure 4).
+3. **Pre-specified replication in three further regions** (Chile, Anza and Turkey; Tables 7 and 8; Figures 5 and 6). The outcome is the pre-declared category "mixed or underpowered".
 4. **Removed components.** The reinforcement-learning alert agent, the station graph neural network, elastic weight consolidation and the causal module are no longer part of the paper. None of them is used in any empirical claim.
-5. **New framing.** The title, abstract, introduction and discussion now separate window classification from forecasting, early warning, detection and precursor identification. The paper makes no claim of forecasting, early warning or a physical precursor.
+5. **Formal definitions, figures and tables.** Methods now give every procedure as an equation that matches the code: the STA/LTA characteristic function and the clip label (Eqs. 1–2), the window geometry (Eq. 3), the network (Eqs. 4–7), normalisation and features (Eqs. 8–10), the ROC-AUC, group bootstrap, paired differences and Youden threshold (Eqs. 11–13), the decision rule and power model (Eqs. 14–16), and the detection probability and false-trigger rate of STA/LTA (Eq. 17). New figures show the labelling geometry (Figure 1), the dataset (Figure 2), the station shortcut (Figure 3) and STA/LTA as a trigger (Figure 7). New tables list the model configurations (Table 2) and summarise what each analysis tested (Table 9).
+6. **New framing.** The title, abstract, introduction and discussion now separate window classification from forecasting, early warning, detection and precursor identification. The paper makes no claim of forecasting, early warning or a physical precursor.
 
 ## Title
 
@@ -56,7 +57,7 @@ Event-level tables are now provided:
 - **Supplementary Table S1** (clip protocol, cluster level): the catalogue events touched by each of the 144 clusters.
 - **Supplementary Table S2** (station-matched dataset): the 881 events, one row per event–station pair. Each row gives the event ID, origin time, magnitude, depth, latitude, longitude, station, epicentral distance, number of positive windows, window span, number of same-segment negatives, group and split.
 
-In the station-matched dataset, positive windows are 30 s long and end g = 0, 10, 30 or 60 s before the predicted first P arrival. The interval assessed before each event is therefore stated explicitly, not inferred.
+In the station-matched dataset, positive windows are 30 s long and end g = 0, 10, 30 or 60 s before the predicted first P arrival. The interval assessed before each event is therefore stated explicitly, not inferred (Eq. 3; Figure 1B, C). Figure 2 shows the magnitude–distance range of the pairs, the chronological split and the pairs per station.
 
 ## Methodology: STA/LTA and RMS gating
 
@@ -70,7 +71,7 @@ The revised design has no RMS-quantile gate, and the positive label comes from t
 - 81 were removed as unreadable or not sampled at 100 Hz;
 - 37 were removed because the window fell outside the file.
 
-The remaining 2,212 positive windows were matched with 185,516 same-segment negative windows. Equivalent funnels for Chile, Anza and Turkey are in Table 6. As a trigger, STA/LTA detected 1,024 of 3,071 readable event segments (33.3%) within 10 s before to 60 s after the predicted arrival, so 2,047 segments had no hit. Its median delay was 4.4 s after the predicted arrival, 83% of hits fell after the arrival, and it fired 6.13 times per hour on the 20–70 min pre-origin stretch. Hit rates by magnitude and distance are in Supplementary Table S3. We did not run a gated pipeline on days of continuous data. We therefore state as a limitation that false alarms per day and end-to-end detection probability on a full stream are not reported (Limitations, "No full-stream evaluation").
+The remaining 2,212 positive windows were matched with 185,516 same-segment negative windows. Equivalent funnels for Chile, Anza and Turkey are in Table 7. As a trigger, STA/LTA detected 1,024 of 3,071 readable event segments (33.3%) within 10 s before to 60 s after the predicted arrival, so 2,047 segments had no hit. Its median delay was 4.4 s after the predicted arrival, 83% of hits fell after the arrival, and it fired 6.13 times per hour on the 20–70 min pre-origin stretch. Hit rates by magnitude and distance are in Supplementary Table S3 and Figure 7, and Eq. (17) defines both quantities. Detection also depends strongly on the station: the trigger detected 0 of 73 pairs at BTLS and 25 of 686 (3.6%) at JNKS, the two noisiest stations, against 295 of 573 (51.5%) at TARG. A label defined by this detector therefore inherits the station's noise level, which is the mechanism behind the original score. We did not run a gated pipeline on days of continuous data. We therefore state as a limitation that false alarms per day and end-to-end detection probability on a full stream are not reported (Limitations, "No full-stream evaluation").
 
 ## Station graph neural network
 
@@ -82,13 +83,13 @@ We removed it. All models in the revised paper process one station at a time, an
 
 > *Show that the reported gains (20% and 57.5%) come from reinforcement learning and not from moving the threshold from 0.5 to about 0.71.*
 
-We could not establish that these gains came from reinforcement learning rather than from the threshold change, so the reinforcement-learning agent and the figures derived from it have been removed. All results in the revised paper are reported as ROC-AUC, which does not depend on a decision threshold. The validation threshold (Youden's index) is computed only on validation scores and is reported only as an operating point. No result depends on a choice of threshold.
+We could not establish that these gains came from reinforcement learning rather than from the threshold change, so the reinforcement-learning agent and the figures derived from it have been removed. All results in the revised paper are reported as ROC-AUC (Eq. 11), which does not depend on a decision threshold. The validation threshold (Youden's index, Eq. 13) is computed only on validation scores and is reported only as an operating point. No result depends on a choice of threshold.
 
 ## Results: test-set prevalence
 
 > *The test set has 66% positives, against about 10% in the original data; give event-level counts, continuous-time prevalence and the number of earthquakes.*
 
-The reviewer is correct, and the revised Methods report this explicitly. In the clip protocol, the later test set has 8,640 windows, of which 5,696 (65.9%) are positive, from 17 independent clusters. The station-matched test fixes this. It contains 46,890 windows, 522 of them positive (about 1.1%, between 1.04% and 1.22% at each station), from 173 earthquakes in 165 event groups (Data; Figure 1 legend). Training used 527 events in 430 groups and validation 181 events in 158 groups. Because ROC-AUC does not depend on prevalence, scores from the two protocols can be compared. A prevalence for fully continuous time cannot be computed without a full-stream evaluation, which we list as a limitation.
+The reviewer is correct, and the revised Methods report this explicitly. In the clip protocol, the later test set has 8,640 windows, of which 5,696 (65.9%) are positive, from 17 independent clusters. The station-matched test fixes this. It contains 46,890 windows, 522 of them positive (about 1.1%, between 1.04% and 1.22% at each station), from 173 earthquakes in 165 event groups (Data; Figure 2; Figure 4 legend). Training used 527 events in 430 groups and validation 181 events in 158 groups. Because ROC-AUC does not depend on prevalence, scores from the two protocols can be compared. A prevalence for fully continuous time cannot be computed without a full-stream evaluation, which we list as a limitation.
 
 ## Discussion: predictive signal versus physical precursor
 
@@ -98,6 +99,6 @@ The Discussion now defines both terms. A predictive signal associated with pre-o
 
 ## Additional analyses not requested
 
-To test whether the null result is specific to one region, we repeated the station-matched design in Chile, Anza (southern California) and Turkey under a plan locked before any waveform was requested. No model met the pre-declared minimum-effect rule against its best control. The realised power at AUC 0.55 was 0.420, 0.370 and 0.425, and the minimum detectable AUC was 0.579, 0.585 and 0.569. The outcome is therefore reported as "mixed or underpowered", and we do not read it as evidence of absence (Results; Tables 6 and 7; Limitations). The post hoc analyses are listed separately in Methods. All code, results files and figure scripts will be released with the paper (Data and code availability).
+To test whether the null result is specific to one region, we repeated the station-matched design in Chile, Anza (southern California) and Turkey under a plan locked before any waveform was requested. No model met the pre-declared minimum-effect rule against its best control. The realised power at AUC 0.55 was 0.420, 0.370 and 0.425, and the minimum detectable AUC was 0.579, 0.585 and 0.569. The outcome is therefore reported as "mixed or underpowered", and we do not read it as evidence of absence (Results; Tables 7 and 8; Limitations). The post hoc analyses are listed separately in Methods. All code, results files and figure scripts will be released with the paper (Data and code availability).
 
 We hope the revised manuscript addresses the reviewer's concerns.

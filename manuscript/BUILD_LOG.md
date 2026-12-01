@@ -671,3 +671,12 @@ Main text (Introduction + Related work + Results + Discussion + Future work + Li
 
 The converted master still opens with the Central Asia title and `Nov 28, 2026 · @nada safan`. That heading is the old title and was not a stop. The new title is in `manuscript/manuscript.md`.
 
+
+## 1 December 2026: equations, figures and tables
+
+- Added Eqs. (1)-(17) matching the code (ObsPy classic STA/LTA is an energy ratio; clip label s <= t_on <= s + 150 s; TCN head is pointwise conv + global average pooling).
+- New Figures 1 (design), 2 (dataset), 3 (shortcut), 7 (STA/LTA); old Figures 1-3 renumbered 4-6.
+- New Table 2 (model configurations) and Table 9 (evidence summary); old Tables 2-7 renumbered 3-8.
+- Six statistical references added; references renumbered by first appearance (26).
+- Derived constants in results/paper_derived_quantities.json; per-station and per-distance STA/LTA rates in results/phase3b_stalta_by_station.csv and results/phase3b_stalta_by_distance.csv.
+- Consistency checks pass; number audit 1,146 MATCH, 0 NO_SOURCE; SEEPS.pdf 31 pages.

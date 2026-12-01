@@ -1,4 +1,4 @@
-"""Figure 1: Kazakhstan/Kyrgyzstan arrival-lead curve."""
+"""Figure 4: Kazakhstan/Kyrgyzstan arrival-lead curve."""
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -42,8 +42,8 @@ def main() -> None:
     labels.append("Contamination extends to about 2–5 s;\nall models are inside the margin from g = 5 s")
     ax.legend(handles, labels, frameon=False, fontsize=8, loc="center right")
     fig.tight_layout()
-    fig.savefig(OUT / "figure1_arrival_lead.pdf")
-    fig.savefig(OUT / "figure1_arrival_lead.png", dpi=300)
+    fig.savefig(OUT / "figure4_arrival_lead.pdf")
+    fig.savefig(OUT / "figure4_arrival_lead.png", dpi=300)
     plt.close(fig)
 
 

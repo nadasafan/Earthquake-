@@ -82,6 +82,12 @@ def format_doc(path: Path) -> None:
             run.font.name = "Times New Roman"
             if run.font.size is None and not p.style.name.startswith("Heading"):
                 run.font.size = Pt(12)
+    text_width = Mm(160)
+    for shape in doc.inline_shapes:
+        if shape.width and shape.width != text_width:
+            ratio = text_width / shape.width
+            shape.height = int(shape.height * ratio)
+            shape.width = text_width
     for table in doc.tables:
         for row in table.rows:
             for cell in row.cells:

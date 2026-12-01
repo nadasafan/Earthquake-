@@ -77,8 +77,8 @@ def main() -> None:
                 seen.append(n)
         return seen
 
-    rows.append(("figures 1-3 cited in order", first_order(fig_cited)[:3] == [1, 2, 3], str(first_order(fig_cited))))
-    rows.append(("tables 1-7 cited in order", first_order(tab_cited) == list(range(1, 8)), str(first_order(tab_cited))))
+    rows.append(("figures 1-7 cited in order", first_order(fig_cited) == list(range(1, 8)), str(first_order(fig_cited))))
+    rows.append(("tables 1-9 cited in order", first_order(tab_cited) == list(range(1, 10)), str(first_order(tab_cited))))
     # Citation resolution.
     nums = []
     for block in re.findall(r"\\\[([0-9,\s]+)\\\]", body):
