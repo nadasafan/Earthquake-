@@ -1,0 +1,10 @@
+Region,Model,ROC-AUC (95% CI),Best control,Paired difference (95% CI),Minimum effect met,Test groups
+Chile,M1,0.531 (0.493–0.570),log_rms,0.014 (-0.012–0.040),no,96
+Chile,M2 TCN,0.518 (0.496–0.545),log_rms,0.002 (-0.039–0.050),no,96
+Chile,M2 gradient boosting,0.542 (0.486–0.601),log_rms,0.026 (-0.038–0.092),no,96
+Anza,M1,0.504 (0.451–0.557),station_onehot,-0.024 (-0.081–0.035),no,44
+Anza,M2 TCN,0.507 (0.444–0.569),station_onehot,-0.020 (-0.082–0.041),no,44
+Anza,M2 gradient boosting,0.481 (0.420–0.546),station_onehot,-0.046 (-0.107–0.020),no,44
+Turkey,M1,0.502 (0.473–0.533),log_rms,-0.006 (-0.049–0.038),no,82
+Turkey,M2 TCN,0.508 (0.482–0.538),log_rms,-0.000 (-0.036–0.037),no,82
+Turkey,M2 gradient boosting,0.485 (0.437–0.532),log_rms,-0.022 (-0.073–0.027),no,82
