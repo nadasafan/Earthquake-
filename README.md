@@ -1,4 +1,4 @@
-# Station amplitude confounds pre-onset seismic waveform classification
+# SEEPS: Station Effects Encode Pre-onset Scores of a residual dilated network, tested in four regions
 
 Code and saved results for the revised manuscript. The question under test is whether a waveform classifier, trained only on signal that ends before a predicted P arrival, separates events from noise once station identity and amplitude are controlled. The revised result is mixed or underpowered: at the primary lead of 10 s the station-matched scores sit at the chance level.
 

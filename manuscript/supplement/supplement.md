@@ -31,7 +31,7 @@ The full table has 144 rows and is in `S1_cluster_events.csv`.
 
 ## Table S2. Station-matched events
 
-881 events. Source: `results/phase3b_event_table.csv`.
+881 events, one row per event–station pair (3,492 rows). Source: `results/phase3b_event_table.csv`.
 
 | event_id | origin_time | magnitude | depth_km | latitude | longitude | station | epicentral_distance_km | n_positive_windows | window_span | n_same_segment_negatives | group_id | split |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

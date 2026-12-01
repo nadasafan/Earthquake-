@@ -11,8 +11,8 @@ TABLE6 = (ROOT / "manuscript" / "tables" / "table6.md").read_text(encoding="utf-
 TABLE7 = (ROOT / "manuscript" / "tables" / "table7.md").read_text(encoding="utf-8").strip()
 
 TITLE = (
-    "# Station amplitude confounds pre-onset seismic waveform classification: "
-    "a shortcut audit and a station-matched evaluation in four regions"
+    "# SEEPS: Station Effects Encode Pre-onset Scores of a residual dilated network, "
+    "tested in four regions"
 )
 AUTHOR = """
 Nada Safan*, Gamal F. El-Hady & Hamdy M. Mousa

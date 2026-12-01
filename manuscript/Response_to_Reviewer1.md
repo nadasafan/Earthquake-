@@ -1,6 +1,6 @@
 # Response to Reviewer 1
 
-**Manuscript:** Station amplitude confounds pre-onset seismic waveform classification: a shortcut audit and a station-matched evaluation in four regions
+**Manuscript:** SEEPS: Station Effects Encode Pre-onset Scores of a residual dilated network, tested in four regions
 
 **Authors:** Nada Safan, Gamal F. El-Hady and Hamdy M. Mousa
 
@@ -19,7 +19,7 @@ We thank the reviewer for a careful and constructive report. The comments on win
 
 > *The title overclaims and should be reconsidered.*
 
-We agree. The new title is "Station amplitude confounds pre-onset seismic waveform classification: a shortcut audit and a station-matched evaluation in four regions". It describes what the paper shows: an audit of a classification score and a controlled re-evaluation. It makes no forecasting claim.
+We agree. SEEPS is now the abbreviation of the title itself: Station Effects Encode Pre-onset Scores. The full title is "SEEPS: Station Effects Encode Pre-onset Scores of a residual dilated network, tested in four regions". Station identity reached ROC-AUC 0.954 and window log-RMS 0.957, against 0.967 for the network, which is the encoding the title names. The former expansion, "self-evolving earthquake perception system", and the phrases "causal reasoning" and "reinforcement-based continual learning" are not the abbreviation: those components are not used in any reported experiment. The four-region clause covers the station-matched tests, three of which are underpowered. The title makes no forecasting claim.
 
 ## Abstract
 

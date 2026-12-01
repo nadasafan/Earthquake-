@@ -1,0 +1,17 @@
+{
+  "gbm_trees_fitted": 200,
+  "gbm_kept_trees_g10_seeds_0_to_4": [2, 11, 99, 37, 23],
+  "gbm_kept_trees_source": "results/phase3b_scores/M2_gbm_g10_seed*.npz field epoch",
+  "request_start_min_before_origin": 75.0,
+  "request_end_min_after_origin": 5.0,
+  "request_rows": 3492,
+  "request_source": "results/phase3b_pairs.csv",
+  "window_groups": 753,
+  "groups_by_split": {"train": 430, "validation": 158, "test": 165},
+  "groups_spanning_more_than_30_min": 46,
+  "longest_group_origin_span_min": 482.3,
+  "longest_group_events": 17,
+  "group_source": "results/phase3b_windows.csv joined to results/phase3b_pairs.csv on event_id",
+  "chile_m1_logrms_g10_B1000": {"delta": 0.014481, "lo": -0.010312, "hi": 0.045563, "file": "results/paper_multiregion/table_B_within_primary.csv"},
+  "chile_m1_logrms_g10_B200": {"delta": 0.014481, "lo": -0.011785, "hi": 0.040230, "file": "results/multiregion_paired.csv"}
+}

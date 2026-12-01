@@ -16,7 +16,7 @@ The same station-matched design was run in Chile, Anza and Turkey under a plan l
 
 ## Decision that needs the supervisors' approval
 
-The paper has been re-scoped. The original claims (accuracy 0.954, ROC-AUC 0.967 as a finding, and the EWC, RL and causal-attribution results) are not reported as findings. The 0.967 is shown to be reproduced by a station-identity model that uses no waveform. The title and the framing have changed. The SEEPS modules are not carried into this paper.
+The paper has been re-scoped. The original claims (accuracy 0.954, ROC-AUC 0.967 as a finding, and the EWC, RL and causal-attribution results) are not reported as findings. The 0.967 is shown to be reproduced by a station-identity model that uses no waveform. The title and the framing have changed. SEEPS now expands to Station Effects Encode Pre-onset Scores. The original modules (self-evolving learning, causal reasoning and reinforcement) are not carried into this paper.
 
 Consequences for the response letter: the letter cannot defend the original accuracy, the EWC, the reinforcement-learning policy, or the causal module as results of this paper. It should say that the review led to a re-analysis, that the reported score was a station shortcut, and that the station-matched and multi-region tests are the evidence now offered.
 

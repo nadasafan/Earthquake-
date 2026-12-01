@@ -1,11 +1,11 @@
-Abstract: 180
-Introduction: 546
+Abstract: 186
+Introduction: 584
 Related work: 306
-Data: 846
-Methods: 2694
-Results: 2350
+Data: 940
+Methods: 2967
+Results: 2392
 Discussion: 931
 Limitations: 512
 Conclusions: 201
 References: 554
-MAIN: 4846
+MAIN: 4926
