@@ -1,0 +1,859 @@
+line,token,context,matched_file,matched_row,status
+5,32511,"ufia University, Shebin Elkom 32511, Egypt. nada.safan0843@ci.men",results/paper_number_manifest.csv,2176,MATCH
+13,0.967,rk (TCN) that reached ROC-AUC 0.967 on 30 s windows preceding STA,results/paper_number_manifest.csv,25,MATCH
+13,30,that reached ROC-AUC 0.967 on 30 s windows preceding STA/LTA o,results/paper_number_manifest.csv,1004,MATCH
+13,0.954,"with no waveform input scored 0.954, and window log-RMS alone 0.9",results/paper_number_manifest.csv,2,MATCH
+13,0.957,"954, and window log-RMS alone 0.957; after per-window amplitude n",results/paper_number_manifest.csv,7,MATCH
+13,0.502,normalisation the TCN fell to 0.502–0.563 on station-balanced sub,results/paper_number_manifest.csv,165,MATCH
+13,0.563,isation the TCN fell to 0.502–0.563 on station-balanced subsample,results/paper_number_manifest.csv,160,MATCH
+13,"2,212","st from continuous IRIS data: 2,212 windows before 881 EMSC event",results/paper_number_manifest.csv,1522,MATCH
+13,881,"IS data: 2,212 windows before 881 EMSC events (M ≥ 3, ≤ 400 km)",results/analysis_plan_multiregion.md,5,MATCH
+13,3,"s before 881 EMSC events (M ≥ 3, ≤ 400 km) against 185,516 sa",results/paper_number_manifest.csv,331,MATCH
+13,400,"ore 881 EMSC events (M ≥ 3, ≤ 400 km) against 185,516 same-segm",results/paper_number_manifest.csv,364,MATCH
+13,"185,516","nts (M ≥ 3, ≤ 400 km) against 185,516 same-segment negatives, with ",results/phase3b_dataset_report.md,47,MATCH
+13,165,isjoint chronological splits (165 test groups) and a pre-specif,results/paper_number_manifest.csv,849,MATCH
+13,0.510,"The primary model reached AUC 0.510 (95% CI 0.502–0.519), equal t",results/paper_number_manifest.csv,838,MATCH
+13,95,"mary model reached AUC 0.510 (95% CI 0.502–0.519), equal to th",results/paper_number_manifest.csv,1573,MATCH
+13,0.502,"del reached AUC 0.510 (95% CI 0.502–0.519), equal to the station-",results/paper_number_manifest.csv,165,MATCH
+13,0.519,"ached AUC 0.510 (95% CI 0.502–0.519), equal to the station-only c",results/paper_number_manifest.csv,840,MATCH
+13,0.510, to the station-only control (0.510). Classes separated only when,results/paper_number_manifest.csv,838,MATCH
+13,0.57," the predicted P arrival (AUC 0.57–0.62), which is detection, no",results/paper_number_manifest.csv,179,MATCH
+13,0.62,"predicted P arrival (AUC 0.57–0.62), which is detection, not ant",results/paper_number_manifest.csv,155,MATCH
+13,0.43,key was underpowered (power ≤ 0.43 at AUC 0.55) and inconclusive,results/paper_number_manifest.csv,359,MATCH
+13,0.55,rpowered (power ≤ 0.43 at AUC 0.55) and inconclusive. We make no,results/paper_number_manifest.csv,167,MATCH
+21,30,(TCN) was trained to classify 30 s windows cut from 240 s clip,results/paper_number_manifest.csv,1004,MATCH
+21,240,lassify 30 s windows cut from 240 s clips recorded at six stati,results/multiregion_pairs_anza_california.csv,48,MATCH
+21,120,STA/LTA onset followed within 120 s. The model reached ROC-AUC ,results/paper_number_manifest.csv,81,MATCH
+21,0.967, s. The model reached ROC-AUC 0.967 on a later test period. We as,results/paper_number_manifest.csv,25,MATCH
+25,17,TCN’s score on two test sets (17 and 35 independent time clust,results/paper_number_manifest.csv,47,MATCH
+25,35,"core on two test sets (17 and 35 independent time clusters, th",results/paper_number_manifest.csv,694,MATCH
+53,935,The clip dataset has 935 clips of 240 s at 100 Hz on t,results/phase0_audit.md,11,MATCH
+53,240,clip dataset has 935 clips of 240 s at 100 Hz on the vertical c,results/multiregion_pairs_anza_california.csv,48,MATCH
+53,100,set has 935 clips of 240 s at 100 Hz on the vertical channel (H,results/analysis_plan.md,32,MATCH
+53,37,"KC.TARG, KR.JNKS, KR.ARLS) on 37 days between 13 January 2023 ",results/paper_number_manifest.csv,5021,MATCH
+53,13,", KR.ARLS) on 37 days between 13 January 2023 and 28 February ",results/paper_number_manifest.csv,5014,MATCH
+53,28,s between 13 January 2023 and 28 February 2024. A second set o,results/analysis_plan_multiregion.md,43,MATCH
+53,212,ebruary 2024. A second set of 212 clips (2024-03-03 to 2024-12-,results/paper_number_manifest.csv,695,MATCH
+53,03,second set of 212 clips (2024-03-03 to 2024-12-28) adds the st,results/paper_number_manifest.csv,331,MATCH
+53,03,ond set of 212 clips (2024-03-03 to 2024-12-28) adds the stati,results/paper_number_manifest.csv,331,MATCH
+53,12,"212 clips (2024-03-03 to 2024-12-28) adds the station KR.BAET,",results/paper_number_manifest.csv,733,MATCH
+53,28," clips (2024-03-03 to 2024-12-28) adds the station KR.BAET, wh",results/analysis_plan_multiregion.md,43,MATCH
+53,60,"ime spans overlap, allowing a 60 s gap, form one cluster, beca",results/paper_number_manifest.csv,1089,MATCH
+53,935,"de at different stations. The 935 clips form 144 clusters, 127 ",results/phase0_audit.md,11,MATCH
+53,144," stations. The 935 clips form 144 clusters, 127 before 15 Febru",results/multiregion_pairs_anza_california.csv,971,MATCH
+53,127," 935 clips form 144 clusters, 127 before 15 February 2024 and 1",results/paper_number_manifest.csv,63,MATCH
+53,15,"form 144 clusters, 127 before 15 February 2024 and 17 on or af",results/analysis_plan.md,57,MATCH
+53,17,7 before 15 February 2024 and 17 on or after it; the second se,results/paper_number_manifest.csv,47,MATCH
+53,35," after it; the second set has 35 clusters. We count clusters, ",results/paper_number_manifest.csv,694,MATCH
+55,"1,845"," clips to the EMSC catalogue (1,845 events down to M 1.6 in the s",results/phase0_audit.md,202,MATCH
+55,1.6,"logue (1,845 events down to M 1.6 in the study box) and the USG",results/analysis_plan_multiregion.md,29,MATCH
+55,259," box) and the USGS catalogue (259 events, none below M 3.9), us",results/multiregion_pairs_anza_california.csv,30,MATCH
+55,3.9,"gue (259 events, none below M 3.9), using station coordinates f",results/paper_number_manifest.csv,674,MATCH
+55,200,n coordinates from IRIS and a 200 s travel-time window. Of the ,results/paper_number_manifest.csv,149,MATCH
+55,935," s travel-time window. Of the 935 clips, 521 matched a catalogu",results/phase0_audit.md,11,MATCH
+55,521,"ime window. Of the 935 clips, 521 matched a catalogue event, 10",results/paper_number_manifest.csv,672,MATCH
+55,104,"21 matched a catalogue event, 104 clips with an STA/LTA onset d",results/paper_number_manifest.csv,1565,MATCH
+55,310,"an STA/LTA onset did not, and 310 clips had no onset. 143 of th",results/multiregion_pairs_anza_california.csv,814,MATCH
+55,143,", and 310 clips had no onset. 143 of the 144 clusters touch at ",results/paper_number_manifest.csv,75,MATCH
+55,144,lips had no onset. 143 of the 144 clusters touch at least one c,results/multiregion_pairs_anza_california.csv,971,MATCH
+55,50,"one catalogue event, but only 50 touch a single catalogue even",results/multiregion_pairs_anza_california.csv,17,MATCH
+55,44,icentral distances range from 44 to 586 km (median 248 km). Th,results/paper_number_manifest.csv,3184,MATCH
+55,586,al distances range from 44 to 586 km (median 248 km). The clust,results/phase0_audit.md,214,MATCH
+55,248,nge from 44 to 586 km (median 248 km). The cluster-level event ,results/multiregion_pairs_anza_california.csv,97,MATCH
+59,3,"irs were EMSC events with M ≥ 3 within 400 km of a station, f",results/paper_number_manifest.csv,331,MATCH
+59,400,"EMSC events with M ≥ 3 within 400 km of a station, from 1 Janua",results/paper_number_manifest.csv,364,MATCH
+59,1,"hin 400 km of a station, from 1 January 2023 to 31 December 2",results/paper_number_manifest.csv,2,MATCH
+59,31,"ation, from 1 January 2023 to 31 December 2024, at the six sta",results/paper_number_manifest.csv,133,MATCH
+59,9, above and KR.BAET (data from 9 July 2024). For each retained,results/paper_number_manifest.csv,834,MATCH
+59,70,"IRIS dataselect service, from 70 min before to 5 min after the",results/paper_number_manifest.csv,1503,MATCH
+59,5,"ervice, from 70 min before to 5 min after the origin time, an",results/paper_number_manifest.csv,2,MATCH
+63,3,"date event–station pairs (M ≥ 3, ≤ 400 km) | 3,746 |",results/paper_number_manifest.csv,331,MATCH
+63,400,"event–station pairs (M ≥ 3, ≤ 400 km) | 3,746 |",results/paper_number_manifest.csv,364,MATCH
+63,"3,746","ion pairs (M ≥ 3, ≤ 400 km) | 3,746 |",results/analysis_plan_multiregion.md,5,MATCH
+64,10,ther catalogue arrival within 10 min before the predicted P ar,results/paper_number_manifest.csv,330,MATCH
+64,254,ore the predicted P arrival | 254 |,results/multiregion_pairs_anza_california.csv,40,MATCH
+65,10,Removed: STA/LTA onset within 10 min before the window end | 8,results/paper_number_manifest.csv,330,MATCH
+65,824,0 min before the window end | 824 |,results/phase1e_t1_scores.csv,5806,MATCH
+66,404,| Removed: HTTP 404 from dataselect | 338 |,results/analysis_plan.md,38,MATCH
+66,338,d: HTTP 404 from dataselect | 338 |,results/multiregion_pairs_anza_california.csv,291,MATCH
+67,100,ble file or sampling rate not 100 Hz | 81 |,results/analysis_plan.md,32,MATCH
+67,81,or sampling rate not 100 Hz | 81 |,results/paper_number_manifest.csv,4119,MATCH
+68,37,w not contained in the file | 37 |,results/paper_number_manifest.csv,5021,MATCH
+69,"2,212","| Positive windows | 2,212 (881 events, 753 groups) |",results/paper_number_manifest.csv,1522,MATCH
+69,881,"| Positive windows | 2,212 (881 events, 753 groups) |",results/analysis_plan_multiregion.md,5,MATCH
+69,753," windows | 2,212 (881 events, 753 groups) |",results/analysis_plan_multiregion.md,5,MATCH
+70,"185,516","me-segment negative windows | 185,516 |",results/phase3b_dataset_report.md,47,MATCH
+71,"7,373","Day-offset negative windows | 7,373 |",results/phase3b_dataset_report.md,49,MATCH
+72,1.93,"| Downloaded volume | 1.93 GB in 11,727 files |",results/phase0_usgs_comcat.csv,5,MATCH
+72,"11,727","ownloaded volume | 1.93 GB in 11,727 files |",results/phase3b_dataset_report.md,89,MATCH
+74,"3,746","nd each pair is counted once: 3,746 candidates, 254 removed for a",results/analysis_plan_multiregion.md,5,MATCH
+74,254,"unted once: 3,746 candidates, 254 removed for another catalogue",results/multiregion_pairs_anza_california.csv,40,MATCH
+74,824,"other catalogue arrival, then 824, 338, 81 and 37 removed for o",results/phase1e_t1_scores.csv,5806,MATCH
+74,338," catalogue arrival, then 824, 338, 81 and 37 removed for one re",results/multiregion_pairs_anza_california.csv,291,MATCH
+74,81,"logue arrival, then 824, 338, 81 and 37 removed for one reason",results/paper_number_manifest.csv,4119,MATCH
+74,37,"rrival, then 824, 338, 81 and 37 removed for one reason each (",results/paper_number_manifest.csv,5021,MATCH
+74,"2,212",".csv). The subtraction equals 2,212 positive windows.",results/paper_number_manifest.csv,1522,MATCH
+76,30,A positive window is 30 s long and ends g seconds bef,results/paper_number_manifest.csv,1004,MATCH
+76,20,"rom the same segment, between 20 and 70 min before the origin,",results/paper_number_manifest.csv,2640,MATCH
+76,70," same segment, between 20 and 70 min before the origin, and ar",results/paper_number_manifest.csv,1503,MATCH
+76,10,as a predicted arrival within 10 min before or 5 min after the,results/paper_number_manifest.csv,330,MATCH
+76,5,"rival within 10 min before or 5 min after the window, or if S",results/paper_number_manifest.csv,2,MATCH
+76,5,"r if STA/LTA triggers within ±5 min. A second negative set, t",results/paper_number_manifest.csv,2,MATCH
+76,1,"the same hour of day on days ±1 and ±2, with no catalogue eve",results/paper_number_manifest.csv,2,MATCH
+76,2,"e hour of day on days ±1 and ±2, with no catalogue event with",results/paper_number_manifest.csv,475,MATCH
+76,30,th no catalogue event within ±30 min. Positive and negative wi,results/paper_number_manifest.csv,1004,MATCH
+76,881,"plementary Table S2 lists the 881 events with origin time, magn",results/analysis_plan_multiregion.md,5,MATCH
+78,30,Events within 30 min of each other form one gr,results/paper_number_manifest.csv,1004,MATCH
+78,10, split chronologically with a 10 min embargo (which removed no,results/paper_number_manifest.csv,330,MATCH
+78,430,"argo (which removed nothing): 430 training groups (527 events),",results/paper_number_manifest.csv,2900,MATCH
+78,527,"othing): 430 training groups (527 events), 158 validation group",results/paper_number_manifest.csv,2899,MATCH
+78,158,"training groups (527 events), 158 validation groups (181 events",results/paper_number_manifest.csv,2905,MATCH
+78,181,"ents), 158 validation groups (181 events) and 165 test groups (",results/paper_number_manifest.csv,2904,MATCH
+78,165,ation groups (181 events) and 165 test groups (173 events). KR.,results/paper_number_manifest.csv,849,MATCH
+78,173, events) and 165 test groups (173 events). KR.BAET has no train,results/paper_number_manifest.csv,2909,MATCH
+78,104,has no training positives and 104 test positives. Positives are,results/paper_number_manifest.csv,1565,MATCH
+78,1.1,"ositives. Positives are about 1.1% of test windows, between 1.0",results/paper_number_manifest.csv,5829,MATCH
+78,1.04,"1.1% of test windows, between 1.04% and 1.22% at each station.",results/phase1e_predicted_p.csv,141,MATCH
+78,1.22,"st windows, between 1.04% and 1.22% at each station.",results/multiregion_pairs_anza_california.csv,580,MATCH
+84,90,Each clip was cut into 90 sliding windows of 30 s with ,results/paper_number_manifest.csv,84,MATCH
+84,30,"ut into 90 sliding windows of 30 s with a 1 s stride, so neigh",results/paper_number_manifest.csv,1004,MATCH
+84,1,"liding windows of 30 s with a 1 s stride, so neighbouring win",results/paper_number_manifest.csv,2,MATCH
+84,29,ighbouring windows overlap by 29 s. A window is positive if th,results/paper_number_manifest.csv,731,MATCH
+84,120,s inside the window or within 120 s after its start; otherwise ,results/paper_number_manifest.csv,81,MATCH
+84,500,"mean absolute amplitudes over 500 and 10,000 samples, with trig",results/analysis_plan.md,32,MATCH
+84,"10,000","olute amplitudes over 500 and 10,000 samples, with trigger on at 1",results/analysis_plan.md,32,MATCH
+84,1.5,"0 samples, with trigger on at 1.5 and off at 0.5  . Because the",results/analysis_plan.md,32,MATCH
+84,0.5, trigger on at 1.5 and off at 0.5  . Because the long window is,results/paper_number_manifest.csv,19,MATCH
+84,"10,000"," . Because the long window is 10,000 samples, no onset can occur b",results/analysis_plan.md,32,MATCH
+84,99.99,"es, no onset can occur before 99.99 s. The training set (clips be",results/phase0_stalta_event_index.csv,27,MATCH
+84,15,"he training set (clips before 15 February 2024) has 75,510 win",results/analysis_plan.md,57,MATCH
+84,"75,510"," before 15 February 2024) has 75,510 windows (26,749 negative, 48,",results/phase0_audit.md,15,MATCH
+84,"26,749","ary 2024) has 75,510 windows (26,749 negative, 48,761 positive). T",results/phase0_audit.md,20,MATCH
+84,"48,761","510 windows (26,749 negative, 48,761 positive). The later test set",results/phase0_audit.md,20,MATCH
+84,17,"ositive). The later test set (17 clusters) has 8,640 windows (",results/paper_number_manifest.csv,47,MATCH
+84,"8,640","er test set (17 clusters) has 8,640 windows (2,944 negative, 5,69",results/paper_number_manifest.csv,276,MATCH
+84,"2,944"," clusters) has 8,640 windows (2,944 negative, 5,696 positive, 65.",results/paper_number_manifest.csv,329,MATCH
+84,"5,696",",640 windows (2,944 negative, 5,696 positive, 65.9% positive). Al",results/phase0_audit.md,20,MATCH
+84,65.9,"944 negative, 5,696 positive, 65.9% positive). All splits in thi",results/multiregion_pairs_anza_california.csv,74,MATCH
+88,16,"as three residual blocks with 16, 32 and 64 channels, kernel s",results/paper_number_manifest.csv,65,MATCH
+88,32,"hree residual blocks with 16, 32 and 64 channels, kernel size ",results/paper_number_manifest.csv,66,MATCH
+88,64,"sidual blocks with 16, 32 and 64 channels, kernel size 7 and d",results/analysis_plan.md,57,MATCH
+88,7," and 64 channels, kernel size 7 and dilations 1, 2 and 4, wit",results/paper_number_manifest.csv,676,MATCH
+88,1,", kernel size 7 and dilations 1, 2 and 4, with symmetric (non",results/paper_number_manifest.csv,2,MATCH
+88,2,"ernel size 7 and dilations 1, 2 and 4, with symmetric (non-ca",results/paper_number_manifest.csv,475,MATCH
+88,4,"size 7 and dilations 1, 2 and 4, with symmetric (non-causal) ",results/paper_number_manifest.csv,320,MATCH
+88,30,nary output. Its input is the 30 s window interpolated to 120 ,results/paper_number_manifest.csv,1004,MATCH
+88,120,e 30 s window interpolated to 120 samples. In the clip-based pr,results/paper_number_manifest.csv,81,MATCH
+88,1," Adam   at a learning rate of 1×10⁻³, batch size 64 and 15 ep",results/paper_number_manifest.csv,2,MATCH
+88,10,"dam   at a learning rate of 1×10⁻³, batch size 64 and 15 epoch",results/paper_number_manifest.csv,330,MATCH
+88,64,"ng rate of 1×10⁻³, batch size 64 and 15 epochs, without valida",results/analysis_plan.md,57,MATCH
+88,15," of 1×10⁻³, batch size 64 and 15 epochs, without validation-ba",results/analysis_plan.md,57,MATCH
+90,5,"ree model families, each with 5 seeds and each for four value",results/paper_number_manifest.csv,2,MATCH
+90,0,"or four values of the lead g (0, 10, 30 and 60 s):",results/paper_number_manifest.csv,24,MATCH
+90,10,"four values of the lead g (0, 10, 30 and 60 s):",results/paper_number_manifest.csv,330,MATCH
+90,30," values of the lead g (0, 10, 30 and 60 s):",results/paper_number_manifest.csv,1004,MATCH
+90,60," of the lead g (0, 10, 30 and 60 s):",results/paper_number_manifest.csv,1089,MATCH
+92,120,"):** the same TCN on the same 120-sample input, without per-win",results/paper_number_manifest.csv,81,MATCH
+94,100,put):** the TCN family on the 100 Hz waveform band-passed and c,results/analysis_plan.md,32,MATCH
+94,"3,000","veform band-passed and cut to 3,000 samples, and gradient-boosted",results/analysis_plan_multiregion.md,13,MATCH
+94,120, null result is caused by the 120-sample input discarding spect,results/paper_number_manifest.csv,81,MATCH
+102,16,"TCN described above (channels 16/32/64, kernel 7, dilations 1/",results/paper_number_manifest.csv,65,MATCH
+102,32," described above (channels 16/32/64, kernel 7, dilations 1/2/4",results/paper_number_manifest.csv,66,MATCH
+102,64,"scribed above (channels 16/32/64, kernel 7, dilations 1/2/4, s",results/analysis_plan.md,57,MATCH
+102,7,"ve (channels 16/32/64, kernel 7, dilations 1/2/4, symmetric p",results/paper_number_manifest.csv,676,MATCH
+102,1,"16/32/64, kernel 7, dilations 1/2/4, symmetric padding, atten",results/paper_number_manifest.csv,2,MATCH
+102,2,"/32/64, kernel 7, dilations 1/2/4, symmetric padding, attenti",results/paper_number_manifest.csv,475,MATCH
+102,4,"2/64, kernel 7, dilations 1/2/4, symmetric padding, attention",results/paper_number_manifest.csv,320,MATCH
+102,0,one binary head). Five seeds (0–4) were trained for every con,results/paper_number_manifest.csv,24,MATCH
+102,4,e binary head). Five seeds (0–4) were trained for every confi,results/paper_number_manifest.csv,320,MATCH
+102,0.001, Adam with a learning rate of 0.001 for at most 15 epochs; the ke,results/paper_number_manifest.csv,837,MATCH
+102,15,ing rate of 0.001 for at most 15 epochs; the kept epoch was th,results/analysis_plan.md,57,MATCH
+102,0.0001,chs without an improvement of 0.0001. The validation threshold of ,results/paper_number_manifest.csv,842,MATCH
+102,1.1,"lass imbalance (positives are 1.1% of test windows), each epoch",results/paper_number_manifest.csv,5829,MATCH
+102,30,hed. M1 is the TCN on the raw 30 s window interpolated to 120 ,results/paper_number_manifest.csv,1004,MATCH
+102,120,w 30 s window interpolated to 120 samples. M2 is the same TCN o,results/paper_number_manifest.csv,81,MATCH
+102,100,es. M2 is the same TCN on the 100 Hz waveform after a 1–20 Hz b,results/analysis_plan.md,32,MATCH
+102,1,n the 100 Hz waveform after a 1–20 Hz band-pass (4th-order Bu,results/paper_number_manifest.csv,2,MATCH
+102,20,the 100 Hz waveform after a 1–20 Hz band-pass (4th-order Butte,results/paper_number_manifest.csv,2640,MATCH
+102,4,"rm after a 1–20 Hz band-pass (4th-order Butterworth, applied ",results/paper_number_manifest.csv,320,MATCH
+102,"3,000","ults/phase3b_train.py) cut to 3,000 samples, and a gradient-boost",results/analysis_plan_multiregion.md,13,MATCH
+102,1,"ant frequency, band powers in 1–5, 5–10 and 10–20 Hz, and a 0",results/paper_number_manifest.csv,2,MATCH
+102,5,"t frequency, band powers in 1–5, 5–10 and 10–20 Hz, and a 0.5",results/paper_number_manifest.csv,2,MATCH
+102,5,"requency, band powers in 1–5, 5–10 and 10–20 Hz, and a 0.5 s ",results/paper_number_manifest.csv,2,MATCH
+102,10,"quency, band powers in 1–5, 5–10 and 10–20 Hz, and a 0.5 s / 5",results/paper_number_manifest.csv,330,MATCH
+102,10," band powers in 1–5, 5–10 and 10–20 Hz, and a 0.5 s / 5 s STA/",results/paper_number_manifest.csv,330,MATCH
+102,20,"nd powers in 1–5, 5–10 and 10–20 Hz, and a 0.5 s / 5 s STA/LTA",results/paper_number_manifest.csv,2640,MATCH
+102,0.5,"1–5, 5–10 and 10–20 Hz, and a 0.5 s / 5 s STA/LTA ratio) (sciki",results/paper_number_manifest.csv,19,MATCH
+102,5,"0 and 10–20 Hz, and a 0.5 s / 5 s STA/LTA ratio) (scikit-lear",results/paper_number_manifest.csv,2,MATCH
+102,200,"n GradientBoostingClassifier, 200 trees, learning rate 0.1, max",results/paper_number_manifest.csv,149,MATCH
+102,0.1,"ier, 200 trees, learning rate 0.1, maximum depth 3, one balance",results/paper_number_manifest.csv,62,MATCH
+102,3,"rning rate 0.1, maximum depth 3, one balanced draw per seed).",results/paper_number_manifest.csv,331,MATCH
+102,"3,000","s were used: the epoch of the 3,000-sample networks was selected ",results/analysis_plan_multiregion.md,13,MATCH
+102,0,"00 validation negatives (seed 0), while reported test metrics",results/paper_number_manifest.csv,24,MATCH
+102,15,ositives are windows at least 15 minutes earlier than the g = ,results/analysis_plan.md,57,MATCH
+102,10," minutes earlier than the g = 10 s window, chosen on a 30 s gr",results/paper_number_manifest.csv,330,MATCH
+102,30," g = 10 s window, chosen on a 30 s grid up to 60 minutes earli",results/paper_number_manifest.csv,1004,MATCH
+102,60,", chosen on a 30 s grid up to 60 minutes earlier among times t",results/paper_number_manifest.csv,1089,MATCH
+102,15,oaded segment does not extend 15 minutes past it. Every AUC re,results/analysis_plan.md,57,MATCH
+106,15, a placebo (a window at least 15 min earlier than the g = 10 s,results/analysis_plan.md,57,MATCH
+106,10,"t 15 min earlier than the g = 10 s positive, on a 30 s grid up",results/paper_number_manifest.csv,330,MATCH
+106,30,"n the g = 10 s positive, on a 30 s grid up to 60 min earlier, ",results/paper_number_manifest.csv,1004,MATCH
+106,60,"ositive, on a 30 s grid up to 60 min earlier, skipping any win",results/paper_number_manifest.csv,1089,MATCH
+106,15,; the segment does not extend 15 min past that positive) and a,results/analysis_plan.md,57,MATCH
+110,"1,000","ster or group bootstraps with 1,000 resamples of whole clusters (",results/paper_number_manifest.csv,6,MATCH
+110,200,tion-balanced subsample draws 200 random sets of k positive and,results/paper_number_manifest.csv,149,MATCH
+110,32,"s that have both classes (k = 32 for the 17 clusters, 39 for t",results/paper_number_manifest.csv,66,MATCH
+110,17," both classes (k = 32 for the 17 clusters, 39 for the 35 clust",results/paper_number_manifest.csv,47,MATCH
+110,39," (k = 32 for the 17 clusters, 39 for the 35 clusters). We also",results/paper_number_manifest.csv,743,MATCH
+110,35,"r the 17 clusters, 39 for the 35 clusters). We also report AUC",results/paper_number_manifest.csv,694,MATCH
+110,4,"r station, by magnitude (M \< 4, M ≥ 4) and distance (≤ 200 k",results/paper_number_manifest.csv,320,MATCH
+110,4,"on, by magnitude (M \< 4, M ≥ 4) and distance (≤ 200 km, 200–",results/paper_number_manifest.csv,320,MATCH
+110,200," \< 4, M ≥ 4) and distance (≤ 200 km, 200–400 km) stratum, and ",results/paper_number_manifest.csv,149,MATCH
+110,200," ≥ 4) and distance (≤ 200 km, 200–400 km) stratum, and under le",results/paper_number_manifest.csv,149,MATCH
+110,400,") and distance (≤ 200 km, 200–400 km) stratum, and under leave-",results/paper_number_manifest.csv,364,MATCH
+110,165,"r leave-one-station-out. With 165 test groups, a simulation sho",results/paper_number_manifest.csv,849,MATCH
+110,0.55," the design detects an AUC of 0.55 at a power of 0.98, and an AU",results/paper_number_manifest.csv,167,MATCH
+110,0.98," an AUC of 0.55 at a power of 0.98, and an AUC of 0.60 or higher",results/paper_number_manifest.csv,5,MATCH
+110,0.60," power of 0.98, and an AUC of 0.60 or higher at a power of 1.00.",results/paper_number_manifest.csv,171,MATCH
+110,1.00, 0.60 or higher at a power of 1.00. The same evaluation was appl,results/paper_number_manifest.csv,116,MATCH
+114,26,"to version control (commit  , 26 November 2026) before any wav",results/paper_number_manifest.csv,999,MATCH
+114,3," fixed the event stratum (M ≥ 3, ≤ 400 km), the matching rule",results/paper_number_manifest.csv,331,MATCH
+114,400,"d the event stratum (M ≥ 3, ≤ 400 km), the matching rules, the ",results/paper_number_manifest.csv,364,MATCH
+114,27,"nts were committed (commit  , 27 November 2026) after the data",results/analysis_plan.md,76,MATCH
+116,0,"ary lead.** The plan used g = 0 s. Errors in origin time, loc",results/paper_number_manifest.csv,24,MATCH
+116,521,"l are several seconds (on the 521 catalogue-matched clips, the ",results/paper_number_manifest.csv,672,MATCH
+116,3.9,"TA/LTA trigger by a median of 3.9 s, and the absolute offset is",results/paper_number_manifest.csv,674,MATCH
+116,10,"the absolute offset is within 10 s for 81% of those clips), so",results/paper_number_manifest.csv,330,MATCH
+116,81,"ute offset is within 10 s for 81% of those clips), so a g = 0 ",results/paper_number_manifest.csv,4119,MATCH
+116,0,"81% of those clips), so a g = 0 window can contain the first ",results/paper_number_manifest.csv,24,MATCH
+116,10,". The primary lead became g = 10 s; g = 0, 30 and 60 s are sec",results/paper_number_manifest.csv,330,MATCH
+116,0,"ary lead became g = 10 s; g = 0, 30 and 60 s are secondary.",results/paper_number_manifest.csv,24,MATCH
+116,30," lead became g = 10 s; g = 0, 30 and 60 s are secondary.",results/paper_number_manifest.csv,1004,MATCH
+116,60,"ecame g = 10 s; g = 0, 30 and 60 s are secondary.",results/paper_number_manifest.csv,1089,MATCH
+118,0.02,passes if its AUC lies within 0.02 of 0.5. The margin was chosen,results/paper_number_manifest.csv,68,MATCH
+118,0.5,f its AUC lies within 0.02 of 0.5. The margin was chosen after ,results/paper_number_manifest.csv,19,MATCH
+118,0.510,"the station-only control (AUC 0.510, interval 0.505–0.514) would ",results/paper_number_manifest.csv,838,MATCH
+118,0.505," control (AUC 0.510, interval 0.505–0.514) would fail by one AUC ",results/paper_number_manifest.csv,209,MATCH
+118,0.514,"ol (AUC 0.510, interval 0.505–0.514) would fail by one AUC point.",results/paper_number_manifest.csv,874,MATCH
+124,28, waveform request was made on 28 November 2026 at 21:04:22 (UT,results/analysis_plan_multiregion.md,43,MATCH
+124,21,"s made on 28 November 2026 at 21:04:22 (UTC+02:00), after the ",results/multiregion_pairs_anza_california.csv,131,MATCH
+124,04,"ade on 28 November 2026 at 21:04:22 (UTC+02:00), after the ame",results/paper_number_manifest.csv,320,MATCH
+124,22," on 28 November 2026 at 21:04:22 (UTC+02:00), after the amendm",results/paper_number_manifest.csv,5029,MATCH
+124,02,"ovember 2026 at 21:04:22 (UTC+02:00), after the amendment (com",results/paper_number_manifest.csv,475,MATCH
+124,00,"mber 2026 at 21:04:22 (UTC+02:00), after the amendment (commit",results/paper_number_manifest.csv,24,MATCH
+124,21,er the amendment (commit time 21:03:19). Regions were chosen f,results/multiregion_pairs_anza_california.csv,131,MATCH
+124,03,the amendment (commit time 21:03:19). Regions were chosen from,results/paper_number_manifest.csv,331,MATCH
+124,19, amendment (commit time 21:03:19). Regions were chosen from ca,results/component_audit.md,14,MATCH
+124,30,"counts and a rule of at least 30 test groups, before any model",results/paper_number_manifest.csv,1004,MATCH
+124,3,"e plan fixed the stratum (M ≥ 3, epicentral distance ≤ 400 km",results/paper_number_manifest.csv,331,MATCH
+124,400,"(M ≥ 3, epicentral distance ≤ 400 km), the primary lead (g = 10",results/paper_number_manifest.csv,364,MATCH
+124,10,"00 km), the primary lead (g = 10 s), the models (M1 and M2), t",results/paper_number_manifest.csv,330,MATCH
+124,0.02,"1 and M2), the controls, the ±0.02 margin and a minimum-effect r",results/paper_number_manifest.csv,68,MATCH
+124,0.03," its best control by at least 0.03 AUC, and the lower end of the",results/paper_number_manifest.csv,1548,MATCH
+124,0.45, underpowered (expected power 0.45 at AUC 0.55). After the first,results/paper_number_manifest.csv,535,MATCH
+124,0.55,"d (expected power 0.45 at AUC 0.55). After the first request, no",results/paper_number_manifest.csv,167,MATCH
+124,10, or an STA/LTA trigger in the 10 min before the window end wer,results/paper_number_manifest.csv,330,MATCH
+124,0.55,tation. Realised power at AUC 0.55 was computed by simulation wi,results/paper_number_manifest.csv,167,MATCH
+124,0.510,; the refit reproduces M1 AUC 0.510 (0.502–0.519) and the M2 poin,results/paper_number_manifest.csv,838,MATCH
+124,0.502,efit reproduces M1 AUC 0.510 (0.502–0.519) and the M2 point AUCs ,results/paper_number_manifest.csv,165,MATCH
+124,0.519,eproduces M1 AUC 0.510 (0.502–0.519) and the M2 point AUCs 0.499 ,results/paper_number_manifest.csv,840,MATCH
+124,0.499,"–0.519) and the M2 point AUCs 0.499 and 0.504), leave-one-region-",results/paper_number_manifest.csv,853,MATCH
+124,0.504,"d the M2 point AUCs 0.499 and 0.504), leave-one-region-out with K",results/paper_number_manifest.csv,906,MATCH
+128,30,"following items were added on 30 November 2026, after the prim",results/paper_number_manifest.csv,1004,MATCH
+128,0.80,nimum detectable AUC at power 0.80; a placebo diagnostic compari,results/paper_number_manifest.csv,826,MATCH
+128,0.55,ion had realised power at AUC 0.55 of at most 0.425. In the Kaza,results/paper_number_manifest.csv,167,MATCH
+128,0.425, power at AUC 0.55 of at most 0.425. In the Kazakhstan/Kyrgyzstan,results/paper_number_manifest.csv,5689,MATCH
+132,3.13,"We used Python 3.13, PyTorch 2.11, scikit-learn 1",results/multiregion_pairs_anza_california.csv,187,MATCH
+132,2.11,"We used Python 3.13, PyTorch 2.11, scikit-learn 1.8 and ObsPy 1",results/phase0_usgs_comcat.csv,195,MATCH
+132,1.8,"3, PyTorch 2.11, scikit-learn 1.8 and ObsPy 1.5  . Predicted ar",results/analysis_plan_multiregion.md,39,MATCH
+132,1.5,"1, scikit-learn 1.8 and ObsPy 1.5  . Predicted arrivals use the",results/analysis_plan.md,32,MATCH
+132,0,91 model  . Seeds were fixed (0–4) and every number in this p,results/paper_number_manifest.csv,24,MATCH
+132,4, model  . Seeds were fixed (0–4) and every number in this pap,results/paper_number_manifest.csv,320,MATCH
+138,17,On the 17 later clusters the TCN reache,results/paper_number_manifest.csv,47,MATCH
+138,0.967,sters the TCN reached ROC-AUC 0.967 (95% cluster-bootstrap interv,results/paper_number_manifest.csv,25,MATCH
+138,95,he TCN reached ROC-AUC 0.967 (95% cluster-bootstrap interval 0,results/paper_number_manifest.csv,1573,MATCH
+138,0.943,5% cluster-bootstrap interval 0.943–0.988); on the 35 clusters of,results/paper_number_manifest.csv,26,MATCH
+138,0.988,ster-bootstrap interval 0.943–0.988); on the 35 clusters of the s,results/paper_number_manifest.csv,28,MATCH
+138,35,interval 0.943–0.988); on the 35 clusters of the second set it,results/paper_number_manifest.csv,694,MATCH
+138,0.967, of the second set it reached 0.967 (0.951–0.981). A model that k,results/paper_number_manifest.csv,25,MATCH
+138,0.951, second set it reached 0.967 (0.951–0.981). A model that knows on,results/paper_number_manifest.csv,581,MATCH
+138,0.981,d set it reached 0.967 (0.951–0.981). A model that knows only the,results/paper_number_manifest.csv,709,MATCH
+138,0.954,"only the station name reaches 0.954 and 0.948, and window log-RMS",results/paper_number_manifest.csv,2,MATCH
+138,0.948,"tation name reaches 0.954 and 0.948, and window log-RMS alone rea",results/paper_number_manifest.csv,687,MATCH
+138,0.957, window log-RMS alone reaches 0.957 and 0.959 ( ). The score is t,results/paper_number_manifest.csv,7,MATCH
+138,0.959,g-RMS alone reaches 0.957 and 0.959 ( ). The score is therefore r,results/paper_number_manifest.csv,9,MATCH
+140,17,| Model | 17 later clusters | 35 clusters ,results/paper_number_manifest.csv,47,MATCH
+140,35,| Model | 17 later clusters | 35 clusters (second set) |,results/paper_number_manifest.csv,694,MATCH
+142,0.954,tion identity (no waveform) | 0.954 (0.925–0.980) | 0.948 (0.930–,results/paper_number_manifest.csv,2,MATCH
+142,0.925,entity (no waveform) | 0.954 (0.925–0.980) | 0.948 (0.930–0.967) ,results/paper_number_manifest.csv,3,MATCH
+142,0.980, (no waveform) | 0.954 (0.925–0.980) | 0.948 (0.930–0.967) |,results/paper_number_manifest.csv,5,MATCH
+142,0.948,form) | 0.954 (0.925–0.980) | 0.948 (0.930–0.967) |,results/paper_number_manifest.csv,687,MATCH
+142,0.930, 0.954 (0.925–0.980) | 0.948 (0.930–0.967) |,results/paper_number_manifest.csv,385,MATCH
+142,0.967, (0.925–0.980) | 0.948 (0.930–0.967) |,results/paper_number_manifest.csv,25,MATCH
+143,0.957,| Window log-RMS | 0.957 (0.923–0.985) | 0.959 (0.937–,results/paper_number_manifest.csv,7,MATCH
+143,0.923,| Window log-RMS | 0.957 (0.923–0.985) | 0.959 (0.937–0.979) ,results/paper_number_manifest.csv,8,MATCH
+143,0.985,Window log-RMS | 0.957 (0.923–0.985) | 0.959 (0.937–0.979) |,results/paper_number_manifest.csv,10,MATCH
+143,0.959,g-RMS | 0.957 (0.923–0.985) | 0.959 (0.937–0.979) |,results/paper_number_manifest.csv,9,MATCH
+143,0.937, 0.957 (0.923–0.985) | 0.959 (0.937–0.979) |,results/paper_number_manifest.csv,496,MATCH
+143,0.979, (0.923–0.985) | 0.959 (0.937–0.979) |,results/paper_number_manifest.csv,245,MATCH
+144,0.967,"| TCN, raw input | 0.967 (0.943–0.988) | 0.967 (0.951–",results/paper_number_manifest.csv,25,MATCH
+144,0.943,"| TCN, raw input | 0.967 (0.943–0.988) | 0.967 (0.951–0.981) ",results/paper_number_manifest.csv,26,MATCH
+144,0.988,"TCN, raw input | 0.967 (0.943–0.988) | 0.967 (0.951–0.981) |",results/paper_number_manifest.csv,28,MATCH
+144,0.967,input | 0.967 (0.943–0.988) | 0.967 (0.951–0.981) |,results/paper_number_manifest.csv,25,MATCH
+144,0.951, 0.967 (0.943–0.988) | 0.967 (0.951–0.981) |,results/paper_number_manifest.csv,581,MATCH
+144,0.981, (0.943–0.988) | 0.967 (0.951–0.981) |,results/paper_number_manifest.csv,709,MATCH
+145,0.839,", per-window z-scored input | 0.839 (0.792–0.885) | 0.826 (0.789–",results/paper_number_manifest.csv,30,MATCH
+145,0.792,indow z-scored input | 0.839 (0.792–0.885) | 0.826 (0.789–0.865) ,results/paper_number_manifest.csv,31,MATCH
+145,0.885,z-scored input | 0.839 (0.792–0.885) | 0.826 (0.789–0.865) |,results/paper_number_manifest.csv,33,MATCH
+145,0.826,input | 0.839 (0.792–0.885) | 0.826 (0.789–0.865) |,results/paper_number_manifest.csv,236,MATCH
+145,0.789, 0.839 (0.792–0.885) | 0.826 (0.789–0.865) |,results/paper_number_manifest.csv,469,MATCH
+145,0.865, (0.792–0.885) | 0.826 (0.789–0.865) |,results/paper_number_manifest.csv,718,MATCH
+147,95, . ROC-AUC (95% cluster-bootstrap interval) ,results/paper_number_manifest.csv,1573,MATCH
+147,127,All models were fitted on the 127 training clusters. The maximu,results/paper_number_manifest.csv,63,MATCH
+147,0.521, maximum STA/LTA ratio scores 0.521 (0.513–0.530) on the 17 clust,results/paper_number_manifest.csv,19,MATCH
+147,0.513,"m STA/LTA ratio scores 0.521 (0.513–0.530) on the 17 clusters, an",results/paper_number_manifest.csv,20,MATCH
+147,0.530,"LTA ratio scores 0.521 (0.513–0.530) on the 17 clusters, and a mo",results/paper_number_manifest.csv,22,MATCH
+147,17,"es 0.521 (0.513–0.530) on the 17 clusters, and a model that se",results/paper_number_manifest.csv,47,MATCH
+147,0.521,art offset in the clip scores 0.521 (0.505–0.541).,results/paper_number_manifest.csv,19,MATCH
+147,0.505,set in the clip scores 0.521 (0.505–0.541).,results/paper_number_manifest.csv,209,MATCH
+147,0.541, the clip scores 0.521 (0.505–0.541).,results/paper_number_manifest.csv,1955,MATCH
+149,17,ve no negative windows in the 17 clusters.,results/paper_number_manifest.csv,47,MATCH
+153,16,| TLG     | 16    | 1.000         | 232     ,results/paper_number_manifest.csv,65,MATCH
+153,1.000,| TLG     | 16    | 1.000         | 232               |,results/paper_number_manifest.csv,116,MATCH
+153,232,    | 16    | 1.000         | 232               |,results/paper_number_manifest.csv,655,MATCH
+154,17,"| TARG    | 17    | 1.000         | 1,325   ",results/paper_number_manifest.csv,47,MATCH
+154,1.000,"| TARG    | 17    | 1.000         | 1,325             |",results/paper_number_manifest.csv,116,MATCH
+154,"1,325","    | 17    | 1.000         | 1,325             |",results/paper_number_manifest.csv,654,MATCH
+155,16,| SHLS    | 16    | 0.938         | 661     ,results/paper_number_manifest.csv,65,MATCH
+155,0.938,| SHLS    | 16    | 0.938         | 661               |,results/paper_number_manifest.csv,104,MATCH
+155,661,    | 16    | 0.938         | 661               |,results/paper_number_manifest.csv,653,MATCH
+156,17,"| ARLS    | 17    | 0.820         | 1,128   ",results/paper_number_manifest.csv,47,MATCH
+156,0.820,"| ARLS    | 17    | 0.820         | 1,128             |",results/paper_number_manifest.csv,36,MATCH
+156,"1,128","    | 17    | 0.820         | 1,128             |",results/paper_number_manifest.csv,650,MATCH
+157,14,"| JNKS    | 14    | 0.071         | 35,995  ",results/paper_number_manifest.csv,83,MATCH
+157,0.071,"| JNKS    | 14    | 0.071         | 35,995            |",results/paper_number_manifest.csv,86,MATCH
+157,"35,995","    | 14    | 0.071         | 35,995            |",results/paper_number_manifest.csv,652,MATCH
+158,16,"| BTLS    | 16    | 0.022         | 22,603  ",results/paper_number_manifest.csv,65,MATCH
+158,0.022,"| BTLS    | 16    | 0.022         | 22,603            |",results/paper_number_manifest.csv,68,MATCH
+158,"22,603","    | 16    | 0.022         | 22,603            |",results/paper_number_manifest.csv,651,MATCH
+160,17,MS (counts) by station in the 17 later clusters.,results/paper_number_manifest.csv,47,MATCH
+162,0.971,s the onset: the TCN’s AUC is 0.971 for windows ending 0–10 s bef,results/paper_number_manifest.csv,387,MATCH
+162,0,C is 0.971 for windows ending 0–10 s before the onset and 0.9,results/paper_number_manifest.csv,24,MATCH
+162,10,is 0.971 for windows ending 0–10 s before the onset and 0.961 ,results/paper_number_manifest.csv,330,MATCH
+162,0.961,g 0–10 s before the onset and 0.961 for windows ending 60–120 s b,results/paper_number_manifest.csv,353,MATCH
+162,60," and 0.961 for windows ending 60–120 s before it, and 99.8% of",results/paper_number_manifest.csv,1089,MATCH
+162,120,"d 0.961 for windows ending 60–120 s before it, and 99.8% of the",results/paper_number_manifest.csv,81,MATCH
+162,99.8,"nding 60–120 s before it, and 99.8% of the variance of its score",results/multiregion_pairs_northern_chile.csv,3306,MATCH
+162,206," and a later positive window (206 and 154 windows), the TCN’s A",results/paper_number_manifest.csv,509,MATCH
+162,154,"ater positive window (206 and 154 windows), the TCN’s AUC is 0.",results/paper_number_manifest.csv,89,MATCH
+162,0.452,"54 windows), the TCN’s AUC is 0.452 (0.10–0.58). Third, a diagnos",results/paper_number_manifest.csv,535,MATCH
+162,0.10,"ows), the TCN’s AUC is 0.452 (0.10–0.58). Third, a diagnostic th",results/paper_number_manifest.csv,536,MATCH
+162,0.58," the TCN’s AUC is 0.452 (0.10–0.58). Third, a diagnostic that kn",results/paper_number_manifest.csv,156,MATCH
+162,0.970,"vailable at test time, scores 0.970: of the negatives, 94.0% come",results/phase1e_t1_scores.csv,137,MATCH
+162,94.0,"ores 0.970: of the negatives, 94.0% come from clips without an o",results/paper_number_manifest.csv,1993,MATCH
+162,6.0,"set at that station, and only 6.0% come from clips with an onse",results/paper_number_manifest.csv,739,MATCH
+162,120,h an onset that end more than 120 s before it. Only 3.66% of po,results/paper_number_manifest.csv,81,MATCH
+162,3.66,re than 120 s before it. Only 3.66% of positives contain the ons,results/phase0_usgs_comcat.csv,199,MATCH
+162,2.26,"tain the onset in the window (2.26% in the later clusters), and ",results/phase1e_predicted_p.csv,251,MATCH
+162,3.9,"TA/LTA trigger by a median of 3.9 s, so early-arrival contamina",results/paper_number_manifest.csv,674,MATCH
+164,17,that have both classes in the 17 clusters (200 draws of 32 pos,results/paper_number_manifest.csv,47,MATCH
+164,200,h classes in the 17 clusters (200 draws of 32 positive and 32 n,results/paper_number_manifest.csv,149,MATCH
+164,32,the 17 clusters (200 draws of 32 positive and 32 negative wind,results/paper_number_manifest.csv,66,MATCH
+164,32,"(200 draws of 32 positive and 32 negative windows), the statio",results/paper_number_manifest.csv,66,MATCH
+164,0.500,"ws), the station model scores 0.500, the raw TCN 0.563 (0.533–0.5",results/paper_number_manifest.csv,150,MATCH
+164,0.563,"del scores 0.500, the raw TCN 0.563 (0.533–0.590) and the z-score",results/paper_number_manifest.csv,160,MATCH
+164,0.533,"res 0.500, the raw TCN 0.563 (0.533–0.590) and the z-scored TCN 0",results/paper_number_manifest.csv,161,MATCH
+164,0.590,"500, the raw TCN 0.563 (0.533–0.590) and the z-scored TCN 0.502 (",results/paper_number_manifest.csv,162,MATCH
+164,0.502,3–0.590) and the z-scored TCN 0.502 (0.455–0.554). In the second ,results/paper_number_manifest.csv,165,MATCH
+164,0.455,) and the z-scored TCN 0.502 (0.455–0.554). In the second set the,results/paper_number_manifest.csv,166,MATCH
+164,0.554,the z-scored TCN 0.502 (0.455–0.554). In the second set the raw T,results/paper_number_manifest.csv,167,MATCH
+164,0.80,"raw TCN and log-RMS stay near 0.80 on a balanced subsample, whic",results/paper_number_manifest.csv,826,MATCH
+164,0.538,tion; the z-scored TCN scores 0.538 (0.494–0.578). We read this a,results/paper_number_manifest.csv,831,MATCH
+164,0.494,he z-scored TCN scores 0.538 (0.494–0.578). We read this as a pro,results/paper_number_manifest.csv,832,MATCH
+164,0.578,cored TCN scores 0.538 (0.494–0.578). We read this as a property ,results/paper_number_manifest.csv,833,MATCH
+164,69,er-level label swap that left 69% of labels unchanged kept a T,results/component_audit.md,24,MATCH
+164,0.860,"s unchanged kept a TCN at AUC 0.860, whereas independent random l",results/paper_number_manifest.csv,35,MATCH
+164,0.47,tation model to a mean AUC of 0.47.,results/paper_number_manifest.csv,641,MATCH
+168,17,"| 17 clusters, 4 stations, 32 + 32",results/paper_number_manifest.csv,47,MATCH
+168,4,"| 17 clusters, 4 stations, 32 + 32 windows | 0",results/paper_number_manifest.csv,320,MATCH
+168,32,"| 17 clusters, 4 stations, 32 + 32 windows | 0.500 | 0.616 ",results/paper_number_manifest.csv,66,MATCH
+168,32,"17 clusters, 4 stations, 32 + 32 windows | 0.500 | 0.616 (0.58",results/paper_number_manifest.csv,66,MATCH
+168,0.500,"4 stations, 32 + 32 windows | 0.500 | 0.616 (0.585–0.646) | 0.563",results/paper_number_manifest.csv,150,MATCH
+168,0.616,"ns, 32 + 32 windows | 0.500 | 0.616 (0.585–0.646) | 0.563 (0.533–",results/paper_number_manifest.csv,155,MATCH
+168,0.585,+ 32 windows | 0.500 | 0.616 (0.585–0.646) | 0.563 (0.533–0.590) ,results/paper_number_manifest.csv,156,MATCH
+168,0.646,indows | 0.500 | 0.616 (0.585–0.646) | 0.563 (0.533–0.590) | 0.50,results/paper_number_manifest.csv,157,MATCH
+168,0.563,0.500 | 0.616 (0.585–0.646) | 0.563 (0.533–0.590) | 0.502 (0.455–,results/paper_number_manifest.csv,160,MATCH
+168,0.533, 0.616 (0.585–0.646) | 0.563 (0.533–0.590) | 0.502 (0.455–0.554) ,results/paper_number_manifest.csv,161,MATCH
+168,0.590, (0.585–0.646) | 0.563 (0.533–0.590) | 0.502 (0.455–0.554) |,results/paper_number_manifest.csv,162,MATCH
+168,0.502,.646) | 0.563 (0.533–0.590) | 0.502 (0.455–0.554) |,results/paper_number_manifest.csv,165,MATCH
+168,0.455, 0.563 (0.533–0.590) | 0.502 (0.455–0.554) |,results/paper_number_manifest.csv,166,MATCH
+168,0.554, (0.533–0.590) | 0.502 (0.455–0.554) |,results/paper_number_manifest.csv,167,MATCH
+169,35,"| 35 clusters, 5 stations, 39 + 39",results/paper_number_manifest.csv,694,MATCH
+169,5,"| 35 clusters, 5 stations, 39 + 39 windows | 0",results/paper_number_manifest.csv,2,MATCH
+169,39,"| 35 clusters, 5 stations, 39 + 39 windows | 0.500 | 0.808 ",results/paper_number_manifest.csv,743,MATCH
+169,39,"35 clusters, 5 stations, 39 + 39 windows | 0.500 | 0.808 (0.78",results/paper_number_manifest.csv,743,MATCH
+169,0.500,"5 stations, 39 + 39 windows | 0.500 | 0.808 (0.786–0.829) | 0.802",results/paper_number_manifest.csv,150,MATCH
+169,0.808,"ns, 39 + 39 windows | 0.500 | 0.808 (0.786–0.829) | 0.802 (0.779–",results/paper_number_manifest.csv,821,MATCH
+169,0.786,+ 39 windows | 0.500 | 0.808 (0.786–0.829) | 0.802 (0.779–0.822) ,results/paper_number_manifest.csv,783,MATCH
+169,0.829,indows | 0.500 | 0.808 (0.786–0.829) | 0.802 (0.779–0.822) | 0.53,results/paper_number_manifest.csv,717,MATCH
+169,0.802,0.500 | 0.808 (0.786–0.829) | 0.802 (0.779–0.822) | 0.538 (0.494–,results/paper_number_manifest.csv,826,MATCH
+169,0.779, 0.808 (0.786–0.829) | 0.802 (0.779–0.822) | 0.538 (0.494–0.578) ,results/paper_number_manifest.csv,433,MATCH
+169,0.822, (0.786–0.829) | 0.802 (0.779–0.822) | 0.538 (0.494–0.578) |,results/paper_number_manifest.csv,828,MATCH
+169,0.538,.829) | 0.802 (0.779–0.822) | 0.538 (0.494–0.578) |,results/paper_number_manifest.csv,831,MATCH
+169,0.494, 0.802 (0.779–0.822) | 0.538 (0.494–0.578) |,results/paper_number_manifest.csv,832,MATCH
+169,0.578, (0.779–0.822) | 0.538 (0.494–0.578) |,results/paper_number_manifest.csv,833,MATCH
+171,200, . Mean ROC-AUC over 200 balanced draws (2.5–97.5 perc,results/paper_number_manifest.csv,149,MATCH
+171,2.5,-AUC over 200 balanced draws (2.5–97.5 percentile range).,results/paper_number_manifest.csv,475,MATCH
+171,97.5, over 200 balanced draws (2.5–97.5 percentile range).,results/multiregion_pairs_northern_chile.csv,2482,MATCH
+175,165,"In the station-matched test (165 groups, 173 events, 46,890 wi",results/paper_number_manifest.csv,849,MATCH
+175,173,"ion-matched test (165 groups, 173 events, 46,890 windows) the c",results/paper_number_manifest.csv,2909,MATCH
+175,"46,890","test (165 groups, 173 events, 46,890 windows) the controls sit at ",results/paper_number_manifest.csv,847,MATCH
+175,0.510," ( ). Station identity scores 0.510 (0.505–0.514), log-RMS 0.492 ",results/paper_number_manifest.csv,838,MATCH
+175,0.505,"tation identity scores 0.510 (0.505–0.514), log-RMS 0.492 (0.483–",results/paper_number_manifest.csv,209,MATCH
+175,0.514," identity scores 0.510 (0.505–0.514), log-RMS 0.492 (0.483–0.500)",results/paper_number_manifest.csv,874,MATCH
+175,0.492," 0.510 (0.505–0.514), log-RMS 0.492 (0.483–0.500), hour of day 0.",results/paper_number_manifest.csv,894,MATCH
+175,0.483,"(0.505–0.514), log-RMS 0.492 (0.483–0.500), hour of day 0.504 (0.",results/paper_number_manifest.csv,860,MATCH
+175,0.500,"–0.514), log-RMS 0.492 (0.483–0.500), hour of day 0.504 (0.489–0.",results/paper_number_manifest.csv,150,MATCH
+175,0.504,"92 (0.483–0.500), hour of day 0.504 (0.489–0.520) and day of week",results/paper_number_manifest.csv,906,MATCH
+175,0.489,"83–0.500), hour of day 0.504 (0.489–0.520) and day of week 0.497 ",results/paper_number_manifest.csv,911,MATCH
+175,0.520,"00), hour of day 0.504 (0.489–0.520) and day of week 0.497 (0.489",results/paper_number_manifest.csv,791,MATCH
+175,0.497,(0.489–0.520) and day of week 0.497 (0.489–0.506). A placebo with,results/paper_number_manifest.csv,1161,MATCH
+175,0.489,0.520) and day of week 0.497 (0.489–0.506). A placebo with shifte,results/paper_number_manifest.csv,911,MATCH
+175,0.506, and day of week 0.497 (0.489–0.506). A placebo with shifted posi,results/paper_number_manifest.csv,889,MATCH
+175,0.514,"shifted positive times scores 0.514, a group-level label permutat",results/paper_number_manifest.csv,874,MATCH
+175,0.500,"group-level label permutation 0.500 (0.487–0.511), and leave-one-",results/paper_number_manifest.csv,150,MATCH
+175,0.487,"evel label permutation 0.500 (0.487–0.511), and leave-one-station",results/paper_number_manifest.csv,1026,MATCH
+175,0.511,"abel permutation 0.500 (0.487–0.511), and leave-one-station-out l",results/paper_number_manifest.csv,887,MATCH
+175,0.490,leave-one-station-out log-RMS 0.490 (0.486–0.495). All lie within,results/paper_number_manifest.csv,1707,MATCH
+175,0.486,ne-station-out log-RMS 0.490 (0.486–0.495). All lie within the 0.,results/paper_number_manifest.csv,1030,MATCH
+175,0.495,tion-out log-RMS 0.490 (0.486–0.495). All lie within the 0.02 mar,results/paper_number_manifest.csv,1486,MATCH
+175,0.02,86–0.495). All lie within the 0.02 margin of 0.5. The matching w,results/paper_number_manifest.csv,68,MATCH
+175,0.5,lie within the 0.02 margin of 0.5. The matching worked: the old,results/paper_number_manifest.csv,19,MATCH
+177,10,"The primary model (M1, g = 10 s) reached AUC 0.510 (0.502–0",results/paper_number_manifest.csv,330,MATCH
+177,0.510,"el (M1, g = 10 s) reached AUC 0.510 (0.502–0.519), equal to the s",results/paper_number_manifest.csv,838,MATCH
+177,0.502," g = 10 s) reached AUC 0.510 (0.502–0.519), equal to the station-",results/paper_number_manifest.csv,165,MATCH
+177,0.519,"0 s) reached AUC 0.510 (0.502–0.519), equal to the station-only c",results/paper_number_manifest.csv,840,MATCH
+177,10,"trol. The other models at g = 10, 30 and 60 s lie between 0.48",results/paper_number_manifest.csv,330,MATCH
+177,30,". The other models at g = 10, 30 and 60 s lie between 0.480 an",results/paper_number_manifest.csv,1004,MATCH
+177,60,"ther models at g = 10, 30 and 60 s lie between 0.480 and 0.511",results/paper_number_manifest.csv,1089,MATCH
+177,0.480,"= 10, 30 and 60 s lie between 0.480 and 0.511 ( ). Seed-to-seed s",results/paper_number_manifest.csv,890,MATCH
+177,0.511,nd 60 s lie between 0.480 and 0.511 ( ). Seed-to-seed standard de,results/paper_number_manifest.csv,887,MATCH
+177,0.021,deviations of AUC are at most 0.021.,results/paper_number_manifest.csv,1058,MATCH
+179,0,| Model | g = 0 s | g = 10 s (primary) | g = ,results/paper_number_manifest.csv,24,MATCH
+179,10,| Model | g = 0 s | g = 10 s (primary) | g = 30 s | g = ,results/paper_number_manifest.csv,330,MATCH
+179,30, s | g = 10 s (primary) | g = 30 s | g = 60 s |,results/paper_number_manifest.csv,1004,MATCH
+179,60, s (primary) | g = 30 s | g = 60 s |,results/paper_number_manifest.csv,1089,MATCH
+181,120,"| M1, TCN, 120 samples, raw | 0.516 (0.506–0",results/paper_number_manifest.csv,81,MATCH
+181,0.516,"| M1, TCN, 120 samples, raw | 0.516 (0.506–0.527) | 0.510 (0.502–",results/paper_number_manifest.csv,234,MATCH
+181,0.506,"CN, 120 samples, raw | 0.516 (0.506–0.527) | 0.510 (0.502–0.519) ",results/paper_number_manifest.csv,889,MATCH
+181,0.527,"0 samples, raw | 0.516 (0.506–0.527) | 0.510 (0.502–0.519) | 0.51",results/paper_number_manifest.csv,925,MATCH
+181,0.510,", raw | 0.516 (0.506–0.527) | 0.510 (0.502–0.519) | 0.510 (0.502–",results/paper_number_manifest.csv,838,MATCH
+181,0.502, 0.516 (0.506–0.527) | 0.510 (0.502–0.519) | 0.510 (0.502–0.518) ,results/paper_number_manifest.csv,165,MATCH
+181,0.519, (0.506–0.527) | 0.510 (0.502–0.519) | 0.510 (0.502–0.518) | 0.51,results/paper_number_manifest.csv,840,MATCH
+181,0.510,.527) | 0.510 (0.502–0.519) | 0.510 (0.502–0.518) | 0.511 (0.503–,results/paper_number_manifest.csv,838,MATCH
+181,0.502, 0.510 (0.502–0.519) | 0.510 (0.502–0.518) | 0.511 (0.503–0.520) ,results/paper_number_manifest.csv,165,MATCH
+181,0.518, (0.502–0.519) | 0.510 (0.502–0.518) | 0.511 (0.503–0.520) |,results/paper_number_manifest.csv,261,MATCH
+181,0.511,.519) | 0.510 (0.502–0.518) | 0.511 (0.503–0.520) |,results/paper_number_manifest.csv,887,MATCH
+181,0.503, 0.510 (0.502–0.518) | 0.511 (0.503–0.520) |,results/paper_number_manifest.csv,904,MATCH
+181,0.520, (0.502–0.518) | 0.511 (0.503–0.520) |,results/paper_number_manifest.csv,791,MATCH
+182,120,"| M3, TCN, 120 samples, z-scored | 0.593 (0.",results/paper_number_manifest.csv,81,MATCH
+182,0.593," TCN, 120 samples, z-scored | 0.593 (0.566–0.619) | 0.500 (0.485–",results/paper_number_manifest.csv,938,MATCH
+182,0.566,"20 samples, z-scored | 0.593 (0.566–0.619) | 0.500 (0.485–0.515) ",results/paper_number_manifest.csv,941,MATCH
+182,0.619,"ples, z-scored | 0.593 (0.566–0.619) | 0.500 (0.485–0.515) | 0.50",results/paper_number_manifest.csv,942,MATCH
+182,0.500,cored | 0.593 (0.566–0.619) | 0.500 (0.485–0.515) | 0.505 (0.487–,results/paper_number_manifest.csv,150,MATCH
+182,0.485, 0.593 (0.566–0.619) | 0.500 (0.485–0.515) | 0.505 (0.487–0.523) ,results/paper_number_manifest.csv,856,MATCH
+182,0.515, (0.566–0.619) | 0.500 (0.485–0.515) | 0.505 (0.487–0.523) | 0.50,results/paper_number_manifest.csv,857,MATCH
+182,0.505,.619) | 0.500 (0.485–0.515) | 0.505 (0.487–0.523) | 0.502 (0.484–,results/paper_number_manifest.csv,209,MATCH
+182,0.487, 0.500 (0.485–0.515) | 0.505 (0.487–0.523) | 0.502 (0.484–0.522) ,results/paper_number_manifest.csv,1026,MATCH
+182,0.523, (0.485–0.515) | 0.505 (0.487–0.523) | 0.502 (0.484–0.522) |,results/paper_number_manifest.csv,1027,MATCH
+182,0.502,.515) | 0.505 (0.487–0.523) | 0.502 (0.484–0.522) |,results/paper_number_manifest.csv,165,MATCH
+182,0.484, 0.505 (0.487–0.523) | 0.502 (0.484–0.522) |,results/paper_number_manifest.csv,1047,MATCH
+182,0.522, (0.487–0.523) | 0.502 (0.484–0.522) |,results/paper_number_manifest.csv,288,MATCH
+183,"3,000","| M2, TCN, 3,000 samples, raw | 0.570 (0.552–0",results/analysis_plan_multiregion.md,13,MATCH
+183,0.570,"M2, TCN, 3,000 samples, raw | 0.570 (0.552–0.590) | 0.499 (0.485–",results/paper_number_manifest.csv,957,MATCH
+183,0.552,", 3,000 samples, raw | 0.570 (0.552–0.590) | 0.499 (0.485–0.514) ",results/paper_number_manifest.csv,958,MATCH
+183,0.590,"0 samples, raw | 0.570 (0.552–0.590) | 0.499 (0.485–0.514) | 0.50",results/paper_number_manifest.csv,162,MATCH
+183,0.499,", raw | 0.570 (0.552–0.590) | 0.499 (0.485–0.514) | 0.503 (0.488–",results/paper_number_manifest.csv,853,MATCH
+183,0.485, 0.570 (0.552–0.590) | 0.499 (0.485–0.514) | 0.503 (0.488–0.518) ,results/paper_number_manifest.csv,856,MATCH
+183,0.514, (0.552–0.590) | 0.499 (0.485–0.514) | 0.503 (0.488–0.518) | 0.50,results/paper_number_manifest.csv,874,MATCH
+183,0.503,.590) | 0.499 (0.485–0.514) | 0.503 (0.488–0.518) | 0.500 (0.486–,results/paper_number_manifest.csv,904,MATCH
+183,0.488, 0.499 (0.485–0.514) | 0.503 (0.488–0.518) | 0.500 (0.486–0.515) ,results/paper_number_manifest.csv,1043,MATCH
+183,0.518, (0.485–0.514) | 0.503 (0.488–0.518) | 0.500 (0.486–0.515) |,results/paper_number_manifest.csv,261,MATCH
+183,0.500,.514) | 0.503 (0.488–0.518) | 0.500 (0.486–0.515) |,results/paper_number_manifest.csv,150,MATCH
+183,0.486, 0.503 (0.488–0.518) | 0.500 (0.486–0.515) |,results/paper_number_manifest.csv,1030,MATCH
+183,0.515, (0.488–0.518) | 0.500 (0.486–0.515) |,results/paper_number_manifest.csv,857,MATCH
+184,"3,000","| M3, TCN, 3,000 samples, z-scored | 0.617 (0.",results/analysis_plan_multiregion.md,13,MATCH
+184,0.617,"CN, 3,000 samples, z-scored | 0.617 (0.590–0.644) | 0.506 (0.480–",results/paper_number_manifest.csv,974,MATCH
+184,0.590,"00 samples, z-scored | 0.617 (0.590–0.644) | 0.506 (0.480–0.530) ",results/paper_number_manifest.csv,162,MATCH
+184,0.644,"ples, z-scored | 0.617 (0.590–0.644) | 0.506 (0.480–0.530) | 0.48",results/paper_number_manifest.csv,976,MATCH
+184,0.506,cored | 0.617 (0.590–0.644) | 0.506 (0.480–0.530) | 0.480 (0.459–,results/paper_number_manifest.csv,889,MATCH
+184,0.480, 0.617 (0.590–0.644) | 0.506 (0.480–0.530) | 0.480 (0.459–0.501) ,results/paper_number_manifest.csv,890,MATCH
+184,0.530, (0.590–0.644) | 0.506 (0.480–0.530) | 0.480 (0.459–0.501) | 0.50,results/paper_number_manifest.csv,22,MATCH
+184,0.480,.644) | 0.506 (0.480–0.530) | 0.480 (0.459–0.501) | 0.505 (0.489–,results/paper_number_manifest.csv,890,MATCH
+184,0.459, 0.506 (0.480–0.530) | 0.480 (0.459–0.501) | 0.505 (0.489–0.523) ,results/paper_number_manifest.csv,962,MATCH
+184,0.501, (0.480–0.530) | 0.480 (0.459–0.501) | 0.505 (0.489–0.523) |,results/paper_number_manifest.csv,1061,MATCH
+184,0.505,.530) | 0.480 (0.459–0.501) | 0.505 (0.489–0.523) |,results/paper_number_manifest.csv,209,MATCH
+184,0.489, 0.480 (0.459–0.501) | 0.505 (0.489–0.523) |,results/paper_number_manifest.csv,911,MATCH
+184,0.523, (0.459–0.501) | 0.505 (0.489–0.523) |,results/paper_number_manifest.csv,1027,MATCH
+185,0.620,t-boosted trees on features | 0.620 (0.591–0.650) | 0.504 (0.482–,results/paper_number_manifest.csv,991,MATCH
+185,0.591,ed trees on features | 0.620 (0.591–0.650) | 0.504 (0.482–0.528) ,results/paper_number_manifest.csv,992,MATCH
+185,0.650,es on features | 0.620 (0.591–0.650) | 0.504 (0.482–0.528) | 0.50,results/paper_number_manifest.csv,879,MATCH
+185,0.504,tures | 0.620 (0.591–0.650) | 0.504 (0.482–0.528) | 0.508 (0.484–,results/paper_number_manifest.csv,906,MATCH
+185,0.482, 0.620 (0.591–0.650) | 0.504 (0.482–0.528) | 0.508 (0.484–0.530) ,results/paper_number_manifest.csv,907,MATCH
+185,0.528, (0.591–0.650) | 0.504 (0.482–0.528) | 0.508 (0.484–0.530) | 0.49,results/paper_number_manifest.csv,908,MATCH
+185,0.508,.650) | 0.504 (0.482–0.528) | 0.508 (0.484–0.530) | 0.497 (0.473–,results/paper_number_manifest.csv,836,MATCH
+185,0.484, 0.504 (0.482–0.528) | 0.508 (0.484–0.530) | 0.497 (0.473–0.519) ,results/paper_number_manifest.csv,1047,MATCH
+185,0.530, (0.482–0.528) | 0.508 (0.484–0.530) | 0.497 (0.473–0.519) |,results/paper_number_manifest.csv,22,MATCH
+185,0.497,.528) | 0.508 (0.484–0.530) | 0.497 (0.473–0.519) |,results/paper_number_manifest.csv,1161,MATCH
+185,0.473, 0.508 (0.484–0.530) | 0.497 (0.473–0.519) |,results/paper_number_manifest.csv,1162,MATCH
+185,0.519, (0.484–0.530) | 0.497 (0.473–0.519) |,results/paper_number_manifest.csv,840,MATCH
+187,95," on the station-matched test (95% group-bootstrap interval), b",results/paper_number_manifest.csv,1573,MATCH
+189,0,"n contain the arrival. At g = 0 s, where the window ends on t",results/paper_number_manifest.csv,24,MATCH
+189,0.570,"ed arrival, four models score 0.570–0.620; at g = 10 s or more no",results/paper_number_manifest.csv,957,MATCH
+189,0.620,"ival, four models score 0.570–0.620; at g = 10 s or more none doe",results/paper_number_manifest.csv,991,MATCH
+189,10,els score 0.570–0.620; at g = 10 s or more none does. At g = 0,results/paper_number_manifest.csv,330,MATCH
+189,0,0 s or more none does. At g = 0 s the z-scored full-rate TCN ,results/paper_number_manifest.csv,24,MATCH
+189,0.832,z-scored full-rate TCN scores 0.832 within 200 km and 0.551 betwe,results/paper_number_manifest.csv,2311,MATCH
+189,200,-rate TCN scores 0.832 within 200 km and 0.551 between 200 and ,results/paper_number_manifest.csv,149,MATCH
+189,0.551,"cores 0.832 within 200 km and 0.551 between 200 and 400 km, and i",results/paper_number_manifest.csv,2263,MATCH
+189,200,"thin 200 km and 0.551 between 200 and 400 km, and its per-stati",results/paper_number_manifest.csv,149,MATCH
+189,400," km and 0.551 between 200 and 400 km, and its per-station AUC r",results/paper_number_manifest.csv,364,MATCH
+189,0.511,"s per-station AUC ranges from 0.511 (SHLS) to 0.695 (TARG, BAET).",results/paper_number_manifest.csv,887,MATCH
+189,0.695,"C ranges from 0.511 (SHLS) to 0.695 (TARG, BAET). That pattern, s",results/paper_number_manifest.csv,1787,MATCH
+189,10,", absent once the window ends 10 s earlier, fits detection of ",results/paper_number_manifest.csv,330,MATCH
+191,10,"del’s per-station AUCs at g = 10 s are 0.506–0.555, a little a",results/paper_number_manifest.csv,330,MATCH
+191,0.506,"-station AUCs at g = 10 s are 0.506–0.555, a little above the poo",results/paper_number_manifest.csv,889,MATCH
+191,0.555,"on AUCs at g = 10 s are 0.506–0.555, a little above the pooled va",results/paper_number_manifest.csv,1567,MATCH
+191,20,", and the negatives come from 20–70 min before the origin, so ",results/paper_number_manifest.csv,2640,MATCH
+191,70,"nd the negatives come from 20–70 min before the origin, so slo",results/paper_number_manifest.csv,1503,MATCH
+191,0.475,ives the primary model scores 0.475 (0.465–0.487); that set is no,results/paper_number_manifest.csv,1353,MATCH
+191,0.465,e primary model scores 0.475 (0.465–0.487); that set is not match,results/paper_number_manifest.csv,1354,MATCH
+191,0.487,ary model scores 0.475 (0.465–0.487); that set is not matched on ,results/paper_number_manifest.csv,1026,MATCH
+199,"3,401","unnel was lossy ( ). In Chile 3,401 candidate pairs were requeste",results/paper_number_manifest.csv,5696,MATCH
+199,"1,304","ndidate pairs were requested, 1,304 returned HTTP 404 (38.3%) and",results/multiregion_funnel.csv,2,MATCH
+199,404,"equested, 1,304 returned HTTP 404 (38.3%) and 2,094 were readab",results/analysis_plan.md,38,MATCH
+199,38.3,"ted, 1,304 returned HTTP 404 (38.3%) and 2,094 were readable; th",results/multiregion_pairs_anza_california.csv,89,MATCH
+199,"1,500","e; the STA/LTA screen removed 1,500 of these (72%), leaving 590 w",results/multiregion_funnel.csv,2,MATCH
+199,72,"creen removed 1,500 of these (72%), leaving 590 windows in 96 ",results/paper_number_manifest.csv,1585,MATCH
+199,590,"1,500 of these (72%), leaving 590 windows in 96 test groups. In",results/paper_number_manifest.csv,5697,MATCH
+199,96,"(72%), leaving 590 windows in 96 test groups. In Anza 1,542 pa",results/paper_number_manifest.csv,2920,MATCH
+199,"1,542","ws in 96 test groups. In Anza 1,542 pairs gave 653 HTTP 404 (42.3",results/paper_number_manifest.csv,5704,MATCH
+199,653,"ups. In Anza 1,542 pairs gave 653 HTTP 404 (42.3%), 887 readabl",results/multiregion_funnel.csv,3,MATCH
+199,404,"nza 1,542 pairs gave 653 HTTP 404 (42.3%), 887 readable pairs a",results/analysis_plan.md,38,MATCH
+199,42.3,",542 pairs gave 653 HTTP 404 (42.3%), 887 readable pairs and 367",results/multiregion_pairs_anza_california.csv,219,MATCH
+199,887,"rs gave 653 HTTP 404 (42.3%), 887 readable pairs and 367 remove",results/multiregion_funnel.csv,3,MATCH
+199,367,"2.3%), 887 readable pairs and 367 removed by the screen (41%), ",results/multiregion_funnel.csv,3,MATCH
+199,41,"nd 367 removed by the screen (41%), leaving 517 windows in 44 ",results/multiregion_pairs_anza_california.csv,27,MATCH
+199,517," by the screen (41%), leaving 517 windows in 44 test groups. In",results/paper_number_manifest.csv,5705,MATCH
+199,44,"(41%), leaving 517 windows in 44 test groups. In Turkey 920 pa",results/paper_number_manifest.csv,3184,MATCH
+199,920," in 44 test groups. In Turkey 920 pairs gave 113 HTTP 404, 650 ",results/paper_number_manifest.csv,5712,MATCH
+199,113,"ups. In Turkey 920 pairs gave 113 HTTP 404, 650 readable pairs ",results/paper_number_manifest.csv,3447,MATCH
+199,404,"urkey 920 pairs gave 113 HTTP 404, 650 readable pairs and 28 re",results/analysis_plan.md,38,MATCH
+199,650," 920 pairs gave 113 HTTP 404, 650 readable pairs and 28 removed",results/component_audit.md,21,MATCH
+199,28,"P 404, 650 readable pairs and 28 removed, leaving 622 windows ",results/analysis_plan_multiregion.md,43,MATCH
+199,622,"pairs and 28 removed, leaving 622 windows in 82 test groups. Ot",results/paper_number_manifest.csv,5713,MATCH
+199,82,"moved, leaving 622 windows in 82 test groups. Other exclusions",results/paper_number_manifest.csv,3448,MATCH
+199,100,"or a sampling rate other than 100 Hz (Chile 3, Anza 2, Turkey 1",results/analysis_plan.md,32,MATCH
+199,3,"rate other than 100 Hz (Chile 3, Anza 2, Turkey 157) and read",results/paper_number_manifest.csv,331,MATCH
+199,2,"er than 100 Hz (Chile 3, Anza 2, Turkey 157) and readable fil",results/paper_number_manifest.csv,475,MATCH
+199,157,"0 Hz (Chile 3, Anza 2, Turkey 157) and readable files whose g =",results/multiregion_loss_counts.csv,12,MATCH
+199,10, and readable files whose g = 10 s window fell outside the fil,results/paper_number_manifest.csv,330,MATCH
+199,4," fell outside the file (Chile 4, Anza 3, Turkey 0). With thos",results/paper_number_manifest.csv,320,MATCH
+199,3,"tside the file (Chile 4, Anza 3, Turkey 0). With those counts",results/paper_number_manifest.csv,331,MATCH
+199,0,"file (Chile 4, Anza 3, Turkey 0). With those counts, requeste",results/paper_number_manifest.csv,24,MATCH
+199,404,"s, requested pairs equal HTTP 404 plus unreadable files plus re",results/analysis_plan.md,38,MATCH
+199,10,"s pairs with a trigger in the 10 min before the window end, so",results/paper_number_manifest.csv,330,MATCH
+201,404,| Region | Requested | HTTP 404 | Unreadable or bad rate | Re,results/analysis_plan.md,38,MATCH
+203,3401,| Northern Chile (C1) | 3401 | 1304 | 3 | 2094 | 1500 | 4 ,results/paper_number_manifest.csv,5696,MATCH
+203,1304, Northern Chile (C1) | 3401 | 1304 | 3 | 2094 | 1500 | 4 | 590 |,results/multiregion_funnel.csv,2,MATCH
+203,3,rn Chile (C1) | 3401 | 1304 | 3 | 2094 | 1500 | 4 | 590 | 96 ,results/paper_number_manifest.csv,331,MATCH
+203,1500,1) | 3401 | 1304 | 3 | 2094 | 1500 | 4 | 590 | 96 |,results/multiregion_funnel.csv,2,MATCH
+203,4,01 | 1304 | 3 | 2094 | 1500 | 4 | 590 | 96 |,results/paper_number_manifest.csv,320,MATCH
+203,590, 1304 | 3 | 2094 | 1500 | 4 | 590 | 96 |,results/paper_number_manifest.csv,5697,MATCH
+203,96,| 3 | 2094 | 1500 | 4 | 590 | 96 |,results/paper_number_manifest.csv,2920,MATCH
+204,1542,| Anza (AZ) | 1542 | 653 | 2 | 887 | 367 | 3 | 5,results/paper_number_manifest.csv,5704,MATCH
+204,653,| Anza (AZ) | 1542 | 653 | 2 | 887 | 367 | 3 | 517 | 4,results/multiregion_funnel.csv,3,MATCH
+204,2,| Anza (AZ) | 1542 | 653 | 2 | 887 | 367 | 3 | 517 | 44 |,results/paper_number_manifest.csv,475,MATCH
+204,887, Anza (AZ) | 1542 | 653 | 2 | 887 | 367 | 3 | 517 | 44 |,results/multiregion_funnel.csv,3,MATCH
+204,367,(AZ) | 1542 | 653 | 2 | 887 | 367 | 3 | 517 | 44 |,results/multiregion_funnel.csv,3,MATCH
+204,3, 1542 | 653 | 2 | 887 | 367 | 3 | 517 | 44 |,results/paper_number_manifest.csv,331,MATCH
+204,517,2 | 653 | 2 | 887 | 367 | 3 | 517 | 44 |,results/paper_number_manifest.csv,5705,MATCH
+204,44,3 | 2 | 887 | 367 | 3 | 517 | 44 |,results/paper_number_manifest.csv,3184,MATCH
+205,920,| Turkey (KO) | 920 | 113 | 157 | 650 | 28 | 0 | ,results/paper_number_manifest.csv,5712,MATCH
+205,113,| Turkey (KO) | 920 | 113 | 157 | 650 | 28 | 0 | 622 | ,results/paper_number_manifest.csv,3447,MATCH
+205,157,| Turkey (KO) | 920 | 113 | 157 | 650 | 28 | 0 | 622 | 82 |,results/multiregion_loss_counts.csv,12,MATCH
+205,650,rkey (KO) | 920 | 113 | 157 | 650 | 28 | 0 | 622 | 82 |,results/component_audit.md,21,MATCH
+205,28,KO) | 920 | 113 | 157 | 650 | 28 | 0 | 622 | 82 |,results/analysis_plan_multiregion.md,43,MATCH
+205,0, 920 | 113 | 157 | 650 | 28 | 0 | 622 | 82 |,results/paper_number_manifest.csv,24,MATCH
+205,622, | 113 | 157 | 650 | 28 | 0 | 622 | 82 |,results/paper_number_manifest.csv,5713,MATCH
+205,82, | 157 | 650 | 28 | 0 | 622 | 82 |,results/paper_number_manifest.csv,3448,MATCH
+207,10,lti-region data funnel at g = 10 s. Each pair is counted once.,results/paper_number_manifest.csv,330,MATCH
+207,100,e means one unmasked trace at 100 Hz. Intervals are not applica,results/analysis_plan.md,32,MATCH
+209,10,*Within-region results at g = 10 s.** No model in any region m,results/paper_number_manifest.csv,330,MATCH
+209,0.531," ( ). In Chile, M1 scored AUC 0.531 (95% CI 0.493–0.570); its dif",results/paper_number_manifest.csv,2027,MATCH
+209,95,"n Chile, M1 scored AUC 0.531 (95% CI 0.493–0.570); its differe",results/paper_number_manifest.csv,1573,MATCH
+209,0.493,", M1 scored AUC 0.531 (95% CI 0.493–0.570); its difference from t",results/paper_number_manifest.csv,1360,MATCH
+209,0.570,cored AUC 0.531 (95% CI 0.493–0.570); its difference from the bes,results/paper_number_manifest.csv,957,MATCH
+209,0.014,"he best control, log-RMS, was 0.014 (−0.012 to 0.040). At g = 30 ",results/paper_number_manifest.csv,1181,MATCH
+209,0.012,"control, log-RMS, was 0.014 (−0.012 to 0.040). At g = 30 s the di",results/paper_number_manifest.csv,745,MATCH
+209,0.040,"log-RMS, was 0.014 (−0.012 to 0.040). At g = 30 s the difference ",results/paper_number_manifest.csv,2550,MATCH
+209,30,014 (−0.012 to 0.040). At g = 30 s the difference from log-RMS,results/paper_number_manifest.csv,1004,MATCH
+209,0.023,e difference from log-RMS was 0.023 (0.002–0.047) and at g = 60 s,results/paper_number_manifest.csv,2548,MATCH
+209,0.002,rence from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 ,results/paper_number_manifest.csv,558,MATCH
+209,0.047,from log-RMS was 0.023 (0.002–0.047) and at g = 60 s 0.017 (−0.00,results/paper_multiregion/numbers_used.csv,110,MATCH
+209,60,.023 (0.002–0.047) and at g = 60 s 0.017 (−0.001 to 0.043): at,results/paper_number_manifest.csv,1089,MATCH
+209,0.017,(0.002–0.047) and at g = 60 s 0.017 (−0.001 to 0.043): at g = 30 ,results/paper_number_manifest.csv,944,MATCH
+209,0.001,.047) and at g = 60 s 0.017 (−0.001 to 0.043): at g = 30 s the lo,results/paper_number_manifest.csv,837,MATCH
+209,0.043, at g = 60 s 0.017 (−0.001 to 0.043): at g = 30 s the lower bound,results/paper_number_manifest.csv,636,MATCH
+209,30,017 (−0.001 to 0.043): at g = 30 s the lower bound was above z,results/paper_number_manifest.csv,1004,MATCH
+209,0.03, the difference was below the 0.03 minimum effect. Two compariso,results/paper_number_manifest.csv,1548,MATCH
+209,10, the label permutation at g = 10 s (0.036; 0.001–0.070) and Ch,results/paper_number_manifest.csv,330,MATCH
+209,0.036,abel permutation at g = 10 s (0.036; 0.001–0.070) and Chile M1 ag,results/paper_number_manifest.csv,2536,MATCH
+209,0.001,rmutation at g = 10 s (0.036; 0.001–0.070) and Chile M1 against t,results/paper_number_manifest.csv,837,MATCH
+209,0.070,ion at g = 10 s (0.036; 0.001–0.070) and Chile M1 against the sta,results/paper_number_manifest.csv,753,MATCH
+209,60,tation one-hot control at g = 60 s (0.036; 0.000–0.074); becau,results/paper_number_manifest.csv,1089,MATCH
+209,0.036, one-hot control at g = 60 s (0.036; 0.000–0.074); because the cl,results/paper_number_manifest.csv,2536,MATCH
+209,0.000,t control at g = 60 s (0.036; 0.000–0.074); because the claim rul,results/paper_number_manifest.csv,115,MATCH
+209,0.074,rol at g = 60 s (0.036; 0.000–0.074); because the claim rule requ,results/paper_number_manifest.csv,4377,MATCH
+209,0.55," claim. Realised power at AUC 0.55 was 0.420 in Chile, 0.370 in ",results/paper_number_manifest.csv,167,MATCH
+209,0.420,"ealised power at AUC 0.55 was 0.420 in Chile, 0.370 in Anza and 0",results/paper_number_manifest.csv,3265,MATCH
+209,0.370," AUC 0.55 was 0.420 in Chile, 0.370 in Anza and 0.425 in Turkey, ",results/paper_number_manifest.csv,5682,MATCH
+209,0.425,"0 in Chile, 0.370 in Anza and 0.425 in Turkey, and the minimum AU",results/paper_number_manifest.csv,5689,MATCH
+209,0.80,"mum AUC detectable with power 0.80 was 0.579, 0.585 and 0.569. T",results/paper_number_manifest.csv,826,MATCH
+209,0.579,"etectable with power 0.80 was 0.579, 0.585 and 0.569. The pre-dec",results/paper_multiregion/numbers_used.csv,163,MATCH
+209,0.585,"le with power 0.80 was 0.579, 0.585 and 0.569. The pre-declared o",results/paper_number_manifest.csv,156,MATCH
+209,0.569,"wer 0.80 was 0.579, 0.585 and 0.569. The pre-declared outcome cat",results/paper_number_manifest.csv,955,MATCH
+211,95,| Region | Model | ROC-AUC (95% CI) | Best control | Paired ,results/paper_number_manifest.csv,1573,MATCH
+211,95, control | Paired difference (95% CI) | Minimum effect met | T,results/paper_number_manifest.csv,1573,MATCH
+213,0.531,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.0,results/paper_number_manifest.csv,2027,MATCH
+213,0.493,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (-0.,results/paper_number_manifest.csv,1360,MATCH
+213,0.570,| Chile | M1 | 0.531 (0.493–0.570) | log_rms | 0.014 (-0.012–0.,results/paper_number_manifest.csv,957,MATCH
+213,0.014,531 (0.493–0.570) | log_rms | 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,1181,MATCH
+213,0.012,93–0.570) | log_rms | 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,745,MATCH
+213,0.040,70) | log_rms | 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,2550,MATCH
+213,96,| 0.014 (-0.012–0.040) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+214,0.518,| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.0,results/paper_number_manifest.csv,261,MATCH
+214,0.496,| Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.,results/paper_number_manifest.csv,1344,MATCH
+214,0.545,Chile | M2 TCN | 0.518 (0.496–0.545) | log_rms | 0.002 (-0.039–0.,results/paper_number_manifest.csv,639,MATCH
+214,0.002,518 (0.496–0.545) | log_rms | 0.002 (-0.039–0.050) | no | 96 |,results/paper_number_manifest.csv,558,MATCH
+214,0.039,96–0.545) | log_rms | 0.002 (-0.039–0.050) | no | 96 |,results/multiregion_paired.csv,81,MATCH
+214,0.050,45) | log_rms | 0.002 (-0.039–0.050) | no | 96 |,results/paper_number_manifest.csv,4398,MATCH
+214,96,| 0.002 (-0.039–0.050) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+215,0.542,hile | M2 gradient boosting | 0.542 (0.486–0.601) | log_rms | 0.0,results/paper_number_manifest.csv,3000,MATCH
+215,0.486,M2 gradient boosting | 0.542 (0.486–0.601) | log_rms | 0.026 (-0.,results/paper_number_manifest.csv,1030,MATCH
+215,0.601,dient boosting | 0.542 (0.486–0.601) | log_rms | 0.026 (-0.038–0.,results/paper_number_manifest.csv,1767,MATCH
+215,0.026,542 (0.486–0.601) | log_rms | 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,4431,MATCH
+215,0.038,86–0.601) | log_rms | 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,2971,MATCH
+215,0.092,01) | log_rms | 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,4433,MATCH
+215,96,| 0.026 (-0.038–0.092) | no | 96 |,results/paper_number_manifest.csv,2920,MATCH
+216,0.504,| Anza | M1 | 0.504 (0.451–0.557) | station_oneho,results/paper_number_manifest.csv,906,MATCH
+216,0.451,| Anza | M1 | 0.504 (0.451–0.557) | station_onehot | -0.,results/paper_number_manifest.csv,3155,MATCH
+216,0.557,| Anza | M1 | 0.504 (0.451–0.557) | station_onehot | -0.024 (-,results/paper_number_manifest.csv,861,MATCH
+216,0.024,51–0.557) | station_onehot | -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,3290,MATCH
+216,0.081,) | station_onehot | -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,2571,MATCH
+216,0.035,ation_onehot | -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,4461,MATCH
+216,44, -0.024 (-0.081–0.035) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
+217,0.507,| Anza | M2 TCN | 0.507 (0.444–0.569) | station_oneho,results/paper_number_manifest.csv,1006,MATCH
+217,0.444,| Anza | M2 TCN | 0.507 (0.444–0.569) | station_onehot | -0.,results/paper_number_manifest.csv,3221,MATCH
+217,0.569, Anza | M2 TCN | 0.507 (0.444–0.569) | station_onehot | -0.020 (-,results/paper_number_manifest.csv,955,MATCH
+217,0.020,44–0.569) | station_onehot | -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,2834,MATCH
+217,0.082,) | station_onehot | -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,642,MATCH
+217,0.041,ation_onehot | -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,4496,MATCH
+217,44, -0.020 (-0.082–0.041) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
+218,0.481,Anza | M2 gradient boosting | 0.481 (0.420–0.546) | station_oneho,results/paper_number_manifest.csv,877,MATCH
+218,0.420,M2 gradient boosting | 0.481 (0.420–0.546) | station_onehot | -0.,results/paper_number_manifest.csv,3265,MATCH
+218,0.546,dient boosting | 0.481 (0.420–0.546) | station_onehot | -0.046 (-,results/paper_number_manifest.csv,1979,MATCH
+218,0.046,20–0.546) | station_onehot | -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,4363,MATCH
+218,0.107,) | station_onehot | -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,4384,MATCH
+218,0.020,ation_onehot | -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,2834,MATCH
+218,44, -0.046 (-0.107–0.020) | no | 44 |,results/paper_number_manifest.csv,3184,MATCH
+219,0.502,| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.,results/paper_number_manifest.csv,165,MATCH
+219,0.473,| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.006 (-0,results/paper_number_manifest.csv,1162,MATCH
+219,0.533,| Turkey | M1 | 0.502 (0.473–0.533) | log_rms | -0.006 (-0.049–0,results/paper_number_manifest.csv,161,MATCH
+219,0.006,02 (0.473–0.533) | log_rms | -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,888,MATCH
+219,0.049,3–0.533) | log_rms | -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,4382,MATCH
+219,0.038,3) | log_rms | -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,2971,MATCH
+219,82, -0.006 (-0.049–0.038) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
+220,0.508,| Turkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.,results/paper_number_manifest.csv,836,MATCH
+220,0.482,| Turkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.000 (-0,results/paper_number_manifest.csv,907,MATCH
+220,0.538,urkey | M2 TCN | 0.508 (0.482–0.538) | log_rms | -0.000 (-0.036–0,results/paper_number_manifest.csv,831,MATCH
+220,0.000,08 (0.482–0.538) | log_rms | -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,115,MATCH
+220,0.036,2–0.538) | log_rms | -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,2536,MATCH
+220,0.037,8) | log_rms | -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,3565,MATCH
+220,82, -0.000 (-0.036–0.037) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
+221,0.485,rkey | M2 gradient boosting | 0.485 (0.437–0.532) | log_rms | -0.,results/paper_number_manifest.csv,856,MATCH
+221,0.437,M2 gradient boosting | 0.485 (0.437–0.532) | log_rms | -0.022 (-0,results/paper_number_manifest.csv,996,MATCH
+221,0.532,dient boosting | 0.485 (0.437–0.532) | log_rms | -0.022 (-0.073–0,results/paper_number_manifest.csv,1541,MATCH
+221,0.022,85 (0.437–0.532) | log_rms | -0.022 (-0.073–0.027) | no | 82 |,results/paper_number_manifest.csv,68,MATCH
+221,0.073,7–0.532) | log_rms | -0.022 (-0.073–0.027) | no | 82 |,results/multiregion_results.md,94,MATCH
+221,0.027,2) | log_rms | -0.022 (-0.073–0.027) | no | 82 |,results/paper_number_manifest.csv,4643,MATCH
+221,82, -0.022 (-0.073–0.027) | no | 82 |,results/paper_number_manifest.csv,3448,MATCH
+223,10, Within-region ROC-AUC at g = 10 s for the score averaged over,results/paper_number_manifest.csv,330,MATCH
+223,95,"ged over five seeds, with the 95% group-bootstrap interval, an",results/paper_number_manifest.csv,1573,MATCH
+223,0.03,ires a difference of at least 0.03 whose interval lies above zer,results/paper_number_manifest.csv,1548,MATCH
+225,0.550,e downloaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.,results/paper_number_manifest.csv,1727,MATCH
+225,0.523,oaded files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.,results/paper_number_manifest.csv,1027,MATCH
+225,0.580,files scored AUC 0.550 (0.523–0.580) in Chile and 0.536 (0.501–0.,results/paper_number_manifest.csv,3898,MATCH
+225,0.536,"50 (0.523–0.580) in Chile and 0.536 (0.501–0.566) in Anza, both o",results/paper_number_manifest.csv,677,MATCH
+225,0.501,"23–0.580) in Chile and 0.536 (0.501–0.566) in Anza, both outside ",results/paper_number_manifest.csv,1061,MATCH
+225,0.566,"80) in Chile and 0.536 (0.501–0.566) in Anza, both outside the ±0",results/paper_number_manifest.csv,941,MATCH
+225,0.02,"6) in Anza, both outside the ±0.02 margin, and 0.506 (0.493–0.52",results/paper_number_manifest.csv,68,MATCH
+225,0.506,"outside the ±0.02 margin, and 0.506 (0.493–0.522) in Turkey, insi",results/paper_number_manifest.csv,889,MATCH
+225,0.493," the ±0.02 margin, and 0.506 (0.493–0.522) in Turkey, inside it. ",results/paper_number_manifest.csv,1360,MATCH
+225,0.522,"0.02 margin, and 0.506 (0.493–0.522) in Turkey, inside it. The me",results/paper_number_manifest.csv,288,MATCH
+225,10,of the placebo before the g = 10 s positive was 44.5 min (Chil,results/paper_number_manifest.csv,330,MATCH
+225,44.5,ore the g = 10 s positive was 44.5 min (Chile) and 44.0 min (Anz,results/paper_multiregion/numbers_used.csv,17,MATCH
+225,44.0,tive was 44.5 min (Chile) and 44.0 min (Anza). A placebo that se,results/paper_number_manifest.csv,3184,MATCH
+225,0.02,ix controls were outside the ±0.02 margin at g = 10 s: Chile pla,results/paper_number_manifest.csv,68,MATCH
+225,10,"tside the ±0.02 margin at g = 10 s: Chile placebo (0.550), Anz",results/paper_number_manifest.csv,330,MATCH
+225,0.550,"n at g = 10 s: Chile placebo (0.550), Anza station one-hot (0.527",results/paper_number_manifest.csv,1727,MATCH
+225,0.527,"0.550), Anza station one-hot (0.527), Anza day of week (0.466), A",results/paper_number_manifest.csv,925,MATCH
+225,0.466,"ot (0.527), Anza day of week (0.466), Anza placebo (0.536), Anza ",results/paper_number_manifest.csv,2035,MATCH
+225,0.536,"f week (0.466), Anza placebo (0.536), Anza label permutation (0.4",results/paper_number_manifest.csv,677,MATCH
+225,0.471,"536), Anza label permutation (0.471) and Turkey hour of day (0.47",results/paper_number_manifest.csv,3309,MATCH
+225,0.477,.471) and Turkey hour of day (0.477). A label permutation that sc,results/paper_number_manifest.csv,513,MATCH
+225,0.471,"label permutation that scores 0.471 in Anza shows that, with 44 t",results/paper_number_manifest.csv,3309,MATCH
+225,44,".471 in Anza shows that, with 44 test groups, sampling noise o",results/paper_number_manifest.csv,3184,MATCH
+227,0,etection at arrival.** At g = 0 the lower bound of the AUC in,results/paper_number_manifest.csv,24,MATCH
+227,0.5,of the AUC interval was above 0.5 for 11 of the 12 model–region,results/paper_number_manifest.csv,19,MATCH
+227,11,UC interval was above 0.5 for 11 of the 12 model–region combin,results/analysis_plan.md,76,MATCH
+227,12,l was above 0.5 for 11 of the 12 model–region combinations; th,results/paper_number_manifest.csv,733,MATCH
+227,0.515, the exception was Turkey M1 (0.515; 0.481–0.552). The gradient-b,results/paper_number_manifest.csv,857,MATCH
+227,0.481,ception was Turkey M1 (0.515; 0.481–0.552). The gradient-boosted ,results/paper_number_manifest.csv,877,MATCH
+227,0.552,n was Turkey M1 (0.515; 0.481–0.552). The gradient-boosted model ,results/paper_number_manifest.csv,958,MATCH
+227,0.740,"gradient-boosted model scored 0.740 (0.671–0.807) in Chile, 0.824",results/paper_number_manifest.csv,362,MATCH
+227,0.671,"t-boosted model scored 0.740 (0.671–0.807) in Chile, 0.824 (0.754",results/paper_number_manifest.csv,3012,MATCH
+227,0.807,"ted model scored 0.740 (0.671–0.807) in Chile, 0.824 (0.754–0.889",results/paper_number_manifest.csv,3013,MATCH
+227,0.824,"0.740 (0.671–0.807) in Chile, 0.824 (0.754–0.889) in Anza, 0.617 ",results/paper_number_manifest.csv,3275,MATCH
+227,0.754,"0.671–0.807) in Chile, 0.824 (0.754–0.889) in Anza, 0.617 (0.566–",results/paper_number_manifest.csv,3276,MATCH
+227,0.889,"0.807) in Chile, 0.824 (0.754–0.889) in Anza, 0.617 (0.566–0.669)",results/paper_number_manifest.csv,3277,MATCH
+227,0.617," 0.824 (0.754–0.889) in Anza, 0.617 (0.566–0.669) in Turkey and 0",results/paper_number_manifest.csv,974,MATCH
+227,0.566,"(0.754–0.889) in Anza, 0.617 (0.566–0.669) in Turkey and 0.620 (0",results/paper_number_manifest.csv,941,MATCH
+227,0.669,"–0.889) in Anza, 0.617 (0.566–0.669) in Turkey and 0.620 (0.591–0",results/paper_number_manifest.csv,3541,MATCH
+227,0.620,7 (0.566–0.669) in Turkey and 0.620 (0.591–0.650) in Kazakhstan/K,results/paper_number_manifest.csv,991,MATCH
+227,0.591,6–0.669) in Turkey and 0.620 (0.591–0.650) in Kazakhstan/Kyrgyzst,results/paper_number_manifest.csv,992,MATCH
+227,0.650,9) in Turkey and 0.620 (0.591–0.650) in Kazakhstan/Kyrgyzstan. Th,results/paper_number_manifest.csv,879,MATCH
+229,0.542,Chile the zero-shot M1 scored 0.542 (0.513–0.574); its difference,results/paper_number_manifest.csv,3000,MATCH
+229,0.513,he zero-shot M1 scored 0.542 (0.513–0.574); its difference from t,results/paper_number_manifest.csv,20,MATCH
+229,0.574,o-shot M1 scored 0.542 (0.513–0.574); its difference from the bes,results/paper_number_manifest.csv,3046,MATCH
+229,0.026,"nce from the best control was 0.026 (−0.004 to 0.061), below the ",results/paper_number_manifest.csv,4431,MATCH
+229,0.004," the best control was 0.026 (−0.004 to 0.061), below the minimum ",results/paper_number_manifest.csv,927,MATCH
+229,0.061," control was 0.026 (−0.004 to 0.061), below the minimum effect. L",results/paper_number_manifest.csv,2569,MATCH
+229,0.532,". Leave-one-region-out scored 0.532 (0.522–0.541) in Chile, with ",results/paper_number_manifest.csv,1541,MATCH
+229,0.522,"-one-region-out scored 0.532 (0.522–0.541) in Chile, with a diffe",results/paper_number_manifest.csv,288,MATCH
+229,0.541,"egion-out scored 0.532 (0.522–0.541) in Chile, with a difference ",results/paper_number_manifest.csv,1955,MATCH
+229,0.007,ence from the best control of 0.007 (−0.003 to 0.019). Anza leave,results/paper_number_manifest.csv,990,MATCH
+229,0.003,m the best control of 0.007 (−0.003 to 0.019). Anza leave-one-reg,results/paper_number_manifest.csv,1007,MATCH
+229,0.019,t control of 0.007 (−0.003 to 0.019). Anza leave-one-region-out M,results/paper_number_manifest.csv,1544,MATCH
+229,0.477,"eave-one-region-out M1 scored 0.477, and its difference from the ",results/paper_number_manifest.csv,513,MATCH
+229,0.054,ce from the best control was −0.054 (−0.082 to −0.026) (results/p,results/paper_number_manifest.csv,4503,MATCH
+229,0.082,the best control was −0.054 (−0.082 to −0.026) (results/paper_mul,results/paper_number_manifest.csv,642,MATCH
+229,0.026,ontrol was −0.054 (−0.082 to −0.026) (results/paper_multiregion/t,results/paper_number_manifest.csv,4431,MATCH
+229,0.513,er.csv). The pooled M1 scored 0.513 (0.505–0.520) with a paired d,results/paper_number_manifest.csv,20,MATCH
+229,0.505,. The pooled M1 scored 0.513 (0.505–0.520) with a paired differen,results/paper_number_manifest.csv,209,MATCH
+229,0.520,pooled M1 scored 0.513 (0.505–0.520) with a paired difference fro,results/paper_number_manifest.csv,791,MATCH
+229,0.001,"the best control, log-RMS, of 0.001 (−0.006 to 0.010), consistent",results/paper_number_manifest.csv,837,MATCH
+229,0.006," control, log-RMS, of 0.001 (−0.006 to 0.010), consistent with st",results/paper_number_manifest.csv,888,MATCH
+229,0.010," log-RMS, of 0.001 (−0.006 to 0.010), consistent with station or ",results/paper_number_manifest.csv,1212,MATCH
+233,"3,071","On the 3,071 readable station-matched segm",results/paper_number_manifest.csv,5822,MATCH
+233,10,TA hit inside the window from 10 s before to 60 s after the pr,results/paper_number_manifest.csv,330,MATCH
+233,60,he window from 10 s before to 60 s after the predicted arrival,results/paper_number_manifest.csv,1089,MATCH
+233,4.4,"arrival has a median delay of 4.4 s after that arrival, and 83%",results/paper_number_manifest.csv,846,MATCH
+233,83,"4.4 s after that arrival, and 83% of those hits fall after the",results/paper_number_manifest.csv,5364,MATCH
+239,0.510,t: the primary model’s AUC of 0.510 equals the station-only contr,results/paper_number_manifest.csv,838,MATCH
+239,0.510,s the station-only control at 0.510. The second claim would need ,results/paper_number_manifest.csv,838,MATCH
+241,0,The g = 0 results act as a positive con,results/paper_number_manifest.csv,24,MATCH
+241,0.570,"he arrival, four models reach 0.570–0.620, and the separation is ",results/paper_number_manifest.csv,957,MATCH
+241,0.620,"ival, four models reach 0.570–0.620, and the separation is strong",results/paper_number_manifest.csv,991,MATCH
+241,200,s strongest for events within 200 km. The same pipeline therefo,results/paper_number_manifest.csv,149,MATCH
+241,10,", which makes the null at g ≥ 10 s harder to attribute to a br",results/paper_number_manifest.csv,330,MATCH
+243,0.55,"as underpowered for an AUC of 0.55 (power at most 0.425), so the",results/paper_number_manifest.csv,167,MATCH
+243,0.425,"an AUC of 0.55 (power at most 0.425), so the within-region result",results/paper_number_manifest.csv,5689,MATCH
+243,44,nd Anza a placebo taken about 44 min earlier in the same files,results/paper_number_manifest.csv,3184,MATCH
+243,0.550,"es separated the classes (AUC 0.550 and 0.536), so some of the se",results/paper_number_manifest.csv,1727,MATCH
+243,0.536,"ed the classes (AUC 0.550 and 0.536), so some of the separation a",results/paper_number_manifest.csv,677,MATCH
+243,10,some of the separation at g = 10 s is likely to reflect struct,results/paper_number_manifest.csv,330,MATCH
+243,0.014,"ces from the log-RMS control (0.014 at g = 10 s, 0.023 at 30 s, 0",results/paper_number_manifest.csv,1181,MATCH
+243,10,"log-RMS control (0.014 at g = 10 s, 0.023 at 30 s, 0.017 at 60",results/paper_number_manifest.csv,330,MATCH
+243,0.023,"S control (0.014 at g = 10 s, 0.023 at 30 s, 0.017 at 60 s) are s",results/paper_number_manifest.csv,2548,MATCH
+243,30," (0.014 at g = 10 s, 0.023 at 30 s, 0.017 at 60 s) are small a",results/paper_number_manifest.csv,1004,MATCH
+243,0.017,"4 at g = 10 s, 0.023 at 30 s, 0.017 at 60 s) are small and are no",results/paper_number_manifest.csv,944,MATCH
+243,60,"10 s, 0.023 at 30 s, 0.017 at 60 s) are small and are not reso",results/paper_number_manifest.csv,1089,MATCH
+243,0.569,ble AUC in the three regions (0.569–0.585) lies well above the va,results/paper_number_manifest.csv,955,MATCH
+243,0.585,C in the three regions (0.569–0.585) lies well above the values s,results/paper_number_manifest.csv,156,MATCH
+243,0.52,"azakhstan/Kyrgyzstan (at most 0.52 at g ≥ 10 s), so these test s",results/paper_number_manifest.csv,19,MATCH
+243,10,"rgyzstan (at most 0.52 at g ≥ 10 s), so these test sets could ",results/paper_number_manifest.csv,330,MATCH
+261,80,the minimum detectable AUC at 80% power was 0.569–0.585.,results/multiregion_pairs_anza_california.csv,151,MATCH
+261,0.569,tectable AUC at 80% power was 0.569–0.585.,results/paper_number_manifest.csv,955,MATCH
+261,0.585,le AUC at 80% power was 0.569–0.585.,results/paper_number_manifest.csv,156,MATCH
+263,527,"es to small models trained on 527 events, to events of M ≥ 3 wi",results/paper_number_manifest.csv,2899,MATCH
+263,3," 527 events, to events of M ≥ 3 within 400 km, to windows of ",results/paper_number_manifest.csv,331,MATCH
+263,400,"ts, to events of M ≥ 3 within 400 km, to windows of 30 s, to le",results/paper_number_manifest.csv,364,MATCH
+263,30," within 400 km, to windows of 30 s, to leads up to 60 s, and t",results/paper_number_manifest.csv,1004,MATCH
+263,60,"ndows of 30 s, to leads up to 60 s, and to four regions, one o",results/paper_number_manifest.csv,1089,MATCH
+267,0.43,ion was underpowered (power ≤ 0.43 at AUC 0.55; minimum detectab,results/paper_number_manifest.csv,359,MATCH
+267,0.55,rpowered (power ≤ 0.43 at AUC 0.55; minimum detectable AUC 0.569,results/paper_number_manifest.csv,167,MATCH
+267,0.569, 0.55; minimum detectable AUC 0.569–0.585). The findings say noth,results/paper_number_manifest.csv,955,MATCH
+267,0.585, minimum detectable AUC 0.569–0.585). The findings say nothing ab,results/paper_number_manifest.csv,156,MATCH
+267,3,"nd these regions, magnitude ≥ 3, epicentral distance ≤ 400 km",results/paper_number_manifest.csv,331,MATCH
+267,400,"de ≥ 3, epicentral distance ≤ 400 km, 30 s windows and leads up",results/paper_number_manifest.csv,364,MATCH
+267,30,"epicentral distance ≤ 400 km, 30 s windows and leads up to 60 ",results/paper_number_manifest.csv,1004,MATCH
+267,60, 30 s windows and leads up to 60 s.,results/paper_number_manifest.csv,1089,MATCH
+269,17,"rotocol.** The test sets have 17 and 35 clusters, not 8,640 or",results/paper_number_manifest.csv,47,MATCH
+269,35,".** The test sets have 17 and 35 clusters, not 8,640 or 19,080",results/paper_number_manifest.csv,694,MATCH
+269,"8,640"," have 17 and 35 clusters, not 8,640 or 19,080 windows. A cluster ",results/paper_number_manifest.csv,276,MATCH
+269,"19,080","and 35 clusters, not 8,640 or 19,080 windows. A cluster can touch ",results/paper_number_manifest.csv,692,MATCH
+269,3,atalogue completeness below M 3 is unknown (the USGS catalogu,results/paper_number_manifest.csv,331,MATCH
+269,3.9,catalogue has nothing below M 3.9 in the study box).,results/paper_number_manifest.csv,674,MATCH
+273,3,"matched test.** It covers M ≥ 3 within 400 km, 30 s windows, ",results/paper_number_manifest.csv,331,MATCH
+273,400,"est.** It covers M ≥ 3 within 400 km, 30 s windows, leads of 0–",results/paper_number_manifest.csv,364,MATCH
+273,30,"t covers M ≥ 3 within 400 km, 30 s windows, leads of 0–60 s an",results/paper_number_manifest.csv,1004,MATCH
+273,0,"00 km, 30 s windows, leads of 0–60 s and small models. Unlist",results/paper_number_manifest.csv,24,MATCH
+273,60," km, 30 s windows, leads of 0–60 s and small models. Unlisted ",results/paper_number_manifest.csv,1089,MATCH
+273,20,"reen, and negatives come from 20–70 min before the origin, so ",results/paper_number_manifest.csv,2640,MATCH
+273,70,"n, and negatives come from 20–70 min before the origin, so slo",results/paper_number_manifest.csv,1503,MATCH
+275,0.03,"on plan set a minimum effect (0.03) and was amended once, before",results/paper_number_manifest.csv,1548,MATCH
+281,404,- **Lossy retrieval.** HTTP 404 removed 38% (Chile) and 42% (,results/analysis_plan.md,38,MATCH
+281,38,retrieval.** HTTP 404 removed 38% (Chile) and 42% (Anza) of th,results/analysis_plan.md,18,MATCH
+281,42,P 404 removed 38% (Chile) and 42% (Anza) of the requested pair,results/component_audit.md,14,MATCH
+281,72,nd the STA/LTA screen removed 72% (Chile) and 41% (Anza) of re,results/paper_number_manifest.csv,1585,MATCH
+281,41,creen removed 72% (Chile) and 41% (Anza) of readable pairs. Re,results/multiregion_pairs_anza_california.csv,27,MATCH
+281,10, preceded by a trigger in the 10 min before the window end.,results/paper_number_manifest.csv,330,MATCH
+283,3,"is incomplete below magnitude 3 in Chile and Turkey, which we",results/paper_number_manifest.csv,331,MATCH
+285,0.550,lasses in Chile and Anza (AUC 0.550 and 0.536). Same-segment nega,results/paper_number_manifest.csv,1727,MATCH
+285,0.536,Chile and Anza (AUC 0.550 and 0.536). Same-segment negatives cont,results/paper_number_manifest.csv,677,MATCH
+289,44,"- **Sampling noise.** With 44 to 96 test groups per region,",results/paper_number_manifest.csv,3184,MATCH
+289,96,"*Sampling noise.** With 44 to 96 test groups per region, a lab",results/paper_number_manifest.csv,2920,MATCH
+289,0.471,"n, a label permutation scored 0.471 in Anza, so differences of ab",results/paper_number_manifest.csv,3309,MATCH
+289,0.03,"Anza, so differences of about 0.03 cannot be resolved in a singl",results/paper_number_manifest.csv,1548,MATCH
+293,0.967,A TCN score of ROC-AUC 0.967 on pre-onset windows was repr,results/paper_number_manifest.csv,25,MATCH
+293,0.954,"ed by station identity alone (0.954), and it fell to 0.502–0.563 ",results/paper_number_manifest.csv,2,MATCH
+293,0.502,"alone (0.954), and it fell to 0.502–0.563 on station-balanced sub",results/paper_number_manifest.csv,165,MATCH
+293,0.563,"(0.954), and it fell to 0.502–0.563 on station-balanced subsample",results/paper_number_manifest.csv,160,MATCH
+293,0.510,"lan, the primary model scored 0.510 (0.502–0.519), the same as th",results/paper_number_manifest.csv,838,MATCH
+293,0.502,"e primary model scored 0.510 (0.502–0.519), the same as the stati",results/paper_number_manifest.csv,165,MATCH
+293,0.519,"ary model scored 0.510 (0.502–0.519), the same as the station-onl",results/paper_number_manifest.csv,840,MATCH
+293,10,classes when the window ended 10 s or more before the predicte,results/paper_number_manifest.csv,330,MATCH
+293,0.425,s underpowered (power at most 0.425 at AUC 0.55) and inconclusive,results/paper_number_manifest.csv,5689,MATCH
+293,0.55,d (power at most 0.425 at AUC 0.55) and inconclusive: no region ,results/paper_number_manifest.csv,167,MATCH
+325,120," ROC-AUC of three models (raw 120-sample TCN, gradient-boosted ",results/paper_number_manifest.csv,81,MATCH
+325,"3,000","nt-boosted features, z-scored 3,000-sample TCN) against the lead ",results/analysis_plan_multiregion.md,13,MATCH
+325,95,"edicted first P arrival, with 95% group-bootstrap intervals (1",results/paper_number_manifest.csv,1573,MATCH
+325,165,"5% group-bootstrap intervals (165 test groups, 46,890 windows, ",results/paper_number_manifest.csv,849,MATCH
+325,"46,890","p intervals (165 test groups, 46,890 windows, 522 positives). The ",results/paper_number_manifest.csv,847,MATCH
+325,522," test groups, 46,890 windows, 522 positives). The grey band is ",results/paper_number_manifest.csv,848,MATCH
+325,0.02,tives). The grey band is the ±0.02 margin around 0.5. For g < 0 ,results/paper_number_manifest.csv,68,MATCH
+325,0.5,nd is the ±0.02 margin around 0.5. For g < 0 the window contain,results/paper_number_manifest.csv,19,MATCH
+325,0,02 margin around 0.5. For g < 0 the window contains the arriv,results/paper_number_manifest.csv,24,MATCH
+325,2,ontamination extends to about 2–5 s; from g = 5 s all models ,results/paper_number_manifest.csv,475,MATCH
+325,5,tamination extends to about 2–5 s; from g = 5 s all models ar,results/paper_number_manifest.csv,2,MATCH
+325,5,ends to about 2–5 s; from g = 5 s all models are inside the m,results/paper_number_manifest.csv,2,MATCH
+325,10,ls are inside the margin. g = 10 s is the primary lead. Data: ,results/paper_number_manifest.csv,330,MATCH
+329,95," M2 (gradient boosting), with 95% group-bootstrap intervals. P",results/paper_number_manifest.csv,1573,MATCH
+329,165," are A Kazakhstan/Kyrgyzstan (165 test groups), B Chile (96), C",results/paper_number_manifest.csv,849,MATCH
+329,96,"n (165 test groups), B Chile (96), C Anza (44) and D Turkey (8",results/paper_number_manifest.csv,2920,MATCH
+329,44,"roups), B Chile (96), C Anza (44) and D Turkey (82). The grey ",results/paper_number_manifest.csv,3184,MATCH
+329,82,"6), C Anza (44) and D Turkey (82). The grey band is the ±0.02 ",results/paper_number_manifest.csv,3448,MATCH
+329,0.02,y (82). The grey band is the ±0.02 margin. Placebo and permutati,results/paper_number_manifest.csv,68,MATCH
+333,95,C from the best control (with 95% group-bootstrap interval) fo,results/paper_number_manifest.csv,1573,MATCH
+333,0.03,pre-specified minimum effect (0.03); the solid line is zero. Dat,results/paper_number_manifest.csv,1548,MATCH
