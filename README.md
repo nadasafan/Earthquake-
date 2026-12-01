@@ -1,4 +1,4 @@
-# SEEPS — Self-Evolving Earthquake Perception System
+# SEEPS — 
 
 Reproducibility code for the manuscript:
 
