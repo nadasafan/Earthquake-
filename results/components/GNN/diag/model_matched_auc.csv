@@ -1,0 +1,17 @@
+split,model,checkpoint,auc,n,n_pos,rule,label
+validation,G0,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G0,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G1,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G1,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G2,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G2,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G3,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+validation,G3,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G0,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G0,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G1,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G1,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G2,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G2,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G3,best,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+test,G3,epoch15,,0,0,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis

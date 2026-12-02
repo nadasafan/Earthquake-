@@ -1,0 +1,6 @@
+{
+  "hour_coefficient": -1.8161494575341388,
+  "hour_intercept": -7.942177779316917,
+  "feature": "hour/23",
+  "fit_on": "train groups with n>=2"
+}

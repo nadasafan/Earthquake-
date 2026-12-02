@@ -1,0 +1,21 @@
+Post hoc sensitivity analysis. decision_GNN.json was not modified.
+Tag: passed by letter, not credited after diagnostics.
+
+The deposited test table keeps groups with at least two stations. Under that filter the positive class is three groups in train, one group in validation, and two groups in test. Every one of those groups has exactly two stations. Positives with one station are 1149 / 1152 in train, 533 / 534 in validation, and 518 / 520 in test, and they never enter the table. No positive group has three or more stations. The n_stations_3+ row (n=8880 on test) is a single class, which is why its AUC is blank.
+
+On every group, not only the n>=2 table, mean hour is close across classes: train 11.00 positive vs 10.82 negative, validation 11.15 vs 10.81, test 11.57 vs 11.18. Station sets used by positives are 8, 8, and 9 in train, validation, and test, and 8, 7, and 8 of those sets also appear among negatives. Station counts: positives are almost all one station (see class_composition.csv); negatives on test are 4043 with one station, 3519 with two, and 8880 with three or more.
+
+Negatives are not the same 30 s window as the positives. Across groups that contain both kinds, the count of positive windows sharing an exact timestamp with a negative is 0 in every split. The median gap from a positive window to the nearest negative window is -20.5 minutes (the negative is earlier). Time ranges overlap in 27 train groups, 12 validation groups, and 5 test groups. The two kinds do share group_id: train 428 of 430 positive groups, validation 158 of 158, test 164 of 165. Same event segment, earlier windows.
+
+Hour control, same logistic as the deposited run (hour/23, fit on the train groups with n>=2). Coefficient -1.816, intercept -7.942. Train positives are at hours 1, 3, and 4, so a later hour is scored as the negative class. The single validation positive is at hour 3, on the same side of that fit: validation AUC 0.851686. The two test positives are at hours 15 and 23, on the other side: test AUC 0.161807. With one and two positive groups, that AUC is the rank of those groups, not a stable hour effect.
+
+Station-set control on the same rows: validation 0.814579, test 0.897673. log-RMS reverses as well: validation 0.148819, test 0.860110.
+
+Exact match on group_id + hour + station set: 0 validation groups, 0 test groups, 16 train groups of which 1 is positive. Exclusion to (hour, station set) cells that contain both classes: 1 validation group, 2 test groups, 126 train groups, and none of the validation or test cells contain both classes (pair exclusion n=0). A matched retest on validation or test is not possible. The control AUCs on the train exclusion set are in match_control_auc.csv.
+
+Deposited validation curves jump between about 0.05 and 0.95 inside a seed (deposited_run_val_auc_range.csv). The saved checkpoint is the maximum. Epoch 15 validation means, with no selection: G0 0.306, G0b 0.378, G1 0.211, G2 0.302, G3 0.531, G4 0.403. Test scores at the rerun, five seeds, same budget, groups with n>=2. The selected checkpoint is the maximum validation AUC. Epoch 15 is the last epoch with no selection. Validation has one positive group and test has two.
+
+validation AUC, selected then epoch 15: G0 0.952906 / 0.152238, G1 0.952673 / 0.050668, G2 0.964486 / 0.906201, G3 0.952673 / 0.076080.
+test AUC, selected then epoch 15: G0 0.455077 / 0.837447, G1 0.509840 / 0.945802, G2 0.692798 / 0.905638, G3 0.437374 / 0.882329.
+
+Inside the station-set strata that contain both classes (one validation stratum, two test strata), epoch-15 weighted means: validation G0 0.587, G1 0.102, G2 0.898, G3 0.102; test G0 0.817, G1 0.505, G2 0.609, G3 0.808. Inside the hour strata that contain both classes: validation G0 0.085, G1 0.119, G2 0.825, G3 0.352; test G0 0.789, G1 0.993, G2 0.971, G3 0.889. These means are the rank of the one or two positive groups inside their own stratum. The matched retest has n=0 on validation and on test, so its AUC is blank.

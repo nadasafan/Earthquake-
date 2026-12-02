@@ -1,0 +1,4 @@
+split,groups,groups_with_both_classes,pos_windows,neg_windows,pos_windows_sharing_exact_30s,pos_windows_with_a_negative_in_the_same_hour,median_of_group_median_gap_min,groups_whose_time_ranges_overlap
+test,165,164,519,16442,0,366,-20.494736983595836,5
+train,430,428,1150,44922,0,784,-20.49557711425,27
+validation,158,158,534,17016,0,366,-20.482561776745833,12

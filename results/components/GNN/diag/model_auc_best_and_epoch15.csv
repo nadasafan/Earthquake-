@@ -1,0 +1,17 @@
+split,model,checkpoint,auc,n,n_pos,label
+validation,G0,best,0.9529064345663661,12869,1,post hoc sensitivity analysis
+validation,G0,epoch15,0.15223811004041032,12869,1,post hoc sensitivity analysis
+validation,G1,best,0.9526732981038234,12869,1,post hoc sensitivity analysis
+validation,G1,epoch15,0.05066832452595582,12869,1,post hoc sensitivity analysis
+validation,G2,best,0.9644855455393223,12869,1,post hoc sensitivity analysis
+validation,G2,epoch15,0.906201429903637,12869,1,post hoc sensitivity analysis
+validation,G3,best,0.9526732981038234,12869,1,post hoc sensitivity analysis
+validation,G3,epoch15,0.07608019894311469,12869,1,post hoc sensitivity analysis
+test,G0,best,0.45507702234051134,12401,2,post hoc sensitivity analysis
+test,G0,epoch15,0.8374465682716349,12401,2,post hoc sensitivity analysis
+test,G1,best,0.5098395031857408,12401,2,post hoc sensitivity analysis
+test,G1,epoch15,0.9458020808129689,12401,2,post hoc sensitivity analysis
+test,G2,best,0.6927978062746996,12401,2,post hoc sensitivity analysis
+test,G2,epoch15,0.9056375514154368,12401,2,post hoc sensitivity analysis
+test,G3,best,0.4373739817727236,12401,2,post hoc sensitivity analysis
+test,G3,epoch15,0.882329220098395,12401,2,post hoc sensitivity analysis

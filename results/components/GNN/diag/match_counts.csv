@@ -1,0 +1,4 @@
+split,n_all,n_exact,n_exact_pos,n_hour_and_set_exclusion,n_pair_exclusion,n_pair_pos,rule_used
+test,12401,0,0,2,0,0,"exclusion: (hour, station_set) cells that contain both classes"
+train,26600,16,1,126,124,1,"exclusion: (hour, station_set) cells that contain both classes"
+validation,12869,0,0,1,0,0,"exclusion: (hour, station_set) cells that contain both classes"

@@ -1,0 +1,5 @@
+split,control,auc,n,n_pos,rule,label
+train,station_set,,124,1,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+train,log_rms,0.08943089430894313,124,1,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+train,hour,,124,1,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis
+train,day,0.9390243902439025,124,1,"exclusion: (hour, station_set) cells that contain both classes",post hoc sensitivity analysis

@@ -1,0 +1,13 @@
+control,split,auc,n,n_pos,label
+station_set,train,0.9176348209697835,26600,3,post hoc sensitivity analysis
+station_set,validation,0.8145788001243395,12869,1,post hoc sensitivity analysis
+station_set,test,0.8976731994515686,12401,2,post hoc sensitivity analysis
+log_rms,train,0.6244814578085247,26600,3,post hoc sensitivity analysis
+log_rms,validation,0.14881877525645015,12869,1,post hoc sensitivity analysis
+log_rms,test,0.8601096862650214,12401,2,post hoc sensitivity analysis
+hour,train,0.8495256357233272,26600,3,post hoc sensitivity analysis
+hour,validation,0.8516863537457258,12869,1,post hoc sensitivity analysis
+hour,test,0.16180740382288894,12401,2,post hoc sensitivity analysis
+day,train,0.5780852477096413,26600,3,post hoc sensitivity analysis
+day,validation,0.3837426173453528,12869,1,post hoc sensitivity analysis
+day,test,0.7128195822243729,12401,2,post hoc sensitivity analysis

@@ -1,0 +1,17 @@
+axis,split,score,weighted_mean_auc,n_strata_with_auc,n_strata,n_groups_in_auc_strata,n_groups,label
+station_set,validation,station_set,,0,59,0,12869,post hoc sensitivity analysis
+station_set,validation,log_rms,0.10194174757281549,1,59,207,12869,post hoc sensitivity analysis
+station_set,validation,hour,1.0,1,59,207,12869,post hoc sensitivity analysis
+station_set,validation,day,0.4805825242718447,1,59,207,12869,post hoc sensitivity analysis
+station_set,test,station_set,,0,73,0,12401,post hoc sensitivity analysis
+station_set,test,log_rms,1.0,2,73,636,12401,post hoc sensitivity analysis
+station_set,test,hour,0.04874213836477988,2,73,636,12401,post hoc sensitivity analysis
+station_set,test,day,0.8425069765504603,2,73,636,12401,post hoc sensitivity analysis
+hour,validation,station_set,0.6507115135834411,1,24,774,12869,post hoc sensitivity analysis
+hour,validation,log_rms,0.19534282018111257,1,24,774,12869,post hoc sensitivity analysis
+hour,validation,hour,,0,24,0,12869,post hoc sensitivity analysis
+hour,validation,day,0.34540750323415265,1,24,774,12869,post hoc sensitivity analysis
+hour,test,station_set,0.9292716319824753,2,24,581,12401,post hoc sensitivity analysis
+hour,test,log_rms,0.8154162102957283,2,24,581,12401,post hoc sensitivity analysis
+hour,test,hour,,0,24,0,12401,post hoc sensitivity analysis
+hour,test,day,0.5756170857399513,2,24,581,12401,post hoc sensitivity analysis
