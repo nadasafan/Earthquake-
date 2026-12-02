@@ -1,0 +1,7 @@
+split,target_alarms_per_station_day,threshold,alarms_on_negatives,station_days_in_window_grid,alarms_per_station_day,tpr,p_pass_gate_pos_g10,end_to_end_product,end_to_end_joint_boot,boot_lo,boot_hi,score,threshold_split,gate
+validation,1,0.4658004641532898,337,337,1.0,0.009345794392523364,0.0,0.0,0.0,0.0,0.0,mean of M1_raw_g10 seeds 0-4,validation,STA/LTA onset inside the 30 s window and rms above 45351.846
+validation,5,0.43138188123703003,1685,337,5.0,0.052336448598130844,0.0,0.0,0.0,0.0,0.0,mean of M1_raw_g10 seeds 0-4,validation,STA/LTA onset inside the 30 s window and rms above 45351.846
+validation,10,0.42768925428390503,3370,337,10.0,0.08785046728971962,0.0,0.0,0.0,0.0,0.0,mean of M1_raw_g10 seeds 0-4,validation,STA/LTA onset inside the 30 s window and rms above 45351.846
+test,1,0.4658004641532898,568,396,1.4343434343434343,0.013409961685823755,0.0,0.0,0.0,0.0,0.0,mean of M1_raw_g10 seeds 0-4,validation,STA/LTA onset inside the 30 s window and rms above 45351.846
+test,5,0.43138188123703003,2332,396,5.888888888888889,0.06896551724137931,0.0,0.0,0.0,0.0,0.0,mean of M1_raw_g10 seeds 0-4,validation,STA/LTA onset inside the 30 s window and rms above 45351.846
+test,10,0.42768925428390503,3509,396,8.86111111111111,0.08620689655172414,0.0,0.0,0.0,0.0,0.0,mean of M1_raw_g10 seeds 0-4,validation,STA/LTA onset inside the 30 s window and rms above 45351.846

@@ -1,0 +1,11 @@
+{
+  "id": "G",
+  "passed": null,
+  "reason": "descriptive",
+  "numbers": {
+    "clip_rows": 935,
+    "clip_pass_rms_all_rows_q90": 94,
+    "clip_pass_rms_train_rows_q90": 91,
+    "station_matched_pos_g10": 2212
+  }
+}
