@@ -1,0 +1,9 @@
+component,method,role,seeds,epochs_or_passes,learning_rate,grid_points,gamma,epsilon,notes
+R,P1_validation_threshold,control,1,0,,101,,,thresholds 0.00 to 1.00 step 0.01 chosen on validation only; grid is larger than the five DDQN fits
+R,P4_dueling_ddqn,learned,5,5,0.001,0,0,1.0_to_0.05,no hyperparameter search; one-step decisions; EWC lambda 0
+GNN,G0_mean_stations,control,5,15,0.001,0,,,same epochs seeds and learning rate as G1
+GNN,G0b_max_stations,control,5,15,0.001,0,,,same epochs seeds and learning rate as G1
+GNN,G1_distance,learned,5,15,0.001,0,,,Equation 18 distance adjacency; no extra grid
+GNN,G2_learnable,learned,5,15,0.001,0,,,Equation 18 learnable adjacency; no extra grid
+GNN,G3_shuffled,control,5,15,0.001,0,,,same number of off-diagonal edges as G1; same epochs seeds and learning rate
+GNN,G4_identity,control,5,15,0.001,0,,,self-loops only; same epochs seeds and learning rate
