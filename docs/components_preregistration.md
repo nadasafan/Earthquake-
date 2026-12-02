@@ -122,3 +122,7 @@ This amendment does not change sections 4 to 8 above. It records the decisions m
 3. RMS gate. The value 44392.19 is the 90th percentile of `rms_amp` on all 935 rows of `result/labeled_features.csv`. The recomputed percentile is 44392.192. Of these rows, 96 have `starttime` on or after 2024-02-15, the clip-protocol T1 split, and 839 are earlier. The later rows therefore enter the published percentile. The 90th percentile on the 839 earlier rows only is 45351.846. Component G reports the gate counts under both thresholds.
 
 4. The original EWC experiment is not used as a result. Its two tasks were the two chronological halves of one training matrix and were not cluster-disjoint. Continual learning uses the disjoint sequence A, then B, then C defined in section 6.
+
+## Amendment 2 — 2026-12-02 (Africa/Cairo)
+
+The first linear SCM fit used an L1 weight of 0.1. Sections 4 to 8 do not state that weight. On the easy synthetic cell (8 variables, 10,000 rows, exponential noise, equal noise variance) the empty graph had a better objective than the data-generating graph, and the estimate was all zeros. The default weight is now 0.01 and the penalty is a smooth absolute value. That check used synthetic draws only. Real latent fits are reported at the fixed weights 0.1, 0.03, 0.01 and 0.003. The weight is not chosen from the real latent fits. The edge threshold 0.1 was not in the pre-registration either.

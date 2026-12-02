@@ -32,8 +32,12 @@ def _unpack(vec: np.ndarray, d: int) -> np.ndarray:
     return w
 
 
-def fit_linear_scm(x: np.ndarray, l1: float = 0.1, max_iter: int = 40, rho: float = 1.0) -> np.ndarray:
-    """Return W for X = X W + E. One augmented-Lagrangian loop. Not a global solver."""
+def fit_linear_scm(x: np.ndarray, l1: float = 0.01, max_iter: int = 80, rho: float = 1.0) -> np.ndarray:
+    """Return W for X = X W + E. One augmented-Lagrangian loop. Not a global solver.
+
+    The penalty is a smooth absolute value. The default 0.01 replaces 0.1, which
+    made the empty graph the optimum on the easy equal-variance cell.
+    """
     x = np.asarray(x, dtype=float)
     n, d = x.shape
     xtx = x.T @ x / n
@@ -41,14 +45,14 @@ def fit_linear_scm(x: np.ndarray, l1: float = 0.1, max_iter: int = 40, rho: floa
     def objective(vec, alpha, rho_now):
         w = _unpack(vec, d)
         resid = xtx - xtx @ w - w.T @ xtx + w.T @ xtx @ w
-        loss = 0.5 * float(np.trace(resid)) + l1 * np.abs(w).sum()
+        penalty = np.sum(np.sqrt(w * w + 1e-8))
         h = acyclicity(w)
-        return loss + 0.5 * rho_now * h * h + alpha * h
+        return 0.5 * float(np.trace(resid)) + l1 * penalty + 0.5 * rho_now * h * h + alpha * h
 
     vec = np.zeros(d * (d - 1))
     alpha = 0.0
     rho_now = rho
-    for _ in range(4):
+    for _ in range(6):
         sol = minimize(lambda v: objective(v, alpha, rho_now), vec, method="L-BFGS-B", options={"maxiter": max_iter})
         vec = sol.x
         w = _unpack(vec, d)
