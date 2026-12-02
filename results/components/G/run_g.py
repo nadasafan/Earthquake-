@@ -152,7 +152,7 @@ def main():
     pd.DataFrame(recall_rows).to_csv(OUT / "gate_event_recall.csv", index=False)
 
     _original_94(lab)
-    _tables(wins, pairs, lab)
+    _tables(wins, pairs, lab, pair_on, clip_on)
     e2e, prev = _scores(wins, pair_on)
     e2e.to_csv(OUT / "end_to_end.csv", index=False)
     prev.to_csv(OUT / "prevalence.csv", index=False)
@@ -200,7 +200,12 @@ def _original_94(lab):
     hist.to_csv(OUT / "original_94_histogram.csv", index=False)
 
 
-def _tables(wins, pairs, lab):
+def _precursor_duration(onset, t_start):
+    """Seconds from a window start to the event onset. The onset is an STA/LTA time near the predicted P arrival when one exists, otherwise that predicted arrival."""
+    return float((onset - t_start).total_seconds())
+
+
+def _tables(wins, pairs, lab, pair_on=None, clip_on=None):
     pair = pairs.copy()
     pair["origin"] = pd.to_datetime(pair["origin"], utc=True, format="ISO8601")
     pair["t_p"] = pd.to_datetime(pair["t_p"], utc=True, format="ISO8601")
@@ -208,6 +213,12 @@ def _tables(wins, pairs, lab):
         split=("split", "first"), n_windows=("kind", "size"),
         n_pass_train_q90=("rms", lambda s: int((s > THR_TRAIN).sum())),
     )
+    if "pass_stalta" not in wins.columns:
+        wins = wins.copy()
+        wins["pass_stalta"] = [
+            any_in(pair_on.get(pid, []) if pair_on else [], ts, ts + pd.Timedelta(seconds=30))
+            for pid, ts in zip(wins.pair_id, wins.t_start)
+        ]
     st = wins[wins.pass_stalta].groupby(["event_id", "station"], as_index=False).t_start.min()
     use = use.merge(st.rename(columns={"t_start": "stalta_onset"}), on=["event_id", "station"], how="left")
     base = pair.drop_duplicates(["event_id", "station"])[
@@ -216,11 +227,35 @@ def _tables(wins, pairs, lab):
     s1 = base.merge(use, on=["event_id", "station", "split"], how="inner")
     s1.insert(3, "event_type", "")
     s1.insert(7, "catalogue", "EMSC")
+    g10 = wins.loc[wins.kind == "pos_g10", ["event_id", "station", "pair_id", "t_start"]].drop_duplicates(["event_id", "station"])
+    dur, src = [], []
+    t_p_map = pair.drop_duplicates(["event_id", "station"]).set_index(["event_id", "station"]).t_p
+    for rec in g10.itertuples(index=False):
+        t_p = t_p_map.loc[(rec.event_id, rec.station)]
+        found = pair_on.get(rec.pair_id, []) if pair_on else []
+        near = [t for t in found if t_p - pd.Timedelta(minutes=10) <= t <= t_p + pd.Timedelta(seconds=60)]
+        if near:
+            onset, kind = min(near), "actual_stalta"
+        else:
+            onset, kind = t_p, "predicted_p"
+        dur.append(_precursor_duration(onset, rec.t_start))
+        src.append(kind)
+    g10 = g10.assign(precursor_interval_duration_s=dur, precursor_onset_source=src)
+    s1 = s1.merge(g10[["event_id", "station", "precursor_interval_duration_s", "precursor_onset_source"]], on=["event_id", "station"], how="left")
     s1.to_csv(OUT / "table_s1.csv", index=False)
-    pre = lab[lab.rms_amp > THR_ALL]
+    pre = lab[lab.rms_amp > THR_ALL].copy()
+    if clip_on is None:
+        pre["precursor_interval_duration_s"] = np.nan
+    else:
+        vals = []
+        for fname, start in zip(pre["file"], pre["starttime"]):
+            found = clip_on.get(fname, [])
+            vals.append(_precursor_duration(min(found), start) if found else np.nan)
+        pre["precursor_interval_duration_s"] = vals
     s2 = pre.groupby(pre.event_id.fillna("unmatched")).agg(
         n_windows=("file", "size"), stations=("station", lambda s: ",".join(sorted(set(s)))),
         t_min=("starttime", "min"),
+        precursor_interval_duration_s=("precursor_interval_duration_s", "median"),
     ).reset_index()
     s2.to_csv(OUT / "table_s2.csv", index=False)
 

@@ -1,0 +1,7 @@
+setting,task,contrast,forgetting_reduction_mean,reduction_p2.5,reduction_p97.5,note
+clip_T1,A,naive minus ewc,0.010026751584779529,0.0017587206553485307,0.021524697348542943,positive means the named method forgets less than naive
+clip_T1,B,naive minus ewc,0.002464766032310843,-0.0001362156406291809,0.00557475127686948,positive means the named method forgets less than naive
+clip_T1,A,naive minus replay05,0.016722306906623855,0.005141006127463735,0.035441717962176586,positive means the named method forgets less than naive
+clip_T1,B,naive minus replay05,-0.0018136650200111166,-0.006496313698879199,0.002566004378857542,positive means the named method forgets less than naive
+clip_T1,A,naive minus replay10,0.014457919125917812,0.004570835610037233,0.02767500431854066,positive means the named method forgets less than naive
+clip_T1,B,naive minus replay10,-0.0005256580768492553,-0.009319823150128623,0.00864490587754465,positive means the named method forgets less than naive

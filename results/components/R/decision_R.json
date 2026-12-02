@@ -1,0 +1,1 @@
+{"id": "R", "passed": false, "reason": "Table 8 not reproducible from stored scores. R1 window-level cost ratios where P4 beats P1 and P3: 0 of 4. R2 P4 is not completed, so P4 does not beat always-silent in R2.", "numbers": {"r1_ratios_p4_beats_p1_and_p3": 0, "r2_p4_beats_silent": false, "reference": "p_tcn_raw", "t1_windows": 8640, "t1_positives": 5696}}

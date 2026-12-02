@@ -1,0 +1,5 @@
+precursor_interval_duration_s is the number of seconds from a window start to the onset.
+
+Table S1, one row per event-station. The window is the saved pos_g10 window, a 30 s window whose start is 40 s before the predicted P arrival. The onset is the earliest STA/LTA trigger in the interval from 10 minutes before the predicted P arrival to 60 seconds after it, when pair_onsets.csv contains one. Otherwise the onset is the predicted P arrival t_p. Triggers elsewhere on the trace are not the onset of this event. precursor_onset_source records which of those two times was used. This column is the interval the reviewer asked for. It is not a claim that the window contains a physical precursor.
+
+Table S2, one row per event among the clips whose RMS exceeds 44392.192. For each such clip the duration is the earliest STA/LTA onset in clip_onsets.csv minus the clip start time. The event value is the median of those clip durations. A clip with no onset does not enter the median. If every clip of the event has no onset, the value is empty.

@@ -1,0 +1,2 @@
+spearman_scm,spearman_scm_p2.5,spearman_scm_p97.5,spearman_shuffled,reduction_p2.5,reduction_p97.5,head,note
+1.0,1.0,1.0,1.0,0.0,0.0,"logistic regression on the 16 principal components, fit on train_past","model-internal dependence, not a cause of an earthquake"

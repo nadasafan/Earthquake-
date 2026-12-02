@@ -1,0 +1,1 @@
+{"id": "SC", "passed": false, "reason": "orientation beats correlation in 0 of 12 cells; stable-edge share nan; counterfactual reduction lower bound 0.0; permutation false-edge rate 0.02. These are model-internal dependencies, not causes of earthquakes.", "numbers": {"cells_won": 0, "share_stable": NaN, "false_edge_rate": 0.02}}

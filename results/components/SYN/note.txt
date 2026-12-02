@@ -1,0 +1,2 @@
+synthetic positive control
+This says nothing about real earthquakes. The 2-8 Hz wavelet is added on the 100 Hz trace, then resampled to 120 points the way M1 is trained.

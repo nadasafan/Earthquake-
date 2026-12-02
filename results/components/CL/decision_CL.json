@@ -1,0 +1,1 @@
+{"id": "CL", "passed": true, "reason": "clip setting comparisons with a positive lower bound and an interpretable task: 3. replay is equal to EWC. Station-matched sequence is not completed.", "numbers": {"interpretable_wins": 3, "ewc_forgetting": 0.01061215820714112, "replay10_forgetting": 0.010070947649106321}}

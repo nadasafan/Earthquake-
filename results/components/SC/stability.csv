@@ -1,0 +1,2 @@
+classifier_seed,bootstrap_events,latent,n_edges_full_sample,n_stable_at_80,share_stable,note
+0,200,16 principal components of the 64-d attention vector,0,0,,"Only seed-0 classifier weights are stored, so the five-seed repeat is not completed."

@@ -1,0 +1,6 @@
+lambda,holdout_auc,note
+1.0,0.9424717588727651,same holdout: last 8 clusters of task A, seed 0; those clusters stay in the reported task A
+10.0,0.9377874431520237,same holdout: last 8 clusters of task A, seed 0; those clusters stay in the reported task A
+100.0,0.9435178919656716,same holdout: last 8 clusters of task A, seed 0; those clusters stay in the reported task A
+1000.0,0.943342242939224,same holdout: last 8 clusters of task A, seed 0; those clusters stay in the reported task A
+10000.0,0.9404688913786128,same holdout: last 8 clusters of task A, seed 0; those clusters stay in the reported task A

@@ -1,0 +1,9 @@
+run,tag,setting,c,level,cost_p0,cost_p1,cost_p4,share_threshold,note
+1,"deviation: in-sample validation, gamma=0",R1,5,window,1066.0,1606.0,1516.0,1.2,
+1,"deviation: in-sample validation, gamma=0",R1,10,window,1676.0,2216.0,2533.0,0.6301050175029171,
+1,"deviation: in-sample validation, gamma=0",R1,20,window,2896.0,3436.0,2224.0,-0.8035714285714286,
+1,"deviation: in-sample validation, gamma=0",R1,50,window,6556.0,7096.0,2944.0,-0.1495016611295681,
+1,"deviation: in-sample validation, gamma=0",R2,5,window,2864.0,2610.0,,,"M1 train-split scores were not stored, so P4 and P5 are not completed for R2."
+1,"deviation: in-sample validation, gamma=0",R2,10,window,5454.0,5220.0,,,"M1 train-split scores were not stored, so P4 and P5 are not completed for R2."
+1,"deviation: in-sample validation, gamma=0",R2,20,window,10634.0,10440.0,,,"M1 train-split scores were not stored, so P4 and P5 are not completed for R2."
+1,"deviation: in-sample validation, gamma=0",R2,50,window,26174.0,26100.0,,,"M1 train-split scores were not stored, so P4 and P5 are not completed for R2."

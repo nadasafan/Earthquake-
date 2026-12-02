@@ -1,0 +1,5 @@
+The reported Spearman correlation of 1.0 for both the fitted graph and the shuffled graph came from an empty estimate.
+
+stability.csv recorded n_edges_full_sample = 0. With W = 0, an intervention that adds one standard deviation to component j changes only that component. That is the same change the logistic head sees when the component itself is shifted, so the ranks match exactly. Shuffling a matrix of zeros leaves it at zero, so the two correlations are equal and the paired reduction is 0. There were no nonzero effects to tie.
+
+The empty estimate was produced by the penalty weight 0.1. On the easy cell that weight makes the empty graph a better objective value than the true graph. Amendment: the default penalty is 0.01 and the absolute value is smooth. The amendment is checked on the synthetic easy cell only.

@@ -1,0 +1,2 @@
+M1 لا يستغل إشارة معروفة
+The matched filter reaches AUC 0.992 at SNR 1. M1 stays below 0.7 at every SNR. Its highest value is 0.605 at SNR 2, interval 0.595 to 0.614. The graph models are not judged on this environment.

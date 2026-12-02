@@ -1,0 +1,2 @@
+deviation: in-sample validation, gamma=0
+The numbers in the run-1 tables were not changed.

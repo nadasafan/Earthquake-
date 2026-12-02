@@ -1,0 +1,20 @@
+phase1e_t1_scores.csv:p_station at 0.5 and 0.71: [(366, 122, 1586), (366, 122, 1586)]
+phase1e_t1_scores.csv:p_rms at 0.5 and 0.71: [(906, 123, 2136), (906, 123, 2136)]
+phase1e_t1_scores.csv:p_log_rms at 0.5 and 0.71: [(546, 123, 1776), (527, 123, 1757)]
+phase1e_t1_scores.csv:p_stalta at 0.5 and 0.71: [(2944, 0, 2944), (600, 4487, 45470)]
+phase1e_t1_scores.csv:p_tcn_raw at 0.5 and 0.71: [(456, 122, 1676), (207, 607, 6277)]
+phase1e_t1_scores.csv:p_tcn_z at 0.5 and 0.71: [(1119, 559, 6709), (911, 784, 8751)]
+phase1e_t1_scores.csv:p_tcn_permuted at 0.5 and 0.71: [(65, 1714, 17205), (0, 2130, 21300)]
+phase1e_t2_scores.csv:p_station at 0.5 and 0.71: [(1277, 223, 3507), (1277, 223, 3507)]
+phase1e_t2_scores.csv:p_log_rms at 0.5 and 0.71: [(1328, 188, 3208), (1328, 190, 3228)]
+phase1e_t2_scores.csv:p_tcn_raw at 0.5 and 0.71: [(1307, 315, 4457), (852, 1173, 12582)]
+phase1e_t2_scores.csv:p_tcn_z at 0.5 and 0.71: [(2744, 1424, 16984), (2260, 1839, 20650)]
+phase1e_tcn_raw_permuted_seed0.pt at 0.5 and 0.71: [(65, 1714, 17205), (0, 2130, 21300)]
+phase1e_tcn_raw_independent_bit.pt at 0.5 and 0.71: [(2944, 0, 2944), (778, 5231, 53088)]
+phase1e_tcn_zscore_seed0.pt at 0.5 and 0.71: [(1119, 559, 6709), (911, 784, 8751)]
+quake_predictions_full_detailed.csv rows 935 columns ['File', 'Start Time', 'Prediction', 'Predicted EQ Time', 'Prediction Range', 'Confidence', 'Lead Time (sec)', 'Signal Length', 'Signal Mean', 'Signal Std', 'Signal Max', 'Signal Min', 'Peak-to-Peak', 'Energy', 'RMS', 'Skewness', 'Kurtosis', 'Dominant Freq', 'Spectral Entropy']
+quake_predictions_report.csv rows 935 columns ['File', 'Start Time', 'Prediction', 'Predicted EQ Time', 'Prediction Range', 'Confidence']
+Notebook Earthquake_complete_SEEPS_ORIGINAL_BACKUP.ipynb prints 650/122/1870 and 276/122/1496 and does not store the probability vector.
+No other *score* file under results/ contains an 8640-row probability vector besides phase1e_t1_scores.csv and phase1e_t2_scores.csv.
+Table 8 not reproducible from stored scores
+Reference score: p_tcn_raw. T1 windows 8640, positives 5696.

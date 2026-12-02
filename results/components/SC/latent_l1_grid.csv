@@ -1,0 +1,5 @@
+l1,acyclicity,max_abs,selected_on_real_latents,note,edges_abs_gt_0.1,edges_abs_gt_0.05,edges_abs_gt_0.03,edges_abs_gt_0.01,edges_abs_gt_0.003
+0.1,0.0,1.388133111476686e-06,False,fixed grid; weight not chosen from real latents; penalty change checked on synthetic cells only,0,0,0,0,0
+0.03,0.0,4.478659798983254e-06,False,fixed grid; weight not chosen from real latents; penalty change checked on synthetic cells only,0,0,0,0,0
+0.01,0.0,9.095724132204639e-06,False,fixed grid; weight not chosen from real latents; penalty change checked on synthetic cells only,0,0,0,0,0
+0.003,0.0,1.290056487752177e-05,False,fixed grid; weight not chosen from real latents; penalty change checked on synthetic cells only,0,0,0,0,0
