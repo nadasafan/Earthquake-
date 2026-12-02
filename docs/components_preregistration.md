@@ -110,3 +110,15 @@ Decision rule GNN: credited only if G1 or G2 beats BOTH G0 and G3 by >= 0.03 wit
 Purpose: to show whether the pipeline (and each component) can exploit a real coherent signal when one exists. Take only negative windows from the held-out segments; label half of them at random as pseudo-positives; inject a band-limited (2-8 Hz) wavelet at lead g before the window end, with per-station amplitude set to SNR in {0.1, 0.25, 0.5, 1} of the station noise RMS and a physically consistent moveout (apparent velocity 3-8 km/s from the station geometry). Measure AUC of M1, G0, G1, G3 and the controls against SNR. Label every table and figure "synthetic positive control". State in the text that it says nothing about real earthquakes.
 
 Outputs: `results/components/SYN/synthetic_auc.csv`, Table 28, Fig. 15.
+
+## Amendment 1 — 2026-12-02 (Africa/Cairo)
+
+This amendment does not change sections 4 to 8 above. It records the decisions made after the Phase 0 report.
+
+1. Dueling DDQN, the linear structural causal module, and StationGNN as Equation 18 with a graph whose nodes are the stations of one event were not implemented in the original code. They are written as new code for this revision. That code, and unit tests that are smoke tests on training data only, are committed separately before any score is computed on a test split.
+
+2. The original Table 8 scan is reproduced from the saved scores and classified as policy P2, an oracle on the test split. The threshold 0.71 was chosen by minimising cost on the test probabilities. It is not a learned policy.
+
+3. RMS gate. The value 44392.19 is the 90th percentile of `rms_amp` on all 935 rows of `result/labeled_features.csv`. The recomputed percentile is 44392.192. Of these rows, 96 have `starttime` on or after 2024-02-15, the clip-protocol T1 split, and 839 are earlier. The later rows therefore enter the published percentile. The 90th percentile on the 839 earlier rows only is 45351.846. Component G reports the gate counts under both thresholds.
+
+4. The original EWC experiment is not used as a result. Its two tasks were the two chronological halves of one training matrix and were not cluster-disjoint. Continual learning uses the disjoint sequence A, then B, then C defined in section 6.
