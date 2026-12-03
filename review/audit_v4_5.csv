@@ -1,0 +1,20 @@
+الرقم في النص,المصدر (ملف وصف),القيمة في الملف,المطابقة (نعم/لا)
+G1 seed 0 test AUC 0.987 (0.984 to 0.989),results/components/SYN/synthetic_auc_m2.csv point 0.9868458061418437; group bootstrap of m2_G1_snr1.0_seed0.npz,0.986846 (0.984286 to 0.989123),نعم
+"G1 seed 1 and G3 seeds 0 and 1 and G2 seed 0 had not finished",synthetic_auc_m2.csv has no rows for those seeds,absent,نعم
+"no conclusion is drawn on G1 G2 or G3 beyond this single seed",the 0.987 is not compared with G0 0.966 and 0.962,no comparison added,نعم
+"edge shares 0.212 0.220 0.415 0.325",results/components/SC/stability_units.csv share_stable,"0.211538, 0.220000, 0.415385, 0.324675",نعم
+"11 of 52, 11 of 50, 27 of 65, 25 of 77",stability_units.csv n_stable_at_80 / n_edges_full_sample,"11/52, 11/50, 27/65, 25/77",نعم
+"counterfactual differences -0.324 -0.703 -0.897 -0.921",results/components/SC/counterfactual_units.csv reduction; interval equals the point,"-0.323529, -0.702699, -0.897059, -0.920588",نعم
+"91 clips (9.7%) at 45351.85",gate_counts.csv clip all train_rows_q90,45351.846; 91 of 935 = 0.097326,نعم
+"94 of 935 clips (10.1%) at 44392.19",gate_counts.csv clip all all_rows_q90. 94/935=0.100535 printed as 10.1% already in v4.4; not rewritten as 10.05%,44392.192; 94 of 935,نعم
+"94 windows at the all-rows threshold are 63 events",original_94_histogram.csv and components/G/table_s2.csv,50+8+4+1 events; 94 windows,نعم
+"65.9% of 8640 later windows",5,696/8,640. The former 66% in the policy paragraph and Table 24 was changed to 65.9%,0.659259,نعم
+"graph variants 0.492 to 0.499",gnn_auc_v2.csv epoch-15 test G0 to G4. Conclusions now use the same printed range,0.498935 to 0.492194 at three decimals 0.499 to 0.492,نعم
+lowest cost 1676 from 0.45 to 0.56 on a 0.01 grid,phase1e scores and table8_source.txt,1676 from 0.45 through 0.56,نعم
+M1 0.490 to 0.512 up to SNR 1,results/components/SYN/synthetic_auc.csv M1,0.490164 to 0.512283,نعم
+five events remain in the GNN counts,results/components/GNN/run2/meta.csv,4 train and 1 test retained,نعم
+"epoch-15 G0 to G4 0.499 0.492 0.497 0.499 0.492",results/components/GNN/run2/gnn_auc_v2.csv,"0.498935, 0.492466, 0.497227, 0.498571, 0.492194",نعم
+G0 two seeds 0.966 and 0.962,synthetic_auc_m2.csv,0.966202 and 0.962453,نعم
+"S3 segment totals 3071 pairs and 1024 hits",results/components/G/table_s3_segments.csv and release/table_s3_segments.csv. These counts are not new prose; they are the new table,489+1156+334+1092=3071; 166+202+173+483=1024,نعم
+"wording lint predict/forecast/early warning/precursor",remaining hits are keywords (line 9), definitions and literature names (lines 17 19 61 641 649), negations (lines 13 31 37 653), the early-warning heading (line 39), or predicted P/arrival (lines 21 27 67 71 73 88 100 153 207 215 267 311 313 396 398 503 509 588 657 685). The verb predicts was removed at line 398,no disallowed hit remains in the title through the conclusions,نعم
+no PENDING or MISSING marker,manuscript_v4_5.md,AUTHORS TO CONFIRM and DOI markers remain on purpose,نعم
