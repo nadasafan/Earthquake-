@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
@@ -74,11 +75,15 @@ def main():
         prev = pd.read_csv(out_csv)
         rows = prev.to_dict("records")
         done = set(zip(prev.model.astype(str), prev.snr.astype(float), prev.seed.astype(str)))
-    order = (1.0, 2.0, 0.5, 0.25, 0.1)
+    # G0 seeds 0 and 1 at SNR 1 are already deposited. Seeds 2-4 are not run.
+    # G1 and G3 use seeds 0 and 1 only. G2 uses seed 0 only, after those two.
+    plan = (("G1", (0, 1)), ("G3", (0, 1)), ("G2", (0,)))
+    order = (1.0,)
+    stop = datetime(2026, 12, 4, 16, 0, tzinfo=timezone.utc)
     for snr in order:
         if ("matched_filter", float(snr), "na") in done and all(
-            (mode, float(snr), str(seed)) in done for mode in MODES for seed in run_gnn.SEEDS
-        ) and all((mode, float(snr), "mean") in done for mode in MODES):
+            (mode, float(snr), str(seed)) in done for mode, seeds in plan for seed in seeds
+        ):
             print("skip snr", snr, flush=True)
             continue
         print("snr", snr, flush=True)
@@ -96,9 +101,16 @@ def main():
                 rows.append(record(name, snr, "window", "na", point, lo, hi))
             pd.DataFrame(rows).to_csv(out_csv, index=False)
             print("controls", snr, "matched", rows[-5]["auc"], flush=True)
-        for mode in MODES:
+        for mode, seeds in plan:
             seed_scores = []
-            for seed in run_gnn.SEEDS:
+            for seed in seeds:
+                if datetime.now(timezone.utc) >= stop:
+                    (OUT / "m2_not_completed.txt").write_text(
+                        "not completed\nfinished rows are in synthetic_auc_m2.csv\n",
+                        encoding="utf-8",
+                    )
+                    print("not completed", flush=True)
+                    return
                 key = (mode, float(snr), str(seed))
                 path = OUT / f"m2_{mode}_snr{snr}_seed{seed}.npz"
                 if key in done and path.exists():
@@ -116,12 +128,12 @@ def main():
                 print("m2", mode, "snr", snr, "seed", seed, "auc", point, "val", val_auc,
                       "minutes", (time.perf_counter() - t0) / 60, flush=True)
                 del net
-            if seed_scores and (mode, float(snr), "mean") not in done:
+            if len(seed_scores) == len(seeds) and len(seeds) > 1 and (mode, float(snr), "mean_0_1") not in done:
                 mean = np.mean(np.vstack(seed_scores), axis=0)
                 point, lo, hi = syn.boot_auc(y_group, mean, g_ids, rng)
-                rows.append(record(mode, snr, "group", "mean", point, lo, hi))
+                rows.append(record(mode, snr, "group", "mean_0_1", point, lo, hi))
                 pd.DataFrame(rows).to_csv(out_csv, index=False)
-                print("m2 mean", mode, snr, point, lo, hi, flush=True)
+                print("m2 mean of seeds 0 and 1", mode, snr, point, lo, hi, flush=True)
         del waves
     print("done", flush=True)
 
