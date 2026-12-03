@@ -1,0 +1,2 @@
+input band excludes injected wavelet
+The deposited M1 AUCs in synthetic_auc.csv are unchanged. 120 samples over 30 s have Nyquist frequency 2 Hz. The injected wavelet is 2-8 Hz, so that input band excludes it.

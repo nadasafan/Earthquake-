@@ -1,0 +1,6 @@
+M2 at SNR 1 was stopped after G0 seeds 0 and 1.
+Each of those seeds took 132 minutes. Seeds 2, 3 and 4 were not started.
+G1, G2 and G3 were not started. Other SNR values were not started.
+The two finished test AUCs are 0.966202 (seed 0) and 0.962453 (seed 1).
+Those two numbers are not a five-seed mean.
+The deposited M1 rows stay in synthetic_auc.csv and are tagged "input band excludes injected wavelet".
