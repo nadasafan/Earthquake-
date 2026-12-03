@@ -138,3 +138,9 @@ The encoder is the M1 input: 120 samples interpolated from the raw 100 Hz window
 Controls remain the station-set one-hot, mean log-RMS, hour and day. The run-1 credit rule is unchanged, and one condition is added: on the test set the model must beat every one of those four controls by at least 0.03 with a paired lower bound above 0. Beating only the control with the highest validation AUC is not sufficient. If the test set has fewer than 40 positive groups, the run is underpowered and is not given that decision.
 
 This amendment is committed before any run-2 score is computed. The sample counts are reported after the waveforms are cut and before training.
+
+## Amendment 4 — 2026-12-03 (Africa/Cairo)
+
+The 16 real latents used for the linear structural model were principal components of the 64-dimensional attention vector. Principal components are orthogonal by construction, so a linear model of the form X = X W + E has nothing to find among them. Those fits stay in `latent_l1_grid.csv` and are tagged "orthogonal by construction".
+
+The replacement is 16 coordinates of that same attention vector, the 16 with the largest variance, with no rotation. Each coordinate is z-scored before the fit. The penalty grid stays 0.1, 0.03, 0.01 and 0.003, and the weight is still not chosen from the real latents. The twelve synthetic cells are rerun at the default weight 0.01 into `decision_SC_v2.json`. `decision_SC.json` is not edited.

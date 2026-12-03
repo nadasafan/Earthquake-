@@ -107,6 +107,10 @@ G0, G1, G2 and G3 share Adam at 1e-3, a gradient clip of 1.0, 15 epochs and five
 
 Run 1 cut each positive window from that station's own predicted arrival, so groups with two or more stations contained 3, 1 and 2 positives in train, validation and test. Those files are tagged "positive groups with >=2 stations: 3/1/2; invalid for inference". Run 2, specified in Amendment 3 of the pre-registration, cuts every station of an event on t_ref = earliest predicted P minus 10 s. The decision epoch is 15. The max-validation checkpoint is reported and is not the decision. A model must beat every test control, not only the control with the best validation AUC. Fewer than 40 positive test groups makes the run underpowered.
 
+## Amendment 4 — attention units instead of principal components
+
+The deposited PCA fits are tagged "orthogonal by construction". The replacement latents are the 16 highest-variance coordinates of the 64-dimensional attention vector, z-scored and not rotated. The twelve synthetic cells are rerun at L1 weight 0.01 into `decision_SC_v2.json`.
+
 ## What is not claimed by these notes
 
 Smoke tests in `results/components/test_components_smoke.py` call these modules on synthetic arrays and, for the station graph, on rows whose split is `train`. They do not score a test split.
