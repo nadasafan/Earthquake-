@@ -1,9 +1,13 @@
 component,method,role,seeds,epochs_or_passes,learning_rate,grid_points,gamma,epsilon,notes
 R,P1_validation_threshold,control,1,0,,101,,,thresholds 0.00 to 1.00 step 0.01 chosen on validation only; grid is larger than the five DDQN fits
-R,P4_dueling_ddqn,learned,5,5,0.001,0,0,1.0_to_0.05,no hyperparameter search; one-step decisions; EWC lambda 0
-GNN,G0_mean_stations,control,5,15,0.001,0,,,same epochs seeds and learning rate as G1
-GNN,G0b_max_stations,control,5,15,0.001,0,,,same epochs seeds and learning rate as G1
-GNN,G1_distance,learned,5,15,0.001,0,,,Equation 18 distance adjacency; no extra grid
-GNN,G2_learnable,learned,5,15,0.001,0,,,Equation 18 learnable adjacency; no extra grid
-GNN,G3_shuffled,control,5,15,0.001,0,,,same number of off-diagonal edges as G1; same epochs seeds and learning rate
-GNN,G4_identity,control,5,15,0.001,0,,,self-loops only; same epochs seeds and learning rate
+R,P4_dueling_ddqn,learned,5,5,0.001,0,0,1.0_to_0.05,run 1: no hyperparameter search; one-step decisions; EWC lambda 0; gamma 0; in-sample validation
+GNN,G0_mean_stations,control,5,15,0.001,0,,,run 1: same epochs seeds and learning rate as G1; invalid for inference (positive groups with >=2 stations: 3/1/2)
+GNN,G0b_max_stations,control,5,15,0.001,0,,,run 1: same epochs seeds and learning rate as G1
+GNN,G1_distance,learned,5,15,0.001,0,,,run 1: Equation 18 distance adjacency; no extra grid; invalid for inference
+GNN,G2_learnable,learned,5,15,0.001,0,,,run 1: Equation 18 learnable adjacency; no extra grid; invalid for inference
+GNN,G3_shuffled,control,5,15,0.001,0,,,run 1: same number of off-diagonal edges as G1
+GNN,G4_identity,control,5,15,0.001,0,,,run 1: self-loops only
+R,P4_run2_lambda_grid,tuning,1,1,0.001,51,0.5_and_0.9,,run 2: 51 lambda values (logspace 100 to 10000 in 50 steps plus 5000) at gamma 0.5 and 0.9; seed 0; one pass; 102 fits. The script comment says 101 points; the deposited file has 51 per gamma. Both gammas select 10000, the top edge. The interior is a plateau near cost 6760.
+R,P4_run2_final,learned,5,5,0.001,1,chosen,,run 2: 5 seeds and 5 passes at the chosen gamma and lambda 10000. P5 is gamma 0 and lambda 0.
+SYN,M2_G0_snr1,encoder,2,15,0.001,0,,,SNR 1 only. G0 seeds 0 and 1 finished, 132 minutes each. Seeds 2-4 were not run. G1 G2 G3 were not run. Test AUC 0.966202 and 0.962453; not a five-seed mean.
+GNN,run2_aligned_clock,learned,5,15,0.001,0,,,G0 G1 G2 G3 G4; seeds 0-4; Adam 1e-3; decision epoch is 15. Samples: train/validation/test positives 420/151/144. Training follows the sample build.

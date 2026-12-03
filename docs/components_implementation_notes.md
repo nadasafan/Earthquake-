@@ -83,7 +83,13 @@ G0 (mean of per-station scores), G3 (shuffled adjacency with the same number of 
 
 ## Run notes for the policy comparison
 
-The stored seed-0 raw network reproduces `p_tcn_raw`. Policy P1 uses the last 42 training clusters as its selection set. Those clusters were already inside the network's training, so the selection scores are in-sample. The Dueling DDQN and the linear bandit take one gradient step per 256 transitions, use gamma 0 and an EWC weight of 0, and stop on that same in-sample third. The test vector is the stored `p_tcn_raw`. Train-split scores of the station-matched M1 model were not stored, so P4 and P5 are not run for that setting.
+Run 2 retrains the clip network on the first 85 of the 127 `train_past` clusters. The last 42 clusters are the validation set and were not used to fit that network. The test set is T1. P0 is the threshold 0.5. P1 and P3 are chosen on the validation clusters only. P2 remains the test-set oracle. The reward used while tuning is the false-negative cost 10; other cost ratios reuse those actions.
+
+P4 is a dueling DDQN. The target network is copied every 50 transitions. Transitions inside a cluster stay in time order. Gamma is searched at 0.5 and 0.9. The EWC penalty uses a diagonal Fisher from the temporal-difference loss on the earliest half of the training clusters, and the later half is trained with that penalty. The deposited lambda grid has 51 values, `logspace` from 100 to 10000 in 50 steps plus 5000, at both gammas, seed 0, one pass. A comment in the script calls this a 101-point grid; the file `ddqn_tuning.csv` has 51 values per gamma. Both gammas select lambda 10000, which is the top edge of the grid. The other weights sit on a plateau near validation cost 6760, and the edge is the minimum (6414 at gamma 0.5, 6396 at gamma 0.9), so the curve has no interior minimum. The chosen gamma is the one with the lower validation cost. The final fit is 5 seeds and 5 passes. P5 keeps gamma 0 and lambda 0. The station-matched setting uses the run-2 M1 scores and the same rule.
+
+### Appendix — run 1
+
+The stored seed-0 raw network reproduces `p_tcn_raw`. Policy P1 uses the last 42 training clusters as its selection set. Those clusters were already inside the network's training, so the selection scores are in-sample. The Dueling DDQN and the linear bandit take one gradient step per 256 transitions, use gamma 0 and an EWC weight of 0, and stop on that same in-sample third. The test vector is the stored `p_tcn_raw`. This run is tagged "deviation: in-sample validation, gamma=0".
 
 ## Amendment 2 — linear SCM penalty
 
