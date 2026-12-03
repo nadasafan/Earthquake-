@@ -1,0 +1,4 @@
+test_positive_groups 144
+threshold 40
+status powered
+A test AUC on fewer than 40 positive groups is not used for the Amendment 3 decision.
