@@ -1,0 +1,10 @@
+The station-matched continual-learning sequence is not run.
+
+The interpretation guard requires the model AUC after learning a task to exceed the control by at least 0.03. On the clip sequence, task B is below its control for every method:
+
+naive 0.961840 versus control 0.976482, difference -0.014642
+ewc 0.960469 versus control 0.976482, difference -0.016012
+replay05 0.959769 versus control 0.976482, difference -0.016713
+replay10 0.962927 versus control 0.976482, difference -0.013555
+
+Task A does exceed its control (0.966412 versus 0.933858, difference 0.032554), and that is the clip setting already reported. It does not authorise the station-matched sequence. The sequence is not started.
