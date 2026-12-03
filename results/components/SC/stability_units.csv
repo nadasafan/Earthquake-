@@ -1,0 +1,5 @@
+representation,l1,bootstrap_fits,edge_threshold,n_edges_full_sample,n_stable_at_80,share_stable,note
+"16 unrotated attention units, highest variance, z-scored",0.1,20,0.1,52,11,0.21153846153846154,Share of full-sample edges that reappear in at least 80% of the event bootstraps. Not a cause of an earthquake.
+"16 unrotated attention units, highest variance, z-scored",0.03,20,0.1,50,11,0.22,Share of full-sample edges that reappear in at least 80% of the event bootstraps. Not a cause of an earthquake.
+"16 unrotated attention units, highest variance, z-scored",0.01,20,0.1,65,27,0.4153846153846154,Share of full-sample edges that reappear in at least 80% of the event bootstraps. Not a cause of an earthquake.
+"16 unrotated attention units, highest variance, z-scored",0.003,20,0.1,77,25,0.3246753246753247,Share of full-sample edges that reappear in at least 80% of the event bootstraps. Not a cause of an earthquake.

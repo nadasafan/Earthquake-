@@ -1,0 +1,17 @@
+﻿الرقم في النص,المصدر (ملف وصف),القيمة في الملف,المطابقة (نعم/لا)
+G1 seed 0 test AUC 0.987 (0.984 to 0.989),SYN/synthetic_auc_m2.csv point 0.9868458061418437; group bootstrap of m2_G1_snr1.0_seed0.npz,0.986846 (0.984286 to 0.989123),نعم
+"G1 seed 1, G3 seeds 0 and 1, G2 seed 0 not completed",synthetic_auc_m2.csv has no such rows,absent,نعم
+"edge shares 0.212, 0.220, 0.415, 0.325",SC/stability_units.csv share_stable,"0.211538, 0.220000, 0.415385, 0.324675",نعم
+"11 of 52, 11 of 50, 27 of 65, 25 of 77",stability_units.csv n_stable_at_80 / n_edges_full_sample,"11/52, 11/50, 27/65, 25/77",نعم
+"counterfactual differences -0.324, -0.703, -0.897, -0.921","SC/counterfactual_units.csv reduction, interval equals the point","-0.323529, -0.702699, -0.897059, -0.920588",نعم
+lowest cost 1676 from 0.45 to 0.56 on a 0.01 grid,recomputed from phase1e_t1_scores.csv p_tcn_raw; table8_source.txt has 1676 at 0.5,1676 from 0.45 through 0.56,نعم
+validation cost about 5% for gamma 0.5,R/run2/ddqn_tuning.csv gamma 0.5,6414 to 6812; 5.1% below the median 6761,نعم
+94 of 935 (10.1%) as the earlier positive share,gate_counts.csv all clips all_rows_q90 is 94 RMS passes of 935 clips; phase1e_window_meta train_past positive share is 0.645756,"94/935=0.1005 is an RMS-pass rate of clips, not the positive-window share",لا
+M1 0.490 to 0.512 up to SNR 1,SYN/synthetic_auc.csv M1,0.490164 to 0.512283,نعم
+five events remain in the counts,GNN/run2/meta.csv,4 train and 1 test retained,نعم
+rebuilt groups 420/151/144 and 37993/14396/13710 and 24/37/23/29/29/2,GNN/run2/sample_counts.csv,matches,نعم
+"epoch-15 G0 to G4 0.499, 0.492, 0.497, 0.499, 0.492",GNN/run2/gnn_auc_v2.csv,"0.498935, 0.492466, 0.497227, 0.498571, 0.492194",نعم
+"controls 0.506, 0.503, 0.527, 0.506",gnn_auc_v2.csv epoch15 test,"0.506194, 0.502540, 0.527069, 0.506360",نعم
+G0 two seeds 0.966 and 0.962,synthetic_auc_m2.csv,0.966202 and 0.962453,نعم
+M2 controls 0.496 to 0.515,synthetic_auc_m2.csv,0.496370 to 0.514501,نعم
+no PENDING marker remains,manuscript_v4_4.md,none,نعم

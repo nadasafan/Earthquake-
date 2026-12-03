@@ -1,8 +1,9 @@
 model,snr,level,seed,auc,auc_p2.5,auc_p97.5,label,note
-matched_filter,1.0,window,na,0.9918130962356274,0.9899229234284436,0.9935763621302985,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
+matched_filter,1.0,window,na,0.9918130962356274,0.9899229234284436,0.9935763621302984,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
 station_onehot,1.0,window,na,0.4988547811162185,0.4917519333624354,0.506206561662111,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
 log_rms,1.0,window,na,0.5145009142438253,0.503227362789887,0.5250743427802904,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
-hour,1.0,window,na,0.5068200893442745,0.48724075511611514,0.524541717687576,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
+hour,1.0,window,na,0.5068200893442745,0.4872407551161151,0.524541717687576,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
 day,1.0,window,na,0.4963698134444201,0.4754090204830025,0.5170686999482866,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
-G0,1.0,group,0,0.9662020556150603,,,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
+G0,1.0,group,0,0.9662020556150605,,,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
 G0,1.0,group,1,0.9624527789063174,,,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
+G1,1.0,group,0,0.9868458061418437,,,synthetic positive control,synthetic positive control. M2 input is 3000 samples of the 1-20 Hz trace. The 2-8 Hz wavelet is inside that band.
