@@ -97,6 +97,10 @@ The injected wavelet is 2-8 Hz on the 100 Hz trace. A center that would leave pa
 
 G0, G1, G2 and G3 share Adam at 1e-3, a gradient clip of 1.0, 15 epochs and five seeds. `clip_grad_norm_` returns the norm before the clip; that is the value printed as `grad`. The printed `score_std` is the standard deviation of the validation scores. On the synthetic run it moved from about 0.004 to about 0.36 while validation AUC stayed near one half. No variant was given a different learning rate or a different epoch count. The graph models are not judged on this environment when M1 does not detect the injected signal.
 
+## Amendment 3 — one clock per event
+
+Run 1 cut each positive window from that station's own predicted arrival, so groups with two or more stations contained 3, 1 and 2 positives in train, validation and test. Those files are tagged "positive groups with >=2 stations: 3/1/2; invalid for inference". Run 2, specified in Amendment 3 of the pre-registration, cuts every station of an event on t_ref = earliest predicted P minus 10 s. The decision epoch is 15. The max-validation checkpoint is reported and is not the decision. A model must beat every test control, not only the control with the best validation AUC. Fewer than 40 positive test groups makes the run underpowered.
+
 ## What is not claimed by these notes
 
 Smoke tests in `results/components/test_components_smoke.py` call these modules on synthetic arrays and, for the station graph, on rows whose split is `train`. They do not score a test split.
