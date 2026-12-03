@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 
 OUT = Path(r"D:\SEEPS\results\components\SC")
+sys.path.insert(0, str(OUT.parent))
 sys.path.insert(0, str(OUT))
 from run_sc import (  # noqa: E402
     CELLS,

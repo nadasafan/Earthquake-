@@ -1,0 +1,5 @@
+representation,l1,acyclicity,max_abs,selected_on_real_latents,note,edges_abs_gt_0.1,edges_abs_gt_0.05,edges_abs_gt_0.03,edges_abs_gt_0.01,edges_abs_gt_0.003
+"16 unrotated attention units, highest variance, z-scored",0.1,0.03140713284010843,0.8265789497212566,False,Amendment 4. Weight not chosen from real latents. PCA grid is unchanged and tagged orthogonal by construction.,52,68,76,85,94
+"16 unrotated attention units, highest variance, z-scored",0.03,0.03227100581280595,0.9844356407949519,False,Amendment 4. Weight not chosen from real latents. PCA grid is unchanged and tagged orthogonal by construction.,50,76,93,121,132
+"16 unrotated attention units, highest variance, z-scored",0.01,0.0319594978066533,1.2413947429821224,False,Amendment 4. Weight not chosen from real latents. PCA grid is unchanged and tagged orthogonal by construction.,65,99,118,154,168
+"16 unrotated attention units, highest variance, z-scored",0.003,0.0344656934474159,1.642313343169282,False,Amendment 4. Weight not chosen from real latents. PCA grid is unchanged and tagged orthogonal by construction.,77,120,149,189,210

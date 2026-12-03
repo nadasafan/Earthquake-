@@ -15,6 +15,7 @@ import torch
 ROOT = Path(r"D:\SEEPS")
 OUT = ROOT / "results" / "components" / "SC"
 sys.path.insert(0, str(ROOT / "results"))
+sys.path.insert(0, str(ROOT / "results" / "components"))
 sys.path.insert(0, str(OUT))
 from phase1e_controls import TCNWithSafeAttention  # noqa: E402
 from scm import acyclicity, fit_linear_scm  # noqa: E402
