@@ -1,0 +1,134 @@
+# Language edits in manuscript_v4_6.md
+
+One line per edited paragraph. No old or new text.
+
+- Abstract, Deep learning models are often reported to recognize: split sentence
+- Introduction, Four different problems are often grouped under earthquake: split sentence
+- Introduction, We examine this issue on a concrete case: term unified
+- Introduction, 1 A shortcut audit of the clip based: split sentence
+- Introduction, The Abstract states this limit and the Conclusions: duplicate removed
+- STA/LTA as an event trigger, STA LTA compares the mean absolute amplitude in: typography
+- Deep learning for detection, picking and early warning, Control Inputs What a high AUC would show: typography
+- Overview of the two evaluation designs, We use two designs in this paper Fig: filler removed
+- Overview of the two evaluation designs, Fig. 1: split sentence
+- Overview of the two evaluation designs, Data sources Waveforms are the vertical channel HHZ: typography
+- Clip dataset (clip-based protocol), The clip dataset has 935 clips of 240: split sentence
+- Clip dataset (clip-based protocol), We matched clips to the EMSC catalog 1: split sentence
+- Station-matched continuous dataset, We built a second dataset from continuous data: typography
+- Station-matched continuous dataset, Item Count: typography
+- Station-matched continuous dataset, A positive window is 30 s long and: typography
+- Station-matched continuous dataset, Events within 30 min of each other form: split sentence
+- Labels in the clip-based protocol, Each clip was cut into 90 sliding windows: split sentence
+- Classifier, The classifier is the TCN 15 16 It: typography
+- Classifier, In the station matched evaluation we trained three: typography
+- Classifier, M1 primary the same TCN on the same: typography
+- Classifier, Training settings Every waveform model is the residual: split sentence
+- Classifier, Family Input Normalization Model Training and selection: typography
+- Classifier, Table 2: term unified
+- Control models, Controls use no waveform shape They are logistic: split sentence
+- Evaluation, Every window of the test groups is scored: split sentence
+- Metrics, intervals and decision rules, AUC is the probability that a randomly chosen: split sentence
+- Metrics, intervals and decision rules, Intervals are 95 percentile intervals of 1 000: split sentence
+- Pre-specified analysis plan and amendments, The analysis plan for the station matched evaluation: typography
+- Pre-specified analysis plan and amendments, 1 Primary lead The plan used g 0: split sentence
+- Pre-specified analysis plan and amendments, The plan set no minimum effect size Our: split sentence
+- Timeline and decision rules, Commit Time UTC 02 00 Content: typography
+- Timeline and decision rules, Item Rule: typography
+- Multi-region replication design, We repeated the station matched design in three: split sentence
+- Multi-region replication design, Event catalogs for the three regions came from: split sentence
+- Post hoc analyses, We added the following items on 30 November: split sentence
+- Post hoc analyses, paired differences for zero shot leave one region: split sentence
+- Evaluation of the SEEPS components, The original submission described four components in addition: term unified
+- Evaluation of the SEEPS components, Gating audit The gate was applied as in: split sentence
+- Evaluation of the SEEPS components, Alert policy The cost of a miss was: typography
+- Evaluation of the SEEPS components, Causal module The module is a linear structural: typography
+- Evaluation of the SEEPS components, Inter station graph The inter station graph layer: split sentence
+- Evaluation of the SEEPS components, Synthetic positive control Half of the negative windows: term unified
+- Evaluation of the SEEPS components, Amendments After the first results the penalty weight: split sentence
+- Results, Question Result Verdict: typography
+- What the clip-based score measures, On the 17 later clusters the TCN reached: split sentence
+- What the clip-based score measures, Table 6: term unified
+- What the clip-based score measures, Fig. 2: term unified
+- What the clip-based score measures, Table 7: term unified
+- What the clip-based score measures, Three further checks support this reading First the: typography
+- What the clip-based score measures, On subsamples balanced across stations the score collapses: split sentence
+- What the clip-based score measures, Table 8: typography
+- Station-matched evaluation, Model or control AUC 95 interval Distance from: typography
+- Station-matched evaluation, Fig. 3: split sentence
+- Station-matched evaluation, Every control is inside the margin so the: split sentence
+- Station-matched evaluation, The primary model M1 g 10 s reached: split sentence
+- Station-matched evaluation, Model g 0 s g 10 s primary: typography
+- Station-matched evaluation, Table 10: term unified
+- Station-matched evaluation, The classes separate only when the window can: split sentence
+- Station-matched evaluation, The primary model s per station AUCs at: split sentence
+- Station-matched evaluation, Stations and strata The primary model s AUC: typography
+- Station-matched evaluation, Station Windows Positives M1 g 10 s M3: typography
+- Station-matched evaluation, Table 11: term unified
+- Station-matched evaluation, Stratum Model and lead AUC Windows Positives: typography
+- Station-matched evaluation, Table 12: typography
+- Station-matched evaluation, Fig. 5: split sentence
+- Station-matched evaluation, Day offset negatives The day offset set takes: split sentence
+- Station-matched evaluation, Table 13: typography
+- Station-matched evaluation, Leave one station out In refits without each: split sentence
+- Station-matched evaluation, Table 14: typography
+- Station-matched evaluation, Model g 10 s Mean AUC over seeds: typography
+- Station-matched evaluation, Table 15: term unified
+- Where the classes separate relative to the arrival, Fig. 4: split sentence
+- Where the classes separate relative to the arrival, Figure 4 shows the lead dependence When the: split sentence
+- Pre-specified replication in three further regions, Data funnel The funnel was lossy Table 16: split sentence
+- Pre-specified replication in three further regions, Region network Candidate pairs requested HTTP 404 Responses: typography
+- Pre-specified replication in three further regions, Table 16: term unified
+- Pre-specified replication in three further regions, Fig. 6: split sentence
+- Pre-specified replication in three further regions, Within region results at g 10 s No: split sentence
+- Pre-specified replication in three further regions, Table 17: term unified
+- Pre-specified replication in three further regions, Placebo and calendar controls Placebo windows taken earlier: split sentence
+- Pre-specified replication in three further regions, Region Control AUC 95 interval Within 0 02: typography
+- Pre-specified replication in three further regions, Table 18: typography
+- Pre-specified replication in three further regions, Fig. 8: split sentence
+- Pre-specified replication in three further regions, Table 19: typography
+- Pre-specified replication in three further regions, The power table shows why the replication cannot: typography
+- Pre-specified replication in three further regions, Detection at arrival At g 0 the lower: split sentence
+- Pre-specified replication in three further regions, Region Model AUC at g 0 s 95: typography
+- Pre-specified replication in three further regions, Table 20: typography
+- Pre-specified replication in three further regions, Fig. 7: term unified
+- Pre-specified replication in three further regions, Transfer Zero shot transfer used a refit of: split sentence
+- Pre-specified replication in three further regions, Fig. 9: split sentence
+- STA/LTA as a trigger on the same events, On the 3 071 readable segments STA LTA: split sentence
+- Validation of the SEEPS components, Gating and end to end detection In the: split sentence
+- Validation of the SEEPS components, Set Windows entering STA LTA onset RMS above: typography
+- Validation of the SEEPS components, Table 22: term unified
+- Validation of the SEEPS components, Target alarms per station day Threshold validation Realized: typography
+- Validation of the SEEPS components, Table 23: term unified
+- Validation of the SEEPS components, Fig. 10: typography
+- Validation of the SEEPS components, Prevalence The station matched set holds 0 75: split sentence
+- Validation of the SEEPS components, Alert policy against a threshold The reduction of: split sentence
+- Validation of the SEEPS components, With the TCN retrained on the first 85: typography
+- Validation of the SEEPS components, Setting Classifier Policy Cost False alarms Misses 95: typography
+- Validation of the SEEPS components, Table 24: split sentence
+- Validation of the SEEPS components, Fig. 11: term unified
+- Validation of the SEEPS components, Continual learning In the clip protocol the model: split sentence
+- Validation of the SEEPS components, Table 25: typography
+- Validation of the SEEPS components, Causal module In the clip protocol the coefficient: split sentence
+- Validation of the SEEPS components, Setting Unadjusted Adjusted for station and log RMS: typography
+- Validation of the SEEPS components, Inter station graph The first multi station sample: split sentence
+- Validation of the SEEPS components, Table 27: term unified
+- Validation of the SEEPS components, Synthetic positive control A matched filter detected the: typography
+- Validation of the SEEPS components, SNR Matched filter Band power 2 8 Hz: typography
+- Validation of the SEEPS components, Table 28: term unified
+- Discussion, Table 21 summarizes the evidence by question: typography
+- Discussion, Question Evidence Answer: typography
+- Discussion, Why the clip based score arose STA LTA: split sentence
+- Discussion, The clip based score measured which stations trigger: typography
+- Discussion, The g 0 results act as a positive: typography
+- Discussion, What the matched design adds and does not: typography
+- Discussion, What the component tests show The tests give: filler removed
+- Discussion, Relation to earlier work The concern that neural: split sentence
+- Discussion, The replication in Chile Anza and Turkey neither: split sentence
+- Discussion, report station only and amplitude only baselines next: typography
+- Discussion, The null result has limits It applies to: split sentence
+- Future work, Future work should address three questions that this: typography
+- Limitations, Four regions one conclusive Data come from seven: split sentence
+- Conclusions, A TCN score of AUC 0 967 on: split sentence
+- Code and data availability, Code availability The code the analysis plans commits: split sentence
+- Code and data availability, Data availability Waveforms are public from the IRIS: typography
+- Author contributions, AUTHORS TO CONFIRM draft based on the original: typography
