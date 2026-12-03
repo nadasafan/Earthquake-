@@ -2,8 +2,8 @@
 
 Items left for the authors. The manuscript keeps a marker for each of these.
 
-1. Zenodo DOI. Marker in Code availability: ⟦DOI to be inserted after the release; leave this marker until I give you the DOI⟧.
-2. Repository URL. `git remote -v` returned no remote, so the GitHub address https://github.com/nadasafan/Earthquake- was not used. Marker: ⟦URL: git remote -v returned no remote⟧.
+1. Zenodo DOI. Resolved. The code and saved results are at https://doi.org/10.5281/zenodo.24730853.
+2. Repository URL. Resolved. The code branch is https://github.com/nadasafan/Earthquake-/tree/manuscript-v3.
 3. Author roles. The contributions paragraph is the original draft with the names filled in and with "supplied the seismic dataset" removed. Marker: ⟦AUTHORS TO CONFIRM roles⟧.
 4. AI statement. Marker: ⟦AUTHORS TO CONFIRM the AI statement⟧. The draft sentence is in Use of AI tools.
 5. Competing interests. Marker: ⟦AUTHORS TO CONFIRM⟧.

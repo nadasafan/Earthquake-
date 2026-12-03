@@ -21,3 +21,7 @@ results/paper_multiregion/texput.log
 # Working notes and the submitted-document backup. Not part of the revised analysis.
 CURSOR_*.md
 SEEPS_original_submitted.docx
+
+# Root manuscript copies. Kept on this machine only.
+/SEEPS.docx
+/SEEPS.pdf

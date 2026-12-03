@@ -230,7 +230,7 @@ Summary of findings. This table is not numbered, so that Tables 1–28 keep thei
 | Is continual learning an improvement over its control? | The effect is small and comes from the clip protocol only (Table 25) | not supported |
 | Does the causal module identify causes of earthquakes? | It estimates statistical dependence in the model’s features, not physical causes of earthquakes, and it is not credited (Table 26) | not supported |
 | Does the inter-station graph beat the mean of single-station scores? | It does not (Table 27) | not supported |
-| Is the synthetic control evidence about real earthquakes? | It is a check that an adequate input can use a known injected signal, and it says nothing about real earthquakes (Table 28) | not supported |
+| Is the synthetic control evidence about real earthquakes? | It is a check that an adequate input can use a known injected signal, and it says nothing about real earthquakes (Table 28) | not applicable (method check) |
 
 The results have four parts. First, we audit the clip-based protocol and show that its score is reproduced without waveform shape (Tables 6–8, Fig. 2). Second, in the station-matched test for Kazakhstan and Kyrgyzstan, we report the controls, the primary model, the other models and leads, the stations and strata, the day-offset set, leave-one-station-out and calibration (Tables 9–15, Figs. 3–5). Third, we report the pre-specified replication in three further regions (Tables 16–20, Figs. 6–9). Fourth, we report the tests of the components of the original system (Tables 22–28, Figs. 10–11). The summary above states the verdict of each pre-specified question. The narrative interpretation is kept for the Discussion, except where a result is a direct test of a stated alternative explanation.
 

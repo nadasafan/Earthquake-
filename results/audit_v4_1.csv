@@ -1,0 +1,104 @@
+﻿الرقم في النص,المصدر (ملف وصف),القيمة في الملف,المطابقة (نعم/لا)
+625 of 935 clips,G/gate_counts.csv clip all train_rows_q90 n_enter=935 n_pass_stalta=625,625 / 935,نعم
+66.8%,same row pct_pass_stalta,0.668449,نعم
+91 (9.7%) RMS,same row n_pass_rms=91 pct=0.097326,91 (9.7%),نعم
+34 passed both,same row n_pass_both,34,نعم
+"94 windows, all-clips threshold",G/gate_counts.csv clip all all_rows_q90 n_pass_rms,94,نعم
+63 events,G/original_94_histogram.csv 50+8+4+1,63,نعم
+50 / 8 / 4 / 1 / 16 windows,G/original_94_histogram.csv,"1:50, 2:8, 3:4, 16:1",نعم
+17% of the 94,16/94 from original_94_histogram.csv,0.1702,نعم
+six stations,G/original_94_events.csv stations,ARLS BTLS JNKS SHLS TARG TLG,نعم
+0 of 46890 test windows STA/LTA,G/gate_counts.csv station_matched g10 test train_rows_q90 n_pass_stalta,0,نعم
+46890 test windows,same row n_enter,46890,نعم
+0 of 173 test events,G/gate_event_recall.csv g10 test train_rows_q90,0 of 173,نعم
+0 of 181 validation events,same file validation,0 of 181,نعم
+0 of 527 training events,same file train,0 of 527,نعم
+Table22 train 92940 / 0 / 15616 (16.8%) / 0 / 0 of 527,gate_counts + gate_event_recall g10 train train_rows_q90,"92940, 0, 15616 (0.16802), 0, 0 of 527",نعم
+Table22 validation 47898 / 0 / 6438 (13.4%) / 0 / 0 of 181,"same, validation","47898, 0, 6438 (0.13441), 0, 0 of 181",نعم
+Table22 test 46890 / 0 / 5685 (12.1%) / 0 / 0 of 173,"same, test","46890, 0, 5685 (0.12124), 0, 0 of 173",نعم
+Table22 later clips 96 / 65 (67.7%) / 7 (7.3%) / 2,gate_counts clip T1_future train_rows_q90,"96, 65 (0.67708), 7 (0.07292), 2",نعم
+RMS threshold 45351.85 from 839 clips,gate_counts threshold train_rows_q90 and train_past n_enter,45351.846; 839,نعم
+all-clips threshold 44392.19,gate_counts all_rows_q90,44392.192,نعم
+Table23 thresholds 0.466 / 0.431 / 0.428,G/end_to_end.csv test thresholds,0.465800 / 0.431382 / 0.427689,نعم
+Table23 alarms per station-day 1.43 / 5.89 / 8.86,end_to_end.csv test alarms/station_days,"1.434343 / 5.888889 / 8.861111 (568/396, 2332/396, 3509/396)",نعم
+Table23 TPR 0.0134 / 0.0690 / 0.0862,end_to_end.csv test tpr,0.013410 / 0.068966 / 0.086207,نعم
+prose 1.3% 6.9% 8.6% at 1.4 5.9 8.9 alarms,"same test row, one more digit","1.34%, 6.90%, 8.62% at 1.43, 5.89, 8.86",نعم
+P(pass gate) 0 and end-to-end 0,end_to_end.csv p_pass_gate_pos_g10 and end_to_end_product,0,نعم
+0.75 positive windows per station-hour,G/prevalence.csv positive_windows_per_station_hour,0.75,نعم
+EMSC 0.61 to 0.77 and 0.10 at BTLS,G/natural_prevalence.csv station_summary mag>=3 within 400 km,non-BTLS 0.6069-0.7673; BTLS 0.1038,نعم
+USGS 0.18 to 0.20 and 0.01 at BTLS,"same, USGS",non-BTLS 0.1824-0.1981; BTLS 0.00943,نعم
+"318 days, 15 Feb to 28 Dec 2024",G/natural_prevalence.py DAYS and START/END,"318 days, 2024-02-15 through 2024-12-28",نعم
+522 of 46890 (1.1%),prevalence.csv test positive_windows_g10=522; gate n_enter=46890,522/46890=0.01113,نعم
+5696 of 8640 (65.9% and 66%),prevalence.csv clip_T1_future_share,5696/8640=0.65926,نعم
+about 10% in the earlier clips,no rate deposited under results/components,not found,لا
+one pre-event window in 3800 and enrichment about 40,arithmetic on 0.75 events/day and 2880 windows/day versus 522/46890,1/3840 and 42.7 times,نعم
+"cost 1676 at threshold 0.5: 456 false alarms, 122 misses",R/table8_source.txt p_tcn_raw at 0.5,"(456, 122, 1676)",نعم
+"threshold 0.71: 207 false alarms, 607 misses, cost 6277",R/table8_source.txt p_tcn_raw at 0.71,"(207, 607, 6277)",نعم
+lowest cost 1676 at 0.445,recomputed on results/phase1e_t1_scores.csv p_tcn_raw; not stored in components. 0.01 grid (101 points) reaches 1676 from 0.45 through 0.56. 0.445 is on a 0.005 grid and also costs 1676; 0.44 costs 1745,1676 from 0.45 to 0.56 on the 0.01 grid; 0.445 not on that grid,لا
+published 1870 to 1496 and 650 to 276 not reproduced,R/table8_source.txt,Table 8 not reproducible from stored scores,نعم
+validation cost changed by about 5% for gamma 0.5,"R/run2/ddqn_tuning.csv gamma 0.5, 51 rows","min 6414 at lambda 10000; max 6812; median 6761; span 5.8% of the max, 5.1% below the median",نعم
+penalty 10000 at the edge,"same file, argmin","lambda 10000, cost 6414",نعم
+"P0 2606 (276, 233)",R/run2/policy_costs.csv run2 R1 c10 window tcn P0,"2606, 276, 233, 693.9-4919.97",نعم
+"P1 2126 (906, 122)",same P1,"2126, 906, 122, 857.85-4009.17",نعم
+"P2 1527 (287, 124)",same P2,"1527, 287, 124, 243.8-3786",نعم
+"P3 16869 (69, 1680) interval 11782 to 22859",same P3,"16869, 69, 1680, 11782.15-22858.70",نعم
+"P4 2404 (2404, 0) interval 1862 to 2933",same P4,"2404, 2404, 0, 1861.9-2933.47",نعم
+"P5 2362 (2362, 0) interval 1744 to 2914",same P5,"2362, 2362, 0, 1743.93-2914.05",نعم
+"always silent 56960 (0, 5696)",same,"56960, 0, 5696, 51839.75-61470.25",نعم
+always alarm 2944,same,"2944, 2944, 0, 2473.95-3341",نعم
+"control P0 1586 (366, 122) interval 301 to 3510",policy_costs control_station_logrms c10,"1586, 366, 122, 300.98-3510.05",نعم
+"control P1 1501 (1181, 32) interval 875 to 2208",same P1,"1501, 1181, 32, 874.7-2208.25",نعم
+"control P2 1136 (816, 32) interval 508 to 1837",same P2,"1136, 816, 32, 507.8-1837.07",نعم
+"control P3 21263 (53, 2121) interval 17000 to 25444",same P3,"21263, 53, 2121, 16999.7-25443.5",نعم
+"R2 P0 5236 (26, 521) 4807 to 5707",policy_costs m1 R2 c10 P0,"5236, 26, 521, 4806.63-5707.08",نعم
+"R2 P1 5220 (0, 522) 4850 to 5660",same P1,"5220, 0, 522, 4849.75-5660",نعم
+"R2 P2 5212 (2, 521) 4792 to 5632",same P2,"5212, 2, 521, 4792-5632.47",نعم
+"R2 P3 5220 (0, 522) 4780 to 5610",same P3,"5220, 0, 522, 4779.75-5610",نعم
+"R2 P4 5208 (8, 520) 4800 to 5640",same P4,"5208, 8, 520, 4800-5640",نعم
+"R2 P5 5996 (886, 511) 5246 to 6861",same P5,"5996, 886, 511, 5245.8-6861.08",نعم
+"R2 silent 5220 (0, 522) 4780 to 5670",same silent,"5220, 0, 522, 4780-5670.25",نعم
+R2 alarm 46368 interval 42163 to 50369,same alarm,"46368, 42162.8-50368.92",نعم
+paired c5 -876 (-1800 to 192),R/run2/policy_paired.csv R1 tcn c5 P1 minus P4,-875.994 (-1800 to 192.30),نعم
+paired c10 -283 (-1800 to 1794),same c10,-283.008 (-1800 to 1793.85),نعم
+paired c20 -184 (-540 to 180),same c20,-184.14 (-540 to 180),نعم
+paired c50 -123 (-438 to 180),same c50,-123.312 (-438 to 180),نعم
+DDQN minus silence 12 (0 to 34),policy_paired R2 m1 c10 always_silent minus P4,12.292 (0 to 34),نعم
+P4 gamma 0.9 on R1 and 0.5 on R2,"R/run2/decision_R_v2.json selection, as deposited with the run-2 costs","gamma 0.9 clip, 0.5 station-matched",نعم
+"51 values, 102 configurations",ddqn_tuning.csv,"51 rows per gamma, 102 rows",نعم
+"CL AUC after A 0.966 vs control 0.934, difference 0.032",CL/cl_metrics.csv naive A,"0.966412 vs 0.933858, difference 0.032554",نعم
+forgetting 0.027 / 0.017 / 0.010 / 0.013,cl_metrics.csv task A forgetting,0.027378 / 0.016982 / 0.010315 / 0.012715,نعم
+AUC at end 0.939 / 0.949 / 0.956 / 0.954,cl_metrics.csv auc_at_end task A,0.939034 / 0.949430 / 0.956097 / 0.953697,نعم
+reduction ewc 0.010 (0.002 to 0.022),CL/cl_paired.csv naive minus ewc task A,0.010027 (0.001759 to 0.021525),نعم
+reduction replay05 0.017 (0.005 to 0.035),same replay05,0.016722 (0.005141 to 0.035442),نعم
+reduction replay10 0.014 (0.005 to 0.028),same replay10,0.014458 (0.004571 to 0.027675),نعم
+task B control 0.976 above model 0.960 to 0.963,cl_metrics.csv task B auc_after_learning and control,control 0.976482; models 0.959769 to 0.962927,نعم
+"EWC weight 100, grid 1 to 10000, last 8 clusters",CL/lambda_selection.csv,"selected 100; grid 1,10,100,1000,10000; note says last 8 clusters",نعم
+clip unadjusted 0.6961 (0.6315 to 0.7576),SC/adjusted_effect.csv clip_T1,0.696126 (0.631478 to 0.757637),نعم
+clip adjusted 0.0056 (-0.0774 to 0.0768); prose 0.006,same,0.005615 (-0.077406 to 0.076806),نعم
+clip DML 0.0148 (-0.0941 to 0.0941),same,0.014780 (-0.094147 to 0.094080),نعم
+matched unadjusted 0.0037 (-0.0010 to 0.0095),adjusted_effect.csv station_matched_g10,0.003720 (-0.000970 to 0.009476),نعم
+matched adjusted 0.0028 (0.0005 to 0.0059),same,0.002828 (0.000488 to 0.005921),نعم
+matched DML 0.0040 (0.0005 to 0.0068),same,0.004004 (0.000549 to 0.006815),نعم
+"largest |W| 0.83, 0.98, 1.24, 1.64","SC/latent_l1_grid_units.csv max_abs at l1 0.1, 0.03, 0.01, 0.003","0.826579, 0.984436, 1.241395, 1.642313",نعم
+"52, 50, 65, 77 coefficients above 0.1",same file edges_abs_gt_0.1,"52, 50, 65, 77",نعم
+4 of 12 cells,SC/decision_SC_v2.json cells_won,4,نعم
+paired differences 0.12 to 0.25,decision_SC_v2.json winning cells,"mean differences 0.443, 0.317, 0.426, 0.338; 2.5% bounds 0.158, 0.120, 0.254, 0.155",لا
+none of the cells with 8 variables,decision_SC_v2.json d=8 beats_correlation,"6 cells at d=8, all false; 6 cells at d=16",نعم
+requirement at least 6 of 12,docs/components_preregistration.md decision rule SC; not a results file,at least 6 of 12,نعم
+hour control 0.852 validation and 0.162 test; log-RMS 0.149 and 0.860,GNN/diag/control_auc_n2.csv n>=2,hour 0.851686 and 0.161807; log-RMS 0.148819 and 0.860110,نعم
+positive groups with >=2 stations 3/1/2,control_auc_n2.csv n_pos train/validation/test,3 / 1 / 2,نعم
+rebuilt positives 420 / 151 / 144,GNN/run2/sample_counts.csv pos_aligned sums,420 / 151 / 144,نعم
+rebuilt negatives 37993 / 14396 / 13710,"same, neg_aligned sums",37993 / 14396 / 13710,نعم
+test positives by station count 24/37/23/29/29/2,sample_counts.csv test pos n_stations 2 to 7,"24, 37, 23, 29, 29, 2",نعم
+144 positives meet the threshold of 40,GNN/run2/power.txt,"144, threshold 40, status powered",نعم
+five events with a positive and no negative were dropped,GNN/run2/meta.csv events with a positive and zero negatives,"5 retained: train 20231110_0000545, 20240122_0000170, 20240122_0000182, 20240215_0000049; test 20241210_0000394",لا
+Table27 matched filter 0.495 0.537 0.790 0.992 1.000,SYN/synthetic_auc.csv matched_filter,"0.494523, 0.537284, 0.789691, 0.991813, 0.999999",نعم
+Table27 band power 0.500 0.503 0.513 0.544 0.621,synthetic_auc.csv bandpower_2_8hz,"0.500339, 0.503149, 0.512573, 0.543525, 0.621221",نعم
+Table27 M1 0.490 0.490 0.493 0.512 0.605,synthetic_auc.csv M1,"0.490164, 0.490494, 0.492541, 0.512283, 0.605222",نعم
+M1 stayed between 0.49 and 0.51 up to SNR 1,synthetic_auc.csv M1 at SNR 1,0.512283,لا
+"M2 G0 0.966 and 0.962, two seeds",SYN/synthetic_auc_m2.csv G0 seeds 0 and 1,0.966202 and 0.962453,نعم
+M2 controls between 0.496 and 0.515,"synthetic_auc_m2.csv station, log-RMS, hour, day at SNR 1","0.498855, 0.514501, 0.506820, 0.496370",نعم
+each full-rate run 132 min,tuning_budget.csv SYN M2_G0_snr1,132 minutes each for the two finished G0 seeds,نعم
+Table21 DDQN vs validation -283 (-1800 to 1794),policy_paired.csv,-283.008 (-1800 to 1793.85),نعم
+Table21 EWC 0.010,cl_paired.csv,0.010027,نعم
+Table21 0.696 to 0.006 and 0.0028 (0.0005 to 0.0059),adjusted_effect.csv,0.696126 to 0.005615; 0.002828 (0.000488 to 0.005921),نعم
