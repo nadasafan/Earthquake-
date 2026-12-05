@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\begin{document}
+\section*{Multi-region evaluation}
+
+\subsection*{Design and pre-specification}
+
+The multi-region plan was locked in commit `17d405271e1bf9a1fe4671894e983e19965f9522` and amended in commit `76685bb506bd6dda55b0332c38c897022d48fc58` before any waveform for Anza, Chile or Turkey was requested. The first waveform request was at 2026-11-28T21:04:22+02:00. Region choice used catalogue pair counts and a $\geq$30 test-group rule before any model score from the new regions. Primary lead g = 10 s, models M1 and M2, controls, the $\pm$0.02 margin, and the minimum-effect rule (model exceeds the best control by $\geq$0.03 with the lower end of the paired group-bootstrap interval above 0) were fixed in that plan. Turkey was declared underpowered in the amendment (expected power 0.45 at AUC 0.55). After the first request, no setting, threshold, window, stratum or model was changed.
+
+
+\subsection*{Data funnel}
+
+Table A summarises the funnel from catalogue-kept pairs to test groups. Chile: 3401 kept, 3401 requested, 1304 HTTP 404 (38.3\%), 2094 readable, 1500 dropped by the STA/LTA screen (72\% of readable), 590 windows, 96 test groups. Anza: 1542 kept, 653 HTTP 404 (42.3\%), 887 readable, 367 STA/LTA drops (41\% of readable), 517 windows, 44 test groups. Turkey: 920 kept, 113 HTTP 404, 650 readable, 28 STA/LTA drops, 622 windows, 82 test groups. No region was dropped. The STA/LTA screen removes pairs with a trigger in the 10 minutes before the g = 10 s window end, so the results apply to events not preceded by such a trigger.
+
+
+\subsection*{Within-region results at g = 10 s}
+
+Table B reports M1, M2\_tcn and M2\_gbm with group-bootstrap intervals and the paired difference against the best control. No model in any region met the minimum-effect rule against the best control. One comparison met the numerical minimum-effect inequalities without using the best control: Chile M2\_tcn versus permutation (paired difference 0.036 (0.001--0.070)). Because the claim rule requires the best control, that comparison does not meet the pre-declared claim. Realized power at AUC 0.55 was 0.420 (Chile), 0.370 (Anza) and 0.425 (Turkey); the maximum is 0.425. The pre-declared outcome category is therefore mixed or underpowered: the within-region results are inconclusive rather than evidence of absence. Placebo windows are earlier segments of the same downloaded files as the g = 10 s positives. Chile: placebo AUC 0.550 (0.523--0.580) (outside the $\pm$0.02 margin; n=590 pairs; median lead 44.5 min before the g = 10 s positive; mean log-RMS placebo minus positive -0.042). A separation on placebo can arise from station or ambient structure shared within a file; that reading is an untested hypothesis, not evidence of anticipation at g = 10 s. Time-of-day and day-of-week controls: time-of-day AUC 0.510 (0.487--0.537) (inside the $\pm$0.02 margin; not informative); day-of-week AUC 0.500 (0.480--0.519) (inside the $\pm$0.02 margin; not informative). Anza: placebo AUC 0.536 (0.501--0.566) (outside the $\pm$0.02 margin; n=512 pairs; median lead 44.0 min before the g = 10 s positive; mean log-RMS placebo minus positive -0.037). A separation on placebo can arise from station or ambient structure shared within a file; that reading is an untested hypothesis, not evidence of anticipation at g = 10 s. Time-of-day and day-of-week controls: time-of-day AUC 0.501 (0.447--0.551) (inside the $\pm$0.02 margin; not informative); day-of-week AUC 0.466 (0.414--0.518) (outside the $\pm$0.02 margin). Turkey: placebo AUC 0.506 (0.493--0.522) (inside the $\pm$0.02 margin; n=616 pairs; median lead 45.0 min before the g = 10 s positive; mean log-RMS placebo minus positive 0.004). A separation on placebo can arise from station or ambient structure shared within a file; that reading is an untested hypothesis, not evidence of anticipation at g = 10 s. Time-of-day and day-of-week controls: time-of-day AUC 0.477 (0.450--0.501) (outside the $\pm$0.02 margin); day-of-week AUC 0.484 (0.468--0.495) (inside the $\pm$0.02 margin; not informative). The exploratory baselines ``minutes from segment start to window end'' and ``minutes from window end to origin'' were not run for Chile or Anza. Chile M1 at other leads, recomputed in one script (seed 0, 200 group-bootstrap draws): g = 10 s AUC 0.531 (0.493--0.570); vs log\_rms (best control) 0.014 (-0.012--0.040), min\_effect=False; vs station\_onehot (control) 0.025 (-0.012--0.059), min\_effect=False g = 30 s AUC 0.539 (0.507--0.575); vs log\_rms (best control) 0.023 (0.002--0.047), min\_effect=False; vs station\_onehot (control) 0.033 (-0.002--0.063), min\_effect=False g = 60 s AUC 0.543 (0.510--0.577); vs log\_rms (best control) 0.017 (-0.001--0.043), min\_effect=False; vs station\_onehot (control) 0.036 (0.000--0.074), min\_effect=True. zeroshot g = 10 s AUC 0.542 (0.513--0.574), paired difference versus best control (log\_rms) 0.026 (-0.004--0.061), min\_effect=False; loso g = 10 s AUC 0.532 (0.522--0.541), paired difference versus best control (log\_rms) 0.007 (-0.003--0.019), min\_effect=False.
+
+
+\subsection*{Detection at arrival}
+
+g = 0 is the detection-at-arrival check. Within-region AUCs at g = 0: Chile M1 0.664 (0.605--0.721) (lower bound above 0.5); Chile M2\_tcn 0.616 (0.573--0.661) (lower bound above 0.5); Chile M2\_gbm 0.740 (0.671--0.807) (lower bound above 0.5); Anza M1 0.576 (0.515--0.644) (lower bound above 0.5); Anza M2\_tcn 0.761 (0.688--0.833) (lower bound above 0.5); Anza M2\_gbm 0.824 (0.754--0.889) (lower bound above 0.5); Turkey M1 0.515 (0.481--0.552) (lower bound not above 0.5); Turkey M2\_tcn 0.577 (0.540--0.620) (lower bound above 0.5); Turkey M2\_gbm 0.617 (0.566--0.669) (lower bound above 0.5); Kazakhstan/Kyrgyzstan M1 0.516 (0.506--0.527) (lower bound above 0.5); Kazakhstan/Kyrgyzstan M2\_tcn 0.570 (0.552--0.590) (lower bound above 0.5); Kazakhstan/Kyrgyzstan M2\_gbm 0.620 (0.591--0.650) (lower bound above 0.5). Separation at g = 0 with a lower bound above 0.5 shows that the pipeline can find a real arrival-time signal. M1 in Turkey does not clear that bar (lower bound 0.481). Kazakhstan/Kyrgyzstan M1 has lower bound 0.506, only just above 0.5. It is not anticipation at longer leads. Figure 1 shows the Kazakhstan/Kyrgyzstan arrival-contamination curve; Figure 2 shows AUC against g for the four regions with 95\% group-bootstrap bands.
+
+
+\subsection*{Transfer}
+
+Zero-shot used a refit of the Kazakhstan/Kyrgyzstan weights because the archived run stored scores only. M1 refit reproduces AUC 0.510 (0.502--0.519). The M2 point AUCs match (0.499, 0.504). M2\_tcn point AUC 0.499 (archived 0.499 (0.485--0.514); refit interval 0.483--0.512; bound differences 0.001339 and 0.002419) M2\_gbm point AUC 0.504 (archived 0.504 (0.482--0.528); refit interval 0.485--0.526; bound differences 0.002283 and 0.002045). The largest absolute difference of an interval bound is 0.002419. The interval bounds do not differ by at most 0.002. Leave-one-region-out included Kazakhstan/Kyrgyzstan as a fourth region. Table D and Figure 3 report transfer AUCs and paired differences against the best control; per-region pooled AUC rows leave paired differences blank because the paired comparison is defined on the pooled test set (region all). Pooled M1 AUC 0.513 (0.505--0.520) has paired difference 0.001 (-0.006--0.010) against the best control (log\_rms). That comparison is consistent with station or noise-level structure.
+
+
+\subsection*{Power and resolution}
+
+Chile: power 0.420 at AUC 0.55; minimum detectable AUC at power 0.80 is 0.579. Anza: power 0.370 at AUC 0.55; minimum detectable AUC at power 0.80 is 0.585. Turkey: power 0.425 at AUC 0.55; minimum detectable AUC at power 0.80 is 0.569. Controls outside the $\pm$0.02 margin at g = 10 s: Chile placebo AUC 0.550 (above 0.52), Anza station\_onehot AUC 0.527 (above 0.52), Anza day\_of\_week AUC 0.466 (below 0.48), Anza placebo AUC 0.536 (above 0.52), Anza permutation AUC 0.471 (below 0.48), Turkey hour\_of\_day AUC 0.477 (below 0.48). 36 stratum cells have fewer than 20 positive windows and are listed as not interpretable (Table strata in the results archive).
+
+
+\subsection*{Post hoc analyses}
+
+After the primary scores were written, the following items were added on 2026-11-30 without changing settings, thresholds, windows or models: paired differences for zero-shot, leave-one-region-out and pooled transfer; Kazakhstan/Kyrgyzstan M2 refit check against the archived AUC; minimum detectable AUC at power 0.80; placebo diagnostic with lead and amplitude comparison on shared files; reporting of the time-of-day and day-of-week controls with intervals; funnel-table harmonisation across regions; and correction of the outcome sentence from a two-region ``no evidence'' reading to the pre-declared category ``mixed or underpowered'', because no region met the minimum-effect rule against the best control and every region had realized power at AUC 0.55 of at most 0.425.
+
+
+\subsection*{Limitations}
+
+ComCat is incomplete below magnitude 3 in Chile and in Turkey, which weakens the small-event exclusion. HTTP 404 rates were 38\% in Chile and 42\% in Anza. The STA/LTA screen removed 72\% of Chile and 41\% of Anza readable pairs. Results are restricted to these four regions, magnitude at least 3, and epicentral distance at most 400 km. No result supports earthquake prediction, forecasting or early warning; those words are not used for these results. No claim of novelty or of generalisation beyond this setting is made.
+
+\subsection*{Table D}
+\begin{longtable}{llllllllllr}
+\toprule
+Experiment & Region & Model & AUC & AUC\_lo & AUC\_hi & Best\_control & Delta & Delta\_lo & Delta\_hi & Min\_effect \\
+\midrule
+\endfirsthead
+\toprule
+Experiment & Region & Model & AUC & AUC\_lo & AUC\_hi & Best\_control & Delta & Delta\_lo & Delta\_hi & Min\_effect \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+loso & northern\_chile & M1 & 0.5315 & 0.5224 & 0.5407 & log\_rms & 0.0070 & -0.0031 & 0.0193 & False \\
+loso & northern\_chile & M2\_tcn & 0.5175 & 0.5081 & 0.5272 & log\_rms & -0.0070 & -0.0219 & 0.0092 & False \\
+loso & northern\_chile & M2\_gbm & 0.5208 & 0.5019 & 0.5412 & log\_rms & -0.0037 & -0.0253 & 0.0217 & False \\
+loso & anza\_california & M1 & 0.4774 & 0.4623 & 0.4932 & log\_rms & -0.0537 & -0.0823 & -0.0259 & False \\
+loso & anza\_california & M2\_tcn & 0.5326 & 0.5180 & 0.5480 & log\_rms & 0.0015 & -0.0192 & 0.0209 & False \\
+loso & anza\_california & M2\_gbm & 0.5159 & 0.4939 & 0.5404 & log\_rms & -0.0152 & -0.0401 & 0.0093 & False \\
+loso & turkey & M1 & 0.5042 & 0.4944 & 0.5135 & log\_rms & -0.0038 & -0.0281 & 0.0174 & False \\
+loso & turkey & M2\_tcn & 0.5255 & 0.5007 & 0.5541 & log\_rms & 0.0175 & 0.0019 & 0.0347 & False \\
+loso & turkey & M2\_gbm & 0.5190 & 0.4935 & 0.5428 & log\_rms & 0.0110 & -0.0123 & 0.0320 & False \\
+loso & kazakhstan\_kyrgyzstan & M1 & 0.4998 & 0.4934 & 0.5054 & station\_onehot & -0.0002 & -0.0072 & 0.0051 & False \\
+loso & kazakhstan\_kyrgyzstan & M2\_tcn & 0.5105 & 0.5006 & 0.5200 & station\_onehot & 0.0105 & 0.0011 & 0.0198 & False \\
+loso & kazakhstan\_kyrgyzstan & M2\_gbm & 0.4996 & 0.4914 & 0.5076 & station\_onehot & -0.0004 & -0.0075 & 0.0073 & False \\
+pooled & kazakhstan\_kyrgyzstan & M1 & 0.5020 & 0.4923 & 0.5111 & NaN &  &  &  & False \\
+pooled & northern\_chile & M1 & 0.4887 & 0.4606 & 0.5164 & NaN &  &  &  & False \\
+pooled & anza\_california & M1 & 0.5198 & 0.4890 & 0.5514 & NaN &  &  &  & False \\
+pooled & turkey & M1 & 0.5109 & 0.4909 & 0.5322 & NaN &  &  &  & False \\
+pooled & all & M1 & 0.5128 & 0.5052 & 0.5201 & log\_rms & 0.0015 & -0.0056 & 0.0102 & False \\
+pooled & kazakhstan\_kyrgyzstan & M2\_tcn & 0.4997 & 0.4850 & 0.5147 & NaN &  &  &  & False \\
+pooled & northern\_chile & M2\_tcn & 0.5182 & 0.4970 & 0.5437 & NaN &  &  &  & False \\
+pooled & anza\_california & M2\_tcn & 0.5108 & 0.4767 & 0.5432 & NaN &  &  &  & False \\
+pooled & turkey & M2\_tcn & 0.5023 & 0.4751 & 0.5351 & NaN &  &  &  & False \\
+pooled & all & M2\_tcn & 0.5053 & 0.4948 & 0.5167 & log\_rms & -0.0060 & -0.0193 & 0.0064 & False \\
+pooled & kazakhstan\_kyrgyzstan & M2\_gbm & 0.5105 & 0.4895 & 0.5325 & NaN &  &  &  & False \\
+pooled & northern\_chile & M2\_gbm & 0.5149 & 0.4570 & 0.5750 & NaN &  &  &  & False \\
+pooled & anza\_california & M2\_gbm & 0.4725 & 0.4052 & 0.5370 & NaN &  &  &  & False \\
+pooled & turkey & M2\_gbm & 0.5061 & 0.4564 & 0.5584 & NaN &  &  &  & False \\
+pooled & all & M2\_gbm & 0.5053 & 0.4868 & 0.5227 & log\_rms & -0.0060 & -0.0249 & 0.0134 & False \\
+\end{longtable}
+
+\end{document}

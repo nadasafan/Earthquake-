@@ -1,0 +1,24 @@
+S1/S2/S3 failed checks: 0
+Table D per-region pooled deltas blank: True
+Chile recompute notes: 16
+g=10 log_rms delta recomputed minus extra = 6.38314e-07
+g=10 log_rms delta_p2.5 recomputed minus extra = 1.82526e-06
+g=10 log_rms delta_p97.5 recomputed minus extra = 3.14806e-08
+g=10 log_rms delta recomputed minus paired = 6.38314e-07
+g=10 log_rms delta_p2.5 recomputed minus paired = 1.82526e-06
+g=10 log_rms delta_p97.5 recomputed minus paired = 3.14806e-08
+g=10 station_onehot delta recomputed minus extra = 6.38314e-07
+g=10 station_onehot delta_p2.5 recomputed minus extra = 6.32321e-07
+g=10 station_onehot delta_p97.5 recomputed minus extra = 6.57981e-08
+g=10 station_onehot delta recomputed minus paired = 6.38314e-07
+g=10 station_onehot delta_p2.5 recomputed minus paired = 6.32321e-07
+g=10 station_onehot delta_p97.5 recomputed minus paired = 6.57981e-08
+g=30 log_rms missing from paired
+g=30 station_onehot missing from paired
+g=60 log_rms missing from paired
+g=60 station_onehot missing from paired
+M2 points match: True
+M2 bounds within 0.002: False
+wording: True
+pdf: True
+Second-set catalogue ids and distances are blank: no catalogue-match table for the 212 clips is in the repo. Stated S1 checks do not cover those fields.
