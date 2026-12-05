@@ -68,12 +68,18 @@ def onehot(stations, cols):
 
 
 def time_design(t_start):
-    t = pd.to_datetime(t_start, utc=True)
+    t = pd.to_datetime(t_start, utc=True, format="ISO8601")
+    if isinstance(t, pd.DatetimeIndex):
+        hour_frac = t.hour + t.minute / 60.0
+        dow_i = t.dayofweek
+    else:
+        hour_frac = t.dt.hour.to_numpy() + t.dt.minute.to_numpy() / 60.0
+        dow_i = t.dt.dayofweek.to_numpy()
     hour = np.column_stack([
-        np.sin(2 * np.pi * (t.dt.hour + t.dt.minute / 60.0) / 24.0),
-        np.cos(2 * np.pi * (t.dt.hour + t.dt.minute / 60.0) / 24.0),
+        np.sin(2 * np.pi * hour_frac / 24.0),
+        np.cos(2 * np.pi * hour_frac / 24.0),
     ])
-    dow = np.eye(7, dtype=np.float64)[t.dt.dayofweek.to_numpy()]
+    dow = np.eye(7, dtype=np.float64)[np.asarray(dow_i, dtype=int)]
     return hour, dow
 
 
@@ -316,13 +322,16 @@ def final_primary(frame, x=None):
         control_test[name] = score
         add_auc_rows(rows, yte, score[te], gte, C.PRIMARY_TAU, name)
         C.log(f"test {name} {C.roc_auc(yte, score[te])}")
-    for other in (chosen, "B1"):
-        diff, lo, hi = C.boot_diff(yte, mean[te], controls[other][te], gte)
-        tag = "best_control" if other == chosen else "B1"
+    paired_targets = [("best_control", chosen), ("B1", "B1")]
+    cached_diff = {}
+    for tag, other in paired_targets:
+        if other not in cached_diff:
+            cached_diff[other] = C.boot_diff(yte, mean[te], controls[other][te], gte)
+        diff, lo, hi = cached_diff[other]
         rows.append(C.row("paired", "difference", "point", diff, tau=3, model=f"M3_minus_{tag}", text=other))
         rows.append(C.row("paired", "difference", "ci_low", lo, tau=3, model=f"M3_minus_{tag}", text=other))
         rows.append(C.row("paired", "difference", "ci_high", hi, tau=3, model=f"M3_minus_{tag}", text=other))
-        C.log(f"paired vs {other} {diff} [{lo}, {hi}]")
+        C.log(f"paired vs {tag} ({other}) {diff} [{lo}, {hi}]")
     c1_auc = int(point is not None and point >= 0.65)
     lo_best = [r for r in rows if r["model"] == "M3_minus_best_control" and r["statistic"] == "ci_low"][0]["value"]
     lo_b1 = [r for r in rows if r["model"] == "M3_minus_B1" and r["statistic"] == "ci_low"][0]["value"]
@@ -626,17 +635,22 @@ def monitor_rows(y, va):
     return np.concatenate([pos, take])
 
 
-def stage_secondary():
-    """Other models and the other values of tau. Skips work that is already cached."""
+def stage_secondary(include_m2=True):
+    """Other models and the other values of tau. Skips work that is already cached.
+    The 120-sample models and the gradient-boosted model run before the 3,000-sample models.
+    """
     if C.past_hard_stop():
         C.manifest_add([C.row("status", "secondary", "not_run", 1, text="hard stop")])
         return
     specs = [
         ("M1", "pos_x120.npy", "X120.dat", C.N120, False, 64, False),
         ("M3", "pos_x120.npy", "X120.dat", C.N120, True, 64, False),
-        ("M2_raw", "pos_x3000.npy", "X3000.dat", C.WIN, False, 32, True),
-        ("M2_z", "pos_x3000.npy", "X3000.dat", C.WIN, True, 32, True),
     ]
+    if include_m2:
+        specs.extend([
+            ("M2_raw", "pos_x3000.npy", "X3000.dat", C.WIN, False, 32, True),
+            ("M2_z", "pos_x3000.npy", "X3000.dat", C.WIN, True, 32, True),
+        ])
     rows = []
     for tau in C.TAUS:
         if C.past_hard_stop():
@@ -712,7 +726,9 @@ def main():
         stage_loso()
         mark_overall()
     elif stage == "secondary":
-        stage_secondary()
+        stage_secondary(include_m2=True)
+    elif stage == "secondary-fast":
+        stage_secondary(include_m2=False)
     elif stage == "eval":
         final_primary(read_table(C.V13 / "frame_tau3.csv"))
     elif stage == "overall":
