@@ -835,22 +835,64 @@ replication,roc_auc,3,M3,northern_chile,n_pos,93.0,
 replication,roc_auc,3,M3,northern_chile,n_groups,91.0,
 replication,roc_auc,3,M3,northern_chile,epoch_mean,7.0,
 replication,roc_auc,3,station_onehot,northern_chile,point,0.507829578631002,
-replication,roc_auc,3,station_onehot,northern_chile,ci_low,0.49401045222668555,
+replication,roc_auc,3,station_onehot,northern_chile,ci_low,0.4940104522266855,
 replication,roc_auc,3,station_onehot,northern_chile,ci_high,0.5221466614094215,
 replication,roc_auc,3,log_rms,northern_chile,point,0.7026407547796888,
 replication,roc_auc,3,log_rms,northern_chile,ci_low,0.6516713639828656,
 replication,roc_auc,3,log_rms,northern_chile,ci_high,0.7581651800937996,
 replication,roc_auc,3,B1,northern_chile,point,0.9198877457174046,
 replication,roc_auc,3,B1,northern_chile,ci_low,0.8852340826317554,
-replication,roc_auc,3,B1,northern_chile,ci_high,0.9498987324203529,
-replication,difference,3,M3_minus_best_control,northern_chile,point,0.032074698664007806,B1
-replication,difference,3,M3_minus_best_control,northern_chile,ci_low,-0.0019119532086382225,B1
-replication,difference,3,M3_minus_best_control,northern_chile,ci_high,0.06777341292922129,B1
-replication,difference,3,M3_minus_B1,northern_chile,point,0.032074698664007806,B1
-replication,difference,3,M3_minus_B1,northern_chile,ci_low,-0.0019119532086382225,B1
-replication,difference,3,M3_minus_B1,northern_chile,ci_high,0.06777341292922129,B1
+replication,roc_auc,3,B1,northern_chile,ci_high,0.9498987324203528,
+replication,difference,3,M3_minus_best_control,northern_chile,point,0.0320746986640078,B1
+replication,difference,3,M3_minus_best_control,northern_chile,ci_low,-0.0019119532086382,B1
+replication,difference,3,M3_minus_best_control,northern_chile,ci_high,0.0677734129292212,B1
+replication,difference,3,M3_minus_B1,northern_chile,point,0.0320746986640078,B1
+replication,difference,3,M3_minus_B1,northern_chile,ci_low,-0.0019119532086382,B1
+replication,difference,3,M3_minus_B1,northern_chile,ci_high,0.0677734129292212,B1
 replication,status,3,M3,northern_chile,not_run,0.0,
 replication,status,3,day_offset,northern_chile,not_run,1.0,no day-offset files on disk
 replication,status,3,placebo,northern_chile,not_run,1.0,not run in this repeat
 replication,status,3,permutation,northern_chile,not_run,1.0,not run in this repeat
 replication,status,3,delay,northern_chile,not_run,1.0,not run in this repeat
+replication,build,3,files,turkey,count,807.0,
+replication,build,3,stalta_drop,turkey,count,60.0,
+replication,build,3,overlap,turkey,count,0.0,
+replication,build,3,no_window,turkey,count,0.0,
+replication,build,3,positive,turkey,count,590.0,
+replication,groups,3,test,turkey,count,81.0,
+replication,positives,3,test,turkey,count,112.0,
+replication,negatives,3,test,turkey,count,10852.0,
+replication,groups,3,train,turkey,count,228.0,
+replication,positives,3,train,turkey,count,354.0,
+replication,negatives,3,train,turkey,count,30842.0,
+replication,groups,3,validation,turkey,count,88.0,
+replication,positives,3,validation,turkey,count,124.0,
+replication,negatives,3,validation,turkey,count,11713.0,
+replication,overlap,3,after_drop,turkey,count,0.0,pairs with an arrival inside the window were dropped
+replication,roc_auc,3,M3,turkey,point,0.9043996169238061,
+replication,roc_auc,3,M3,turkey,ci_low,0.8627487964677295,
+replication,roc_auc,3,M3,turkey,ci_high,0.9370208780301615,
+replication,roc_auc,3,M3,turkey,n,10964.0,
+replication,roc_auc,3,M3,turkey,n_pos,112.0,
+replication,roc_auc,3,M3,turkey,n_groups,81.0,
+replication,roc_auc,3,M3,turkey,epoch_mean,5.0,
+replication,roc_auc,3,station_onehot,turkey,point,0.5031700871465431,
+replication,roc_auc,3,station_onehot,turkey,ci_low,0.4993988115817079,
+replication,roc_auc,3,station_onehot,turkey,ci_high,0.5091405760508054,
+replication,roc_auc,3,log_rms,turkey,point,0.45753662919277555,
+replication,roc_auc,3,log_rms,turkey,ci_low,0.4231037501271463,
+replication,roc_auc,3,log_rms,turkey,ci_high,0.4866652442385757,
+replication,roc_auc,3,B1,turkey,point,0.6983299655099784,
+replication,roc_auc,3,B1,turkey,ci_low,0.6426135912079629,
+replication,roc_auc,3,B1,turkey,ci_high,0.7554130388392647,
+replication,difference,3,M3_minus_best_control,turkey,point,0.20606965141382771,B1
+replication,difference,3,M3_minus_best_control,turkey,ci_low,0.1473606718646596,B1
+replication,difference,3,M3_minus_best_control,turkey,ci_high,0.2608117570381068,B1
+replication,difference,3,M3_minus_B1,turkey,point,0.20606965141382771,B1
+replication,difference,3,M3_minus_B1,turkey,ci_low,0.1473606718646596,B1
+replication,difference,3,M3_minus_B1,turkey,ci_high,0.2608117570381068,B1
+replication,status,3,M3,turkey,not_run,0.0,
+replication,status,3,day_offset,turkey,not_run,1.0,no day-offset files on disk
+replication,status,3,placebo,turkey,not_run,1.0,not run in this repeat
+replication,status,3,permutation,turkey,not_run,1.0,not run in this repeat
+replication,status,3,delay,turkey,not_run,1.0,not run in this repeat

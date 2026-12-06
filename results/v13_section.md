@@ -12,4 +12,4 @@ The alert threshold is fixed on train and validation same-segment negatives at a
 
 The placebo ROC-AUC, from windows ending at least 15 min earlier, is 0.512 (0.500–0.526). Label permutation gives 0.502 (0.484–0.521). Primary ROC-AUC is at least 0.60 in 3 distance bins. Leave-one-station-out ROC-AUC is at least 0.60 for 7 of 7 stations. All four criteria hold. The classifier alerts earlier than STA/LTA at the same false-alarm rate. This is detection after the P arrival. Thresholds were not changed afterwards. Other models and lags are in the tables; a missing entry was not run.
 
-On Northern Chile the same 120-sample model has ROC-AUC 0.952 and the paired difference from B1 is 0.032 (95% interval -0.002 to 0.068). The lower bound is not above 0.03. The Kazakhstan criteria are unchanged.
+On Northern Chile the same 120-sample model has ROC-AUC 0.952 and the paired difference from B1 is 0.032 (95% interval -0.002 to 0.068). The lower bound is not above 0.03. On Turkey the same 120-sample model has ROC-AUC 0.904 and the paired difference from B1 is 0.206 (95% interval 0.147 to 0.261). The Kazakhstan criteria are unchanged.

@@ -175,7 +175,13 @@ Each region uses the multi-region split already stored with its segments. A miss
 | northern_chile | M3 | 0.952 (0.921–0.978) |
 | northern_chile | log_rms | 0.703 (0.652–0.758) |
 | northern_chile | station_onehot | 0.508 (0.494–0.522) |
+| turkey | B1 | 0.698 (0.643–0.755) |
+| turkey | M3 | 0.904 (0.863–0.937) |
+| turkey | log_rms | 0.458 (0.423–0.487) |
+| turkey | station_onehot | 0.503 (0.499–0.509) |
 
 northern_chile, M3_minus_B1 (B1): 0.032 (95% interval -0.002–0.068).
 northern_chile, M3_minus_best_control (B1): 0.032 (95% interval -0.002–0.068).
+turkey, M3_minus_B1 (B1): 0.206 (95% interval 0.147–0.261).
+turkey, M3_minus_best_control (B1): 0.206 (95% interval 0.147–0.261).
 
