@@ -45,7 +45,7 @@ def write_tables(df):
     lines.append("")
     lines.append("| Tau (s) | Model | AUC (95% interval) | Seeds mean | Seed sd |")
     lines.append("| ---: | --- | --- | ---: | ---: |")
-    models = ["M3", "M1", "M2_raw", "M2_z", "M2_GBM", "station_onehot", "log_rms", "hour_of_day", "day_of_week", "B1", "M3_placebo", "M3_permutation"]
+    models = ["M3", "M1", "M2_raw", "M2_z", "M2_GBM", "station_onehot", "log_rms", "hour_of_day", "day_of_week", "B1", "B2_PhaseNet", "B2_EQTransformer", "M3_placebo", "M3_permutation"]
     auc = df[(df.section == "auc") & (df.item == "roc_auc") & (df.statistic == "point") & (df.stratum == "")]
     seen = set()
     for _, r in auc.iterrows():
@@ -81,7 +81,7 @@ def write_tables(df):
     lines.append("")
     lines.append("| Model | Median (s) | Q25 | Q75 | Hit ≤10 s | Hit ≤30 s | Hit ≤60 s | Fraction alerted |")
     lines.append("| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |")
-    for model in ("M3", "B1", "log_rms", "station_onehot", "hour_of_day", "day_of_week"):
+    for model in ("M3", "B1", "B2_PhaseNet", "B2_EQTransformer", "log_rms", "station_onehot", "hour_of_day", "day_of_week"):
         med = get(df, "delay", "alert", "median_s", tau=3, model=model)
         if med is None:
             lines.append(f"| {model} | not run | | | | | | |")
@@ -102,12 +102,17 @@ def write_tables(df):
     else:
         lines.append("")
         lines.append(f"Median of (M3 delay − B1 delay): {dmed:.2f} s (95% interval {dlo:.2f} to {dhi:.2f}).")
+    b2med = get(df, "delay", "paired_difference", "median_s", tau=3, model="M3_minus_B2_PhaseNet")
+    b2lo = get(df, "delay", "paired_difference", "ci_low", tau=3, model="M3_minus_B2_PhaseNet")
+    b2hi = get(df, "delay", "paired_difference", "ci_high", tau=3, model="M3_minus_B2_PhaseNet")
+    if b2med is not None:
+        lines.append(f"Median of (M3 delay − PhaseNet delay): {b2med:.2f} s (95% interval {b2lo:.2f} to {b2hi:.2f}).")
     lines.append("")
     lines.append("## 3.3 False alarms per hour")
     lines.append("")
     lines.append("| Model | Same-segment test | Day-offset test |")
     lines.append("| --- | ---: | ---: |")
-    for model in ("M3", "B1", "log_rms", "station_onehot", "hour_of_day", "day_of_week"):
+    for model in ("M3", "B1", "B2_PhaseNet", "B2_EQTransformer", "log_rms", "station_onehot", "hour_of_day", "day_of_week"):
         a = get(df, "false_alarm", "same_segment", "per_hour", tau=3, model=model)
         b = get(df, "false_alarm", "day_offset", "per_hour", tau=3, model=model)
         lines.append(f"| {model} | {fmt(a)} | {fmt(b)} |")
@@ -352,6 +357,8 @@ The alert threshold is fixed on train and validation same-segment negatives at a
 The placebo ROC-AUC, from windows ending at least 15 min earlier, is {plac}. Label permutation gives {perm}. Primary ROC-AUC is at least 0.60 in {fmt(nbin, 0)} distance bins. Leave-one-station-out ROC-AUC is at least 0.60 for {fmt(nsta, 0)} of 7 stations. {decision} Thresholds were not changed afterwards. Other models and lags are in the tables; a missing entry was not run.
 
 {replication_prose(df)}
+
+{b2_prose(df)}
 """
     path = C.OUT / "v13_section.md"
     path.write_text(prose, encoding="utf-8")
@@ -379,6 +386,31 @@ def replication_prose(df):
     if not bits:
         return "The repeat on another region was not run."
     return " ".join(bits) + " The Kazakhstan criteria are unchanged."
+
+
+def b2_prose(df):
+    point = get(df, "auc", "roc_auc", "point", tau=3, model="B2_PhaseNet")
+    if point is None:
+        return ""
+    diff = get(df, "paired", "difference", "point", tau=3, model="M3_minus_B2_PhaseNet")
+    lo = get(df, "paired", "difference", "ci_low", tau=3, model="M3_minus_B2_PhaseNet")
+    hi = get(df, "paired", "difference", "ci_high", tau=3, model="M3_minus_B2_PhaseNet")
+    med = get(df, "delay", "alert", "median_s", tau=3, model="B2_PhaseNet")
+    h10 = get(df, "delay", "hit_rate", "within_10s", tau=3, model="B2_PhaseNet")
+    h30 = get(df, "delay", "hit_rate", "within_30s", tau=3, model="B2_PhaseNet")
+    h60 = get(df, "delay", "hit_rate", "within_60s", tau=3, model="B2_PhaseNet")
+    version = text_of(df, "software", "seisbench", "version_recorded")
+    weights = text_of(df, "software", "phasenet_weights", "name_recorded")
+    return (
+        f"PhaseNet, SeisBench {version}, weights {weights}, scored on the same tau = 3 s windows, "
+        f"has ROC-AUC {interval(df, 'B2_PhaseNet', '3')}. "
+        f"The paired difference, primary model minus PhaseNet, is {fmt(diff)} "
+        f"(95% interval {fmt(lo)} to {fmt(hi)}). "
+        f"Its median alert time is {fmt(med, 2)} s, with hit rates {fmt(h10)}, {fmt(h30)} and {fmt(h60)} "
+        f"within 10, 30 and 60 s. "
+        f"EQTransformer was not scored: its published weights take 6,000 samples, longer than the 30 s window. "
+        f"The earlier criteria are unchanged."
+    )
 
 
 def forbid(paths):

@@ -22,6 +22,7 @@ Every value is read from `results/v13_manifest.csv`.
 | 2 | M2_z | 0.788 (0.757–0.814) | 0.787 | 0.008 |
 | 2 | M3 | 0.753 (0.730–0.777) | 0.747 | 0.013 |
 | 3 | B1 | 0.574 (0.552–0.597) |  |  |
+| 3 | B2_PhaseNet | 0.848 (0.825–0.869) |  |  |
 | 3 | M1 | 0.590 (0.572–0.609) | 0.584 | 0.012 |
 | 3 | M2_GBM | 0.878 (0.855–0.900) | 0.875 | 0.005 |
 | 3 | M2_raw | 0.848 (0.826–0.869) | 0.797 | 0.069 |
@@ -72,6 +73,7 @@ Paired ROC-AUC difference against the best control and against B1. The best cont
 | 3 | M2_z_minus_B1 (B1) | 0.302 | 0.272–0.330 |
 | 3 | M2_z_minus_best_control (B1) | 0.302 | 0.272–0.330 |
 | 3 | M3_minus_B1 (B1) | 0.266 | 0.238–0.295 |
+| 3 | M3_minus_B2_PhaseNet (B2_PhaseNet) | -0.007 | -0.027–0.012 |
 | 3 | M3_minus_best_control (B1) | 0.266 | 0.238–0.295 |
 | 5 | M1_minus_B1 (B1) | 0.030 | 0.011–0.049 |
 | 5 | M1_minus_best_control (B1) | 0.030 | 0.011–0.049 |
@@ -102,12 +104,15 @@ Delay is the alert time minus the iasp91 P arrival. A pair with no alert is ente
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | M3 | 3.00 | 2.00 | 8.00 | 0.780 | 0.822 | 0.866 | 0.866 |
 | B1 | 60.00 | 11.50 | 60.00 | 0.247 | 0.289 | 0.375 | 0.375 |
+| B2_PhaseNet | 7.00 | 2.00 | 60.00 | 0.534 | 0.563 | 0.573 | 0.573 |
+| B2_EQTransformer | not run | | | | | | |
 | log_rms | 60.00 | 60.00 | 60.00 | 0.021 | 0.021 | 0.021 | 0.021 |
 | station_onehot | 60.00 | 60.00 | 60.00 | 0.199 | 0.199 | 0.199 | 0.199 |
 | hour_of_day | 60.00 | 60.00 | 60.00 | 0.000 | 0.000 | 0.000 | 0.000 |
 | day_of_week | 60.00 | 60.00 | 60.00 | 0.000 | 0.000 | 0.000 | 0.000 |
 
 Median of (M3 delay − B1 delay): -35.00 s (95% interval -41.00 to -26.98).
+Median of (M3 delay − PhaseNet delay): 0.00 s (95% interval -1.00 to 0.00).
 
 ## 3.3 False alarms per hour
 
@@ -115,6 +120,8 @@ Median of (M3 delay − B1 delay): -35.00 s (95% interval -41.00 to -26.98).
 | --- | ---: | ---: |
 | M3 | 0.626 | 0.688 |
 | B1 | 0.712 | not run |
+| B2_PhaseNet | 0.476 | not run |
+| B2_EQTransformer | not run | not run |
 | log_rms | 2.751 | 2.888 |
 | station_onehot | 24.231 | 24.344 |
 | hour_of_day | 1.366 | 0.000 |

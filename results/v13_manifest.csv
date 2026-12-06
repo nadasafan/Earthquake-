@@ -896,3 +896,31 @@ replication,status,3,day_offset,turkey,not_run,1.0,no day-offset files on disk
 replication,status,3,placebo,turkey,not_run,1.0,not run in this repeat
 replication,status,3,permutation,turkey,not_run,1.0,not run in this repeat
 replication,status,3,delay,turkey,not_run,1.0,not run in this repeat
+auc,roc_auc,3,B2_PhaseNet,,point,0.8478504836536758,seisbench 0.10.2; weights instance
+auc,roc_auc,3,B2_PhaseNet,,ci_low,0.8253334582499432,
+auc,roc_auc,3,B2_PhaseNet,,ci_high,0.8691748665958207,
+auc,roc_auc,3,B2_PhaseNet,,n,46890.0,
+auc,roc_auc,3,B2_PhaseNet,,n_pos,522.0,
+auc,roc_auc,3,B2_PhaseNet,,n_groups,165.0,
+paired,difference,3,M3_minus_B2_PhaseNet,,point,-0.007208511319736988,B2_PhaseNet
+paired,difference,3,M3_minus_B2_PhaseNet,,ci_low,-0.026862743317298314,B2_PhaseNet
+paired,difference,3,M3_minus_B2_PhaseNet,,ci_high,0.011814283802719582,B2_PhaseNet
+threshold,per_hour,3,B2_PhaseNet,,score,0.7421446442604065,
+threshold,train_val_hours,3,B2_PhaseNet,,hours,1159.5666666666666,
+threshold,train_val_alarms,3,B2_PhaseNet,,count,1159.0,
+false_alarm,same_segment,3,B2_PhaseNet,,per_hour,0.4761904761904762,
+false_alarm,same_segment,3,B2_PhaseNet,,alarms,184.0,
+false_alarm,same_segment,3,B2_PhaseNet,,hours,386.4,
+delay,alert,3,B2_PhaseNet,,median_s,7.0,
+delay,alert,3,B2_PhaseNet,,q25_s,2.0,
+delay,alert,3,B2_PhaseNet,,q75_s,60.0,
+delay,alert,3,B2_PhaseNet,,fraction,0.5727969348659003,
+delay,hit_rate,3,B2_PhaseNet,,within_10s,0.5344827586206896,
+delay,hit_rate,3,B2_PhaseNet,,within_30s,0.5632183908045977,
+delay,hit_rate,3,B2_PhaseNet,,within_60s,0.5727969348659003,
+delay,paired_difference,3,M3_minus_B2_PhaseNet,,median_s,0.0,
+delay,paired_difference,3,M3_minus_B2_PhaseNet,,ci_low,-1.0,
+delay,paired_difference,3,M3_minus_B2_PhaseNet,,ci_high,0.0,
+status,B2_EQTransformer,,,,not_run,1.0,"published weights take 6000 samples, longer than the 30 s window"
+software,seisbench,,,,version_recorded,1.0,0.10.2
+software,phasenet_weights,,,,name_recorded,1.0,instance
