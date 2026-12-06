@@ -1,8 +1,10 @@
-# SEEPS: Station Effects Encode Pre-onset Scores of a residual dilated network, tested in four regions
+# SEEPS: a self-adapting early earthquake perception system for onset detection from continuous seismic waveforms
 
-Code and saved results for the revised manuscript. The question under test is whether a waveform classifier, trained only on signal that ends before a predicted P arrival, separates events from noise once station identity and amplitude are controlled. The revised result is mixed or underpowered: at the primary lead of 10 s the station-matched scores sit at the chance level.
+The final manuscript is [`SEEPS_final_manuscript.docx`](SEEPS_final_manuscript.docx).
 
-`Earthquake_complete_SEEPS_ORIGINAL_BACKUP.ipynb` is the notebook of the original submission. It is unchanged. Its headline accuracy (0.954), F1 and AUC describe the clip-based protocol, which the revised analysis shows is explained by station amplitude. Those numbers are not the result of the station-matched evaluation.
+The evaluated classifier does not establish forecasting. The clip-based accuracy 0.954, macro-F1 0.948 and ROC-AUC 0.967 are reproduced by a model that sees only the station name. On station-matched windows that end before the P arrival, the score is 0.510 (0.502–0.519), equal to the station-only control. When a 30 s window ends 3 s after the iasp91 P arrival, the z-scored temporal convolutional network reaches ROC-AUC 0.841 (0.818–0.862), against 0.574 for STA/LTA. PhaseNet (SeisBench 0.10.2, weights `instance`) reaches 0.848 (0.825–0.869) on the same windows. This is detection after the P arrival. Every number in that comparison is written in `results/v13_manifest.csv`.
+
+`Earthquake_complete_SEEPS_ORIGINAL_BACKUP.ipynb` is the notebook of the original submission. It is unchanged. Its headline accuracy describes the clip-based protocol.
 
 ## What a reviewer can run
 
@@ -34,8 +36,11 @@ Raw waveforms (`datasete/`, `continuous/`) are not redistributed. Feature matric
 | Arrival-lead curve and STA/LTA trigger inventory | `results/phase3b_v9_curve.py`, `results/phase3b_v9_rest.py` |
 | Region design, fetch, windows, training | `results/phase3b_region.py`, `results/phase3b_region_survey.py`, `results/multiregion_fetch.py`, `results/multiregion_windows.py`, `results/multiregion_train.py` |
 | Paired differences, power, placebo | `results/multiregion_posthoc.py`, `results/multiregion_posthoc_finish.py` |
+| Post-arrival detection at 1, 2, 3, 5 and 10 s | `results/v13_plan.md`, `results/v13_prepare.py`, `results/v13_train.py`, `results/v13_report.py` |
+| PhaseNet baseline on the same 3 s windows | `results/v15_b2.py` |
 | Derived constants (parameter count, receptive field) | `scripts/derive_quantities.py` |
 | Manuscript build | `scripts/build_manuscript.py` |
+| Final manuscript | `SEEPS_final_manuscript.docx` |
 
 ## Figures
 
@@ -62,6 +67,7 @@ Raw waveforms (`datasete/`, `continuous/`) are not redistributed. Feature matric
 | 7 Multi-region funnel | `results/paper_multiregion/table_A_funnel.csv` |
 | 8 Within-region ROC-AUC at 10 s | `results/paper_multiregion/table_B_within_primary.csv` |
 | 9 Evidence summary | assembled in `scripts/strengthen_manuscript.py` from the files above |
+| Post-arrival detection | `results/v13_manifest.csv`, `results/v13_tables.md`, `results/v13_section.md` |
 
 ## Equations
 
@@ -83,4 +89,4 @@ Raw waveforms (`datasete/`, `continuous/`) are not redistributed. Feature matric
 
 ## Analysis plans
 
-The station-matched design and its amendments are commits `ecdfb4d`, `e4b5cf5`, `17d4052` and `76685bb`. The written plans are `results/analysis_plan.md` and `results/analysis_plan_multiregion.md`.
+The station-matched design and its amendments are commits `ecdfb4d`, `e4b5cf5`, `17d4052` and `76685bb`. The post-arrival plan was committed in `885a059` before any model in that analysis was trained. The written plans are `results/analysis_plan.md`, `results/analysis_plan_multiregion.md` and `results/v13_plan.md`.
