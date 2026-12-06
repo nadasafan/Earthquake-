@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "SEEPS: a self-adapting early earthquake perception system for onset detection from continuous seismic waveforms"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Safan
+    given-names: Nada
+    affiliation: "Computer Science Department, Faculty of Computers and Information, Menoufia University, Egypt"
+  - family-names: El-Hady
+    given-names: Gamal F.
+    affiliation: "Computer Science Department, Faculty of Computers and Information, Menoufia University, Egypt"
+  - family-names: Mousa
+    given-names: Hamdy M.
+    affiliation: "Computer Science Department, Faculty of Computers and Information, Menoufia University, Egypt"
+repository-code: "https://github.com/nadasafan/Earthquake-"
+license: MIT
+version: 1.0.0
+keywords:
+  - earthquake
+  - seismic perception
+  - temporal convolutional network
+  - early detection
+  - station-matched evaluation
+abstract: "Code and saved result tables for onset detection from continuous seismic waveforms. The station-matched pre-arrival score matches a station-only control. Separation appears when the window contains the P arrival. Raw waveforms are not included."

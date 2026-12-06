@@ -1,0 +1,1 @@
+The original EWC table is not stored. results/components/CL/cl_metrics.csv is a later clip-protocol check, not that table, so it is not copied into Table 13.

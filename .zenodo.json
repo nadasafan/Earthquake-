@@ -1,0 +1,28 @@
+{
+  "title": "SEEPS: a self-adapting early earthquake perception system for onset detection from continuous seismic waveforms",
+  "description": "<p>Code and saved result tables for SEEPS. The archive is the git tag v1.0.0 of https://github.com/nadasafan/Earthquake- branch main. Raw waveforms, files over 50 MB, credential files, and local caches are not included. Tables are regenerated from the cached result files by scripts/regenerate_release_tables.py. This deposit does not change any reported number.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "earthquake",
+    "seismic perception",
+    "temporal convolutional network",
+    "early detection",
+    "station-matched evaluation"
+  ],
+  "creators": [
+    {
+      "name": "Safan, Nada",
+      "affiliation": "Computer Science Department, Faculty of Computers and Information, Menoufia University, Egypt"
+    },
+    {
+      "name": "El-Hady, Gamal F.",
+      "affiliation": "Computer Science Department, Faculty of Computers and Information, Menoufia University, Egypt"
+    },
+    {
+      "name": "Mousa, Hamdy M.",
+      "affiliation": "Computer Science Department, Faculty of Computers and Information, Menoufia University, Egypt"
+    }
+  ]
+}

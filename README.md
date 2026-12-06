@@ -87,6 +87,67 @@ Raw waveforms (`datasete/`, `continuous/`) are not redistributed. Feature matric
 | (15)–(16) Binormal power model | `power` in `results/phase3b_build.py`; `min_detectable_auc` in `results/multiregion_posthoc.py` |
 | (17) STA/LTA detection fraction and trigger rate | `results/phase3b_v9_rest.py`, `scripts/fig_stalta.py` |
 
+## Release check
+
+From the repository root:
+
+```bash
+python scripts/regenerate_release_tables.py
+python scripts/fetch_iris.py
+```
+
+`scripts/regenerate_release_tables.py` reprints Tables 1–14 and Supplementary Tables S1–S3 from the cached result files. It does not train and it does not change `results/numbers_used.csv` or `results/v13_manifest.csv`. The comparison is written to `results/release_tables/comparison.txt`.
+
+Supplementary Table S2, `results/S2_event_station.csv`, has one row per event–station pair. `n_positive_windows_per_g` uses the form `lead:count`, with leads separated by `|`. A cell `0:1|10:1|30:1|60:1` means one positive window at each lead g of 0, 10, 30 and 60 seconds. `n_same_segment_negative_windows` is the count of negative windows taken from the same segment. `n_day_offset_negative_windows` is the count of negative windows taken from the same station at the same hour on other days.
+
+## Tables 1–14 and S1–S3
+
+| Table | Command | Inputs | What the command does |
+| --- | --- | --- | --- |
+| 1 Deep-learning backbone comparison | cannot be regenerated | none saved | The original TCN / GRU / Transformer comparison is not in a result file. |
+| 2 Backbone architecture | cannot be regenerated | `results/paper_derived_quantities.json` has only the revised TCN count | The original configuration table is not saved. |
+| 3 Station-matched construction | `python scripts/regenerate_release_tables.py` | `results/phase3b_catalogue_excluded.csv`, `results/phase3b_pair_losses.csv` | Reprints the cached exclusion rows. The rows were built by `python results/phase3b_build.py`, which also downloads waveforms and is not the release command. |
+| 4 Quantitative performance summary | cannot be regenerated | none saved | The original classification report is not in a result file. |
+| 5 Temporal generalization report | cannot be regenerated | none saved | The original 8,640-window report is not in a result file. |
+| 6 Clip-based ROC-AUC | `python scripts/regenerate_release_tables.py` | `results/phase1e_model_auc.csv` | Reprints the cache. It was written by `python results/phase1e_controls.py`, which reads the local feature matrices. |
+| 7 Positive rate and RMS by station | `python scripts/regenerate_release_tables.py` | `results/phase1e_station_rates.csv` | Reprints the cache from `python results/phase1e_controls.py`. |
+| 8 Station-balanced ROC-AUC | `python scripts/regenerate_release_tables.py` | `results/phase1e_station_balanced.csv` | Reprints the cache from `python results/phase1e_null_and_balance.py`. |
+| 9 Station-matched ROC-AUC by lead g | `python scripts/regenerate_release_tables.py` | `results/phase3b_model_summary.csv` | Reprints the cache from `python results/phase3b_train.py`. |
+| 10 Post-arrival ROC-AUC by tau | `python scripts/regenerate_release_tables.py` | `results/v13_manifest.csv` | Copies rows with `section=auc`, including PhaseNet. Written by `python results/v13_report.py` and `python results/v15_b2.py`. |
+| 11 Alerts within 60 s and false alarms | `python scripts/regenerate_release_tables.py` | `results/v13_manifest.csv` | Copies `delay`, `false_alarm` and `threshold` rows. |
+| 12 Capability comparison | cannot be regenerated | none | Qualitative table, no numeric source file. |
+| 13 Continual learning (original EWC) | cannot be regenerated | `results/components/CL/cl_metrics.csv` is a different later check | The original two-task EWC table is not saved. |
+| 14 Alert policy versus fixed threshold | cannot be regenerated | `results/components/R/run2/policy_costs.csv` is a different later check | The original table is not saved. |
+| S1 Clusters | `python scripts/regenerate_release_tables.py` | `results_v14/S1_clusters.csv` | Rewrites `start_utc` and `end_utc` to ISO 8601 with `T` and writes `results/S1_clusters.csv` and `.xlsx`. Built by `python results_v14/export_v14.py`. |
+| S2 Event–station | `python scripts/regenerate_release_tables.py` | `results_v14/S2_event_station.csv` | Copies the csv and xlsx. Same export script. |
+| S3 STA/LTA bins | `python scripts/regenerate_release_tables.py` | `results_v14/S3_stalta_bins.csv` | Copies the csv and xlsx. Same export script. |
+
+## Experiments that cannot be re-run from this package
+
+The original-paper EWC run, the operating point chosen on the test probabilities, and the original occlusion attribution cannot be re-run from this package. Their waveform inputs are not in the repository, and their result tables were not saved as separate files. `SEEPS_Complete.ipynb` still contains the original EWC and alert-policy classes. Running that notebook downloads nothing by itself and does not reproduce Tables 13 or 14, because the trained weights and the clip waveforms are absent.
+
+The clip-based protocol can be audited from the saved tables above. Re-fitting it requires `results/phase1e_Xraw.npy` and `results/phase1e_Xz.npy` on the machine that holds them. Those feature matrices are local caches. The command, if the matrices are present, is `python results/phase1e_controls.py` from `results/`.
+
+Several analysis scripts contain the absolute checkout path `D:\SEEPS`. The two release commands above use the repository directory that contains the script.
+
+## Where the models and checks are
+
+There is no `src/` package. The code is in `results/` and `scripts/`.
+
+| Piece | File |
+| --- | --- |
+| M1, M2-TCN, M3, station, log-RMS, hour, weekday | `results/phase3b_train.py` |
+| M2-GBM | `results/phase3b_train.py` |
+| B1, STA/LTA max ratio, same-segment and day-offset negatives, g windows, 10 min embargo, iasp91 P time | `results/phase3b_build.py` |
+| tau windows and the post-arrival split | `results/v13_prepare.py`, `results/v13_train.py` |
+| Group bootstrap, paired differences, placebo, permutation, power, leave-one-station-out, distance, magnitude and station strata | `results/v13_train.py`, `results/v13_report.py`, `results/multiregion_posthoc.py` |
+| Detection delay and the 1/hour false-alarm threshold | `results/v13_report.py` |
+| B2 PhaseNet, SeisBench 0.10.2, weights `instance` | `results/v15_b2.py` |
+| Chile, Anza and Turkey at g = 10 s | `results/phase3b_region.py`, `results/multiregion_fetch.py`, `results/multiregion_windows.py`, `results/multiregion_train.py` |
+| Chile and Turkey at tau = 3 s | `results/v13_chile.py` |
+| Clip-based cluster bootstrap, station-only and log-RMS baselines, balanced subsamples | `results/phase1e_controls.py`, `results/phase1e_null_and_balance.py` |
+| IRIS request manifest, no credentials and no download | `python scripts/fetch_iris.py` reads `results/multiregion_fetch_manifest.csv` and `results/phase3b_pairs.csv` |
+
 ## Analysis plans
 
-The station-matched design and its amendments are commits `ecdfb4d`, `e4b5cf5`, `17d4052` and `76685bb`. The post-arrival plan was committed in `885a059` before any model in that analysis was trained. The written plans are `results/analysis_plan.md`, `results/analysis_plan_multiregion.md` and `results/v13_plan.md`.
+The station-matched design and its amendments are commits `ecdfb4d`, `e4b5cf5`, `17d4052` and `76685bb`. The post-arrival plan was committed in `885a059` before any model in that analysis was trained. Copies of those locked texts are `docs/plan_ecdfb4d.md`, `docs/plan_e4b5cf5.md`, `docs/plan_multiregion_17d4052.md`, `docs/plan_multiregion_76685bb.md` and `docs/plan_v13_885a059.md`. The v14 and v15 release plans are `docs/plan_v14.md` and `docs/plan_v15.md`.

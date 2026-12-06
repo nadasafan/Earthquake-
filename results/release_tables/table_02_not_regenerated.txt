@@ -1,0 +1,1 @@
+No saved result file holds the original backbone configuration table. results/paper_derived_quantities.json has the revised TCN parameter count only.

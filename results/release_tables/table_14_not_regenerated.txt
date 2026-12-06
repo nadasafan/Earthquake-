@@ -1,0 +1,1 @@
+The original reinforcement-learning versus fixed-threshold table is not stored. results/components/R/run2/policy_costs.csv is a later component test, not that table.
