@@ -165,3 +165,17 @@ Overall: positive.
 - c4_loso_ge_5: 1
 - distance bins at or above 0.60: 3
 - stations at or above 0.60 under leave-one-station-out: 7
+## Other regions, tau = 3 s
+
+Each region uses the multi-region split already stored with its segments. A missing row was not run.
+
+| Region | Model | AUC (95% interval) |
+| --- | --- | --- |
+| northern_chile | B1 | 0.920 (0.885–0.950) |
+| northern_chile | M3 | 0.952 (0.921–0.978) |
+| northern_chile | log_rms | 0.703 (0.652–0.758) |
+| northern_chile | station_onehot | 0.508 (0.494–0.522) |
+
+northern_chile, M3_minus_B1 (B1): 0.032 (95% interval -0.002–0.068).
+northern_chile, M3_minus_best_control (B1): 0.032 (95% interval -0.002–0.068).
+

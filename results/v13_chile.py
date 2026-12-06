@@ -4,6 +4,7 @@ No waveform request. The group split is the one stored with those pairs.
 Test rows are scored only after the control choice and the epochs are fixed.
 """
 import json
+import sys
 import time
 
 import numpy as np
@@ -15,8 +16,14 @@ import v13_common as C
 import v13_train as T
 from v13_prepare import GRID120, GRID3000, arrival_index, index_of, load_trace, others_inside
 
+SPECS = {
+    "northern_chile": ("multiregion_pairs_northern_chile.csv", "chile", "M3_chile_tau3"),
+    "turkey": ("multiregion_pairs_turkey.csv", "turkey", "M3_turkey_tau3"),
+}
 REGION = "northern_chile"
-CACHE = C.V13 / "chile"
+PAIRS_NAME = SPECS[REGION][0]
+CACHE = C.V13 / SPECS[REGION][1]
+TAG = SPECS[REGION][2]
 TAU = 3
 NSTA, NLTA = 500, 10000
 TRIG_ON, TRIG_OFF = 1.5, 0.5
@@ -31,7 +38,7 @@ def utc(value):
 
 def trigger_times(tr, x):
     if len(x) < NLTA + NSTA:
-        return []
+        return [], None
     cft = classic_sta_lta(x, NSTA, NLTA)
     on = trigger_onset(cft, TRIG_ON, TRIG_OFF)
     t0 = pd.Timestamp(tr.stats.starttime.datetime, tz="UTC")
@@ -54,12 +61,12 @@ def build():
     if frame_path.exists() and wave_path.exists() and done_path.exists():
         C.log("chile frame cached")
         return pd.read_csv(frame_path, low_memory=False), np.load(wave_path, mmap_mode="r")
-    pairs = pd.read_csv(C.OUT / "multiregion_pairs_northern_chile.csv")
+    pairs = pd.read_csv(C.OUT / PAIRS_NAME)
     manifest = pd.read_csv(C.OUT / "multiregion_fetch_manifest.csv")
     ok = manifest[(manifest.region == REGION) & (manifest.status == "ok")][["pair_id", "path"]]
     pairs = pairs.merge(ok, on="pair_id", how="inner")
     pairs = pairs[pairs.split.isin(["train", "validation", "test"])].copy()
-    arr = arrival_index(C.OUT / "multiregion_pairs_northern_chile.csv")
+    arr = arrival_index(C.OUT / PAIRS_NAME)
     rows = []
     waves = []
     counts = {"files": 0, "stalta_drop": 0, "overlap": 0, "no_window": 0, "positive": 0}
@@ -200,7 +207,7 @@ def add_rep(rows, section_item, statistic, value, model="", text=""):
 def score_model(frame, wave, chosen, control_scores):
     y = frame["label"].to_numpy().astype(np.int64)
     tr, va, te = T.split_idx(frame)
-    tag = "M3_chile_tau3"
+    tag = TAG
     ok = T.train_seeds(wave, y, tr, va, tag, True, 64, monitor=False)
     rows = []
     if not ok:
@@ -253,13 +260,19 @@ def inventory_rows(frame):
         add_rep(rows, "groups", "count", int(g.group_id.nunique()), model=split)
         add_rep(rows, "positives", "count", int((g.label == 1).sum()), model=split)
         add_rep(rows, "negatives", "count", int((g.label == 0).sum()), model=split)
-    pos = frame[frame.label == 1]
     add_rep(rows, "overlap", "count", 0, model="after_drop", text="pairs with an arrival inside the window were dropped")
     C.manifest_add(rows)
     C.log(f"chile inventory positives {int((frame.label==1).sum())} rows {len(frame)}")
 
 
 def main():
+    global REGION, PAIRS_NAME, CACHE, TAG
+    name = sys.argv[1] if len(sys.argv) > 1 else "northern_chile"
+    if name not in SPECS:
+        raise SystemExit(f"unknown region {name}")
+    REGION = name
+    PAIRS_NAME, folder, TAG = SPECS[name]
+    CACHE = C.V13 / folder
     if C.past_hard_stop():
         C.manifest_add([C.row("replication", "status", "not_run", 1, tau=TAU, model="M3", stratum=REGION, text="hard stop")])
         return

@@ -152,34 +152,33 @@ def write_tables(df):
     nsta = get(df, "criterion", "c4_loso_stations", "count", tau=3)
     lines.append(f"- distance bins at or above 0.60: {fmt(nbin, 0)}")
     lines.append(f"- stations at or above 0.60 under leave-one-station-out: {fmt(nsta, 0)}")
-    lines.append("## Chile repeat, tau = 3 s")
+    lines.append("## Other regions, tau = 3 s")
     lines.append("")
-    lines.append("Northern Chile uses the multi-region split already stored with those segments. A missing row was not run.")
+    lines.append("Each region uses the multi-region split already stored with its segments. A missing row was not run.")
     lines.append("")
-    lines.append("| Model | AUC (95% interval) |")
-    lines.append("| --- | --- |")
-    rep = df[(df.section == "replication") & (df.stratum == "northern_chile") & (df.item == "roc_auc") & (df.statistic == "point")]
+    lines.append("| Region | Model | AUC (95% interval) |")
+    lines.append("| --- | --- | --- |")
+    rep = df[(df.section == "replication") & (df.item == "roc_auc") & (df.statistic == "point")]
     if len(rep) == 0:
-        lines.append("| not run | |")
+        lines.append("| not run | | |")
     else:
-        for _, r in rep.sort_values("model").iterrows():
-            lo = get(df, "replication", "roc_auc", "ci_low", tau=3, model=r.model, stratum="northern_chile")
-            hi = get(df, "replication", "roc_auc", "ci_high", tau=3, model=r.model, stratum="northern_chile")
+        for _, r in rep.sort_values(["stratum", "model"]).iterrows():
+            lo = get(df, "replication", "roc_auc", "ci_low", tau=3, model=r.model, stratum=r.stratum)
+            hi = get(df, "replication", "roc_auc", "ci_high", tau=3, model=r.model, stratum=r.stratum)
             if lo is None:
-                lines.append(f"| {r.model} | {float(r.value):.3f} |")
+                lines.append(f"| {r.stratum} | {r.model} | {float(r.value):.3f} |")
             else:
-                lines.append(f"| {r.model} | {float(r.value):.3f} ({lo:.3f}–{hi:.3f}) |")
+                lines.append(f"| {r.stratum} | {r.model} | {float(r.value):.3f} ({lo:.3f}–{hi:.3f}) |")
     lines.append("")
-    for tag in ("best_control", "B1"):
-        model = f"M3_minus_{tag}"
-        point = get(df, "replication", "difference", "point", tau=3, model=model, stratum="northern_chile")
-        lo = get(df, "replication", "difference", "ci_low", tau=3, model=model, stratum="northern_chile")
-        hi = get(df, "replication", "difference", "ci_high", tau=3, model=model, stratum="northern_chile")
-        who = text_of(df, "replication", "difference", "point", tau=3, model=model, stratum="northern_chile")
-        if point is None:
-            lines.append(f"Chile paired difference, M3 minus {tag}: not run.")
-        else:
-            lines.append(f"Chile paired difference, M3 minus {tag} ({who}): {point:.3f} (95% interval {lo:.3f}–{hi:.3f}).")
+    diffs = df[(df.section == "replication") & (df.item == "difference") & (df.statistic == "point")]
+    if len(diffs) == 0:
+        lines.append("Paired difference on another region: not run.")
+    else:
+        for _, r in diffs.sort_values(["stratum", "model"]).iterrows():
+            lo = get(df, "replication", "difference", "ci_low", tau=3, model=r.model, stratum=r.stratum)
+            hi = get(df, "replication", "difference", "ci_high", tau=3, model=r.model, stratum=r.stratum)
+            who = text_of(df, "replication", "difference", "point", tau=3, model=r.model, stratum=r.stratum)
+            lines.append(f"{r.stratum}, {r.model} ({who}): {float(r.value):.3f} (95% interval {lo:.3f}–{hi:.3f}).")
     lines.append("")
     path = C.OUT / "v13_tables.md"
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -351,12 +350,35 @@ Test ROC-AUC is {auc_m3} for the primary model, {auc_sta} for the station contro
 The alert threshold is fixed on train and validation same-segment negatives at a rate of at most one false alarm per hour. Test groups are not used. A 30 s window then steps by 1 s, ending from 10 s before the iasp91 P arrival to 60 s after it. The alert time is the end of the first window above the threshold. A pair that never crosses it counts as +60 s in the median and is not a hit. The primary median delay is {fmt(med_m, 2)} s (quarter {fmt(q1_m, 2)}, three-quarter {fmt(q3_m, 2)}). The STA/LTA median is {fmt(med_b, 2)} s (quarter {fmt(q1_b, 2)}, three-quarter {fmt(q3_b, 2)}). The median paired difference is {fmt(dmed, 2)} s (95% interval {fmt(dlo, 2)} to {fmt(dhi, 2)}). Hit rates within 10, 30 and 60 s are {fmt(h10)}, {fmt(h30)} and {fmt(h60)} for the primary model and {fmt(hb10)}, {fmt(hb30)} and {fmt(hb60)} for STA/LTA. Test false alarms per hour are {fmt(far_m)} (primary, same segment), {fmt(far_b)} (STA/LTA, same segment) and {fmt(far_md)} (primary, day offset). The STA/LTA day-offset rate was not run: those files are 34 s long and lack the 100 s long-term average.
 
 The placebo ROC-AUC, from windows ending at least 15 min earlier, is {plac}. Label permutation gives {perm}. Primary ROC-AUC is at least 0.60 in {fmt(nbin, 0)} distance bins. Leave-one-station-out ROC-AUC is at least 0.60 for {fmt(nsta, 0)} of 7 stations. {decision} Thresholds were not changed afterwards. Other models and lags are in the tables; a missing entry was not run.
+
+{replication_prose(df)}
 """
     path = C.OUT / "v13_section.md"
     path.write_text(prose, encoding="utf-8")
     words = len(prose.split())
     C.log(f"section words {words}")
     return path, words
+
+
+def replication_prose(df):
+    names = {"northern_chile": "Northern Chile", "turkey": "Turkey"}
+    bits = []
+    rep = df[(df.section == "replication") & (df.item == "roc_auc") & (df.statistic == "point") & (df.model == "M3")]
+    for _, r in rep.sort_values("stratum").iterrows():
+        label = names.get(r.stratum, r.stratum)
+        diff = get(df, "replication", "difference", "point", tau=3, model="M3_minus_B1", stratum=r.stratum)
+        lo = get(df, "replication", "difference", "ci_low", tau=3, model="M3_minus_B1", stratum=r.stratum)
+        hi = get(df, "replication", "difference", "ci_high", tau=3, model="M3_minus_B1", stratum=r.stratum)
+        sentence = (
+            f"On {label} the same 120-sample model has ROC-AUC {float(r.value):.3f} "
+            f"and the paired difference from B1 is {fmt(diff)} (95% interval {fmt(lo)} to {fmt(hi)})."
+        )
+        if lo is None or not (lo > 0.03):
+            sentence += " The lower bound is not above 0.03."
+        bits.append(sentence)
+    if not bits:
+        return "The repeat on another region was not run."
+    return " ".join(bits) + " The Kazakhstan criteria are unchanged."
 
 
 def forbid(paths):
