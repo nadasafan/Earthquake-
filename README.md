@@ -87,6 +87,33 @@ Raw waveforms (`datasete/`, `continuous/`) are not redistributed. Feature matric
 | (15)–(16) Binormal power model | `power` in `results/phase3b_build.py`; `min_detectable_auc` in `results/multiregion_posthoc.py` |
 | (17) STA/LTA detection fraction and trigger rate | `results/phase3b_v9_rest.py`, `scripts/fig_stalta.py` |
 
+## Original paper tables
+
+These rows are the cells in `Earthquake__ORIGINAL.ipynb` that produced the original-paper tables. The same notebook is also stored as `Earthquake_complete_SEEPS_ORIGINAL_BACKUP.ipynb` and `result/Earthquake_complete_SEEPS.ipynb`. The saved output is the text stored in the notebook cell, unless a file is named. Table 12 has no code.
+
+| Paper item | Notebook cell | Saved output |
+| --- | --- | --- |
+| Table 1 Deep-learning backbone comparison | cell 98 | printed comparison in the cell output |
+| Table 2 Backbone architecture | cell 62, the 16/32/64 TCN with kernel 7 and dilations 1, 2 and 4 | the class definition; the cell has no printed table |
+| Table 4 Quantitative performance summary | cell 66 | printed classification report in the cell output |
+| Table 5 Temporal generalization | cell 91 | printed classification report in the cell output |
+| Table 12 Capability comparison | no code | prose in `SEEPS_final_manuscript.docx` |
+| Table 13 Continual learning, EWC versus naive fine-tuning | cell 108 | printed table in the cell output |
+| Table 14 Alert policy versus fixed threshold | cell 110 | printed table in the cell output; figure `results/figures_original/fig_rl_policy.png` |
+| Occlusion attribution | cell 89 defines `occlusion_saliency`; cell 112 is the run that was saved | printed ablation table; `results/figures_original/fig_scm_attribution.png` and `fig_scm_attribution_v2.png` |
+| 935-clip pipeline | cells 1, 30, 31 and 55 for STA/LTA labelling and the RMS gate; `results/phase0_local_audit.py` for the 127/17 cluster split | `train_events.csv`, copied from `results/phase0_stalta_event_index.csv` |
+| TCN 16/32/64, dilations 1/2/4 | cell 62, and `results/phase1e_controls.py` | class definition in the notebook; later scores in `results/phase1e_model_auc.csv` |
+
+## How to re-create the clip folders
+
+`D:\SEEPS\train` and `D:\SEEPS\test` are those two folders when this repository is checked out at `D:\SEEPS`. They are not stored in git. `data/clips_manifest.csv` lists the 935 training clips and the 212 test clips, with the file name, station, start and end times, sha256, and the IRIS dataselect parameters. From the repository root:
+
+```bash
+python scripts/fetch_iris.py --clips
+```
+
+The command reads `data/clips_manifest.csv` and writes each file under `train/` or `test/`. A file already present with the listed sha256 is left unchanged. It uses no credentials. The plain command `python scripts/fetch_iris.py`, without `--clips`, only rewrites `results/iris_request_manifest.csv` and does not download the clips.
+
 ## Release check
 
 From the repository root:
