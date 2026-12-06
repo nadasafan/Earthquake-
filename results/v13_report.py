@@ -152,6 +152,35 @@ def write_tables(df):
     nsta = get(df, "criterion", "c4_loso_stations", "count", tau=3)
     lines.append(f"- distance bins at or above 0.60: {fmt(nbin, 0)}")
     lines.append(f"- stations at or above 0.60 under leave-one-station-out: {fmt(nsta, 0)}")
+    lines.append("## Chile repeat, tau = 3 s")
+    lines.append("")
+    lines.append("Northern Chile uses the multi-region split already stored with those segments. A missing row was not run.")
+    lines.append("")
+    lines.append("| Model | AUC (95% interval) |")
+    lines.append("| --- | --- |")
+    rep = df[(df.section == "replication") & (df.stratum == "northern_chile") & (df.item == "roc_auc") & (df.statistic == "point")]
+    if len(rep) == 0:
+        lines.append("| not run | |")
+    else:
+        for _, r in rep.sort_values("model").iterrows():
+            lo = get(df, "replication", "roc_auc", "ci_low", tau=3, model=r.model, stratum="northern_chile")
+            hi = get(df, "replication", "roc_auc", "ci_high", tau=3, model=r.model, stratum="northern_chile")
+            if lo is None:
+                lines.append(f"| {r.model} | {float(r.value):.3f} |")
+            else:
+                lines.append(f"| {r.model} | {float(r.value):.3f} ({lo:.3f}–{hi:.3f}) |")
+    lines.append("")
+    for tag in ("best_control", "B1"):
+        model = f"M3_minus_{tag}"
+        point = get(df, "replication", "difference", "point", tau=3, model=model, stratum="northern_chile")
+        lo = get(df, "replication", "difference", "ci_low", tau=3, model=model, stratum="northern_chile")
+        hi = get(df, "replication", "difference", "ci_high", tau=3, model=model, stratum="northern_chile")
+        who = text_of(df, "replication", "difference", "point", tau=3, model=model, stratum="northern_chile")
+        if point is None:
+            lines.append(f"Chile paired difference, M3 minus {tag}: not run.")
+        else:
+            lines.append(f"Chile paired difference, M3 minus {tag} ({who}): {point:.3f} (95% interval {lo:.3f}–{hi:.3f}).")
+    lines.append("")
     path = C.OUT / "v13_tables.md"
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return path
