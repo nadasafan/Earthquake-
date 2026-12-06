@@ -712,7 +712,80 @@ def stage_secondary(include_m2=True):
             stacked = np.vstack(gbm_scores)
             mean = stacked.mean(axis=0)
             eval_frame(frame, mean, stacked, [0] * len(C.SEEDS), "M2_GBM", tau, rows, strata=False)
-    rows.append(C.row("status", "secondary", "not_run", 0))
+    stopped = C.past_hard_stop()
+    rows.append(C.row("status", "secondary", "not_run", 1 if stopped else 0, text="hard stop" if stopped else ""))
+    C.manifest_add(rows)
+
+
+def gbm_mean(tau, n_rows):
+    parts = []
+    for seed in C.SEEDS:
+        path = SCORES / f"GBM_tau{tau}_seed{seed}.npy"
+        if not path.exists():
+            return None
+        parts.append(np.load(path))
+    stacked = np.vstack(parts)
+    if stacked.shape[1] != n_rows:
+        return None
+    return stacked.mean(axis=0)
+
+
+def stage_paired():
+    """Paired ROC-AUC differences on saved scores. No training and no new threshold."""
+    if not (C.V13 / "best_control.json").exists():
+        raise SystemExit("best control was not locked")
+    chosen = json.loads((C.V13 / "best_control.json").read_text(encoding="utf-8"))["chosen"]
+    if chosen != "B1":
+        raise SystemExit(f"paired stage expects the locked control B1, found {chosen}")
+    df = C.read_manifest()
+    rows = []
+    for tau in C.TAUS:
+        path = C.V13 / f"frame_tau{tau}.csv"
+        if not path.exists():
+            continue
+        frame = read_table(path)
+        _tr, _va, te = split_idx(frame)
+        y = frame["label"].to_numpy().astype(int)
+        groups = frame["group_id"].to_numpy()
+        b1 = frame["b1"].to_numpy(dtype=float)
+        names = {
+            "M1": SCORES / f"M1_tau{tau}_mean.npy",
+            "M3": SCORES / f"M3_tau{tau}_mean.npy",
+            "M2_raw": SCORES / f"M2_raw_tau{tau}_mean.npy",
+            "M2_z": SCORES / f"M2_z_tau{tau}_mean.npy",
+        }
+        for model, score_path in names.items():
+            if C.lookup(df, "paired", "difference", "point", tau=tau, model=f"{model}_minus_B1") is not None:
+                C.log(f"paired {model} tau {tau} cached")
+                continue
+            if not score_path.exists():
+                rows.append(C.row("status", f"paired_{model}", "not_run", 1, tau=tau, text="score missing"))
+                continue
+            mean = np.load(score_path)
+            if len(mean) != len(frame):
+                rows.append(C.row("status", f"paired_{model}", "not_run", 1, tau=tau, text="length mismatch"))
+                continue
+            diff, lo, hi = C.boot_diff(y[te], mean[te], b1[te], groups[te])
+            for tag in ("best_control", "B1"):
+                rows.append(C.row("paired", "difference", "point", diff, tau=tau, model=f"{model}_minus_{tag}", text=chosen))
+                rows.append(C.row("paired", "difference", "ci_low", lo, tau=tau, model=f"{model}_minus_{tag}", text=chosen))
+                rows.append(C.row("paired", "difference", "ci_high", hi, tau=tau, model=f"{model}_minus_{tag}", text=chosen))
+            C.log(f"paired {model} tau {tau} {diff} [{lo}, {hi}]")
+        model = "M2_GBM"
+        if C.lookup(df, "paired", "difference", "point", tau=tau, model=f"{model}_minus_B1") is not None:
+            C.log(f"paired {model} tau {tau} cached")
+            continue
+        mean = gbm_mean(tau, len(frame))
+        if mean is None:
+            rows.append(C.row("status", f"paired_{model}", "not_run", 1, tau=tau, text="score missing"))
+            continue
+        diff, lo, hi = C.boot_diff(y[te], mean[te], b1[te], groups[te])
+        for tag in ("best_control", "B1"):
+            rows.append(C.row("paired", "difference", "point", diff, tau=tau, model=f"{model}_minus_{tag}", text=chosen))
+            rows.append(C.row("paired", "difference", "ci_low", lo, tau=tau, model=f"{model}_minus_{tag}", text=chosen))
+            rows.append(C.row("paired", "difference", "ci_high", hi, tau=tau, model=f"{model}_minus_{tag}", text=chosen))
+        C.log(f"paired {model} tau {tau} {diff} [{lo}, {hi}]")
+    rows.append(C.row("status", "B2", "not_run", 1, text="seisbench not installed"))
     C.manifest_add(rows)
 
 
@@ -729,6 +802,8 @@ def main():
         stage_secondary(include_m2=True)
     elif stage == "secondary-fast":
         stage_secondary(include_m2=False)
+    elif stage == "paired":
+        stage_paired()
     elif stage == "eval":
         final_primary(read_table(C.V13 / "frame_tau3.csv"))
     elif stage == "overall":

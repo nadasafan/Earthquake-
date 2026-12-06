@@ -59,20 +59,21 @@ def write_tables(df):
         sd_s = "" if sd is None else f"{sd:.3f}"
         lines.append(f"| {tau} | {model} | {interval(df, model, tau)} | {extra} | {sd_s} |")
     lines.append("")
-    lines.append("Paired difference, tau = 3 s.")
+    lines.append("Paired ROC-AUC difference against the best control and against B1. The best control was locked on the validation groups at tau = 3 s.")
     lines.append("")
-    lines.append("| Comparison | Difference | 95% interval |")
-    lines.append("| --- | ---: | --- |")
-    for tag in ("best_control", "B1"):
-        model = f"M3_minus_{tag}"
-        point = get(df, "paired", "difference", "point", tau=3, model=model)
-        lo = get(df, "paired", "difference", "ci_low", tau=3, model=model)
-        hi = get(df, "paired", "difference", "ci_high", tau=3, model=model)
-        who = text_of(df, "paired", "difference", "point", tau=3, model=model)
-        if point is None:
-            lines.append(f"| M3 minus {tag} | not run | |")
-        else:
-            lines.append(f"| M3 minus {tag} ({who}) | {point:.3f} | {lo:.3f}–{hi:.3f} |")
+    lines.append("| Tau (s) | Comparison | Difference | 95% interval |")
+    lines.append("| ---: | --- | ---: | --- |")
+    paired = df[(df.section == "paired") & (df.item == "difference") & (df.statistic == "point")].copy()
+    if len(paired):
+        paired["tau_n"] = pd.to_numeric(paired.tau_s, errors="coerce")
+        paired = paired.sort_values(["tau_n", "model"])
+        for _, r in paired.iterrows():
+            lo = get(df, "paired", "difference", "ci_low", tau=r.tau_s, model=r.model)
+            hi = get(df, "paired", "difference", "ci_high", tau=r.tau_s, model=r.model)
+            who = text_of(df, "paired", "difference", "point", tau=r.tau_s, model=r.model)
+            lines.append(f"| {r.tau_s} | {r.model} ({who}) | {float(r.value):.3f} | {lo:.3f}–{hi:.3f} |")
+    else:
+        lines.append("| | not run | | |")
     lines.append("")
     lines.append("## 3.2 Alert time")
     lines.append("")
