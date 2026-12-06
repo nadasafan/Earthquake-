@@ -101,7 +101,7 @@ These rows are the cells in `Earthquake__ORIGINAL.ipynb` that produced the origi
 | Table 13 Continual learning, EWC versus naive fine-tuning | cell 108 | printed table in the cell output |
 | Table 14 Alert policy versus fixed threshold | cell 110 | printed table in the cell output; figure `results/figures_original/fig_rl_policy.png` |
 | Occlusion attribution | cell 89 defines `occlusion_saliency`; cell 112 is the run that was saved | printed ablation table; `results/figures_original/fig_scm_attribution.png` and `fig_scm_attribution_v2.png` |
-| 935-clip pipeline | cells 1, 30, 31 and 55 for STA/LTA labelling and the RMS gate; `results/phase0_local_audit.py` for the 127/17 cluster split | `train_events.csv`, copied from `results/phase0_stalta_event_index.csv` |
+| 935-clip pipeline | cells 1, 30, 31 and 55 for STA/LTA labelling and the RMS gate; `results/phase0_local_audit.py` for the 127/17 cluster split | `train_events.csv`, copied from `results/phase0_stalta_event_index.csv`, with a `file` column equal to `filename` |
 | TCN 16/32/64, dilations 1/2/4 | cell 62, and `results/phase1e_controls.py` | class definition in the notebook; later scores in `results/phase1e_model_auc.csv` |
 
 ## How to re-create the clip folders
@@ -113,6 +113,8 @@ python scripts/fetch_iris.py --clips
 ```
 
 The command reads `data/clips_manifest.csv` and writes each file under `train/` or `test/`. A file already present with the listed sha256 is left unchanged. It uses no credentials. The plain command `python scripts/fetch_iris.py`, without `--clips`, only rewrites `results/iris_request_manifest.csv` and does not download the clips.
+
+`train_events.csv` keeps every column of `results/phase0_stalta_event_index.csv`. It also has a `file` column whose values are identical to `filename`. Cells 57, 91 and 101 of `Earthquake__ORIGINAL.ipynb` read `file` and `event_index`. With `DATA_DIR` set to this checkout, those lookups resolve for all 935 training clips (839 before 2024-02-15 and 96 on or after it) and each named miniSEED file is present under `train/`. The training loops in those cells were not run.
 
 ## Release check
 

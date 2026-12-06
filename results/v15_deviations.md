@@ -21,3 +21,5 @@ No analysis result and no reported number was edited. S1 date strings changed fo
 9. `results/multiregion_fetch_manifest.csv` still contains absolute `D:\SEEPS` paths. It was not edited. The release manifest stores a relative path. Several analysis scripts also hard-code `D:\SEEPS`. The release commands use the directory that contains the script.
 
 10. The clean environment is `.venv`, Python 3.13, with `requirements.txt` installed, including torch 2.11.0, scikit-learn 1.8.0, ObsPy 1.5.0 and SeisBench 0.10.2. `.\.venv\Scripts\python.exe scripts\regenerate_release_tables.py` completed. It did not print PASS. It printed the absent-number list described in item 4, and the seven tables that cannot be regenerated.
+
+11. `train_events.csv` is the phase 0 event table plus one column, `file`, copied from `filename`. No other field was changed. `Earthquake__ORIGINAL.ipynb` cells 57, 91 and 101 select that column. The column lookup was checked on `D:\SEEPS` for all 935 clips; the training loops were not run.
